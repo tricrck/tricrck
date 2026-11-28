@@ -1,106 +1,28 @@
 {
   "chaos_ranked": [
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea def...",
-      "published": "2026-11-27T16:36:11+00:00",
-      "domain": "thehackernews.com",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "summary": "Comments",
+      "published": "2026-11-28T17:53:02+00:00",
+      "domain": "cs.stanford.edu",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusi...",
-      "published": "2026-11-27T11:49:34+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
-      "link": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
-      "summary": "Article URL: https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/ Comments URL: https://news.ycombinator.com/item?id=50675274 Points: 1 # Comments: 1",
-      "published": "2026-11-28T06:33:31+00:00",
-      "domain": "research.google",
-      "scores": {
-        "chaos": 3.0,
+        "chaos": 33.0,
         "anarchy": 3.0,
-        "overall": 3.0
+        "overall": 18.0
       },
       "keywords": {
-        "chaos": [],
+        "chaos": [
+          "error"
+        ],
         "anarchy": []
       }
     },
     {
-      "title": "An Empty EV Tried to Park Itself 868 Times in One Night",
-      "link": "https://insideevs.com/news/816535/self-driving-ev-parking-868/",
-      "summary": "Article URL: https://insideevs.com/news/816535/self-driving-ev-parking-868/ Comments URL: https://news.ycombinator.com/item?id=50675254 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:29:20+00:00",
-      "domain": "insideevs.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Why AI is solving maths' hardest problems. Here's why you should care",
-      "link": "https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298",
-      "summary": "Article URL: https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298 Comments URL: https://news.ycombinator.com/item?id=50675248 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:28:03+00:00",
-      "domain": "news.sky.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nvidia and Kioxia 1.1PB SSD Memory Experiment Could Transform AI Infrastructure",
-      "link": "https://www.gizmoweek.com/gpu-memory-nvme-ssds/",
-      "summary": "Article URL: https://www.gizmoweek.com/gpu-memory-nvme-ssds/ Comments URL: https://news.ycombinator.com/item?id=50675234 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:24:04+00:00",
-      "domain": "gizmoweek.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Locus \u2013 A fast Windows database client built with Rust and GPUI",
-      "link": "https://github.com/sao-coding/locus",
-      "summary": "Article URL: https://github.com/sao-coding/locus Comments URL: https://news.ycombinator.com/item?id=50675226 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:21:48+00:00",
+      "title": "LLM.asm: Ring -1 Kernel Surgeon",
+      "link": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
+      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:30:22+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -113,11 +35,11 @@
       }
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "summary": "Comments",
-      "published": "2026-11-28T03:19:20+00:00",
-      "domain": "unkernel.dev",
+      "title": "How do you know your AI agent is quietly wrong in production?",
+      "link": "https://github.com/openlit/openlit",
+      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:29:40+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -129,11 +51,11 @@
       }
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "Comments",
-      "published": "2026-11-27T23:06:29+00:00",
-      "domain": "research.google",
+      "title": "Find Your Protien Bar",
+      "link": "https://worth-the-bar.vercel.app/",
+      "summary": "Article URL: https://worth-the-bar.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50681163 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:29:00+00:00",
+      "domain": "worth-the-bar.vercel.app",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -145,11 +67,91 @@
       }
     },
     {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+      "title": "Lizzie Magie",
+      "link": "https://en.wikipedia.org/wiki/Lizzie_Magie",
+      "summary": "Article URL: https://en.wikipedia.org/wiki/Lizzie_Magie Comments URL: https://news.ycombinator.com/item?id=50681158 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:28:27+00:00",
+      "domain": "en.wikipedia.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "The Shaving of Yaks is a difficult matter",
+      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "summary": "Article URL: https://www.gilesthomas.com/2026/11/yak-shaving Comments URL: https://news.ycombinator.com/item?id=50681136 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:24:54+00:00",
+      "domain": "gilesthomas.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "5.0 Earthquake West of LA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
       "summary": "Comments",
-      "published": "2026-11-27T13:30:20+00:00",
-      "domain": "worldofinteriors.com",
+      "published": "2026-11-28T17:53:53+00:00",
+      "domain": "earthquake.usgs.gov",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Computer Disease",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "summary": "Comments",
+      "published": "2026-11-28T17:12:25+00:00",
+      "domain": "blog.adafruit.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "summary": "Comments",
+      "published": "2026-11-28T11:51:27+00:00",
+      "domain": "consumerrights.wiki",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "summary": "Comments",
+      "published": "2026-11-28T10:37:40+00:00",
+      "domain": "xinyadu.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -163,106 +165,10 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea def...",
-      "published": "2026-11-27T16:36:11+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusi...",
-      "published": "2026-11-27T11:49:34+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
-      "link": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
-      "summary": "Article URL: https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/ Comments URL: https://news.ycombinator.com/item?id=50675274 Points: 1 # Comments: 1",
-      "published": "2026-11-28T06:33:31+00:00",
-      "domain": "research.google",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "An Empty EV Tried to Park Itself 868 Times in One Night",
-      "link": "https://insideevs.com/news/816535/self-driving-ev-parking-868/",
-      "summary": "Article URL: https://insideevs.com/news/816535/self-driving-ev-parking-868/ Comments URL: https://news.ycombinator.com/item?id=50675254 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:29:20+00:00",
-      "domain": "insideevs.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Why AI is solving maths' hardest problems. Here's why you should care",
-      "link": "https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298",
-      "summary": "Article URL: https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298 Comments URL: https://news.ycombinator.com/item?id=50675248 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:28:03+00:00",
-      "domain": "news.sky.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nvidia and Kioxia 1.1PB SSD Memory Experiment Could Transform AI Infrastructure",
-      "link": "https://www.gizmoweek.com/gpu-memory-nvme-ssds/",
-      "summary": "Article URL: https://www.gizmoweek.com/gpu-memory-nvme-ssds/ Comments URL: https://news.ycombinator.com/item?id=50675234 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:24:04+00:00",
-      "domain": "gizmoweek.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Locus \u2013 A fast Windows database client built with Rust and GPUI",
-      "link": "https://github.com/sao-coding/locus",
-      "summary": "Article URL: https://github.com/sao-coding/locus Comments URL: https://news.ycombinator.com/item?id=50675226 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:21:48+00:00",
+      "title": "LLM.asm: Ring -1 Kernel Surgeon",
+      "link": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
+      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:30:22+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -275,11 +181,11 @@
       }
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "summary": "Comments",
-      "published": "2026-11-28T03:19:20+00:00",
-      "domain": "unkernel.dev",
+      "title": "How do you know your AI agent is quietly wrong in production?",
+      "link": "https://github.com/openlit/openlit",
+      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:29:40+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -291,11 +197,11 @@
       }
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "Comments",
-      "published": "2026-11-27T23:06:29+00:00",
-      "domain": "research.google",
+      "title": "Find Your Protien Bar",
+      "link": "https://worth-the-bar.vercel.app/",
+      "summary": "Article URL: https://worth-the-bar.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50681163 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:29:00+00:00",
+      "domain": "worth-the-bar.vercel.app",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -307,11 +213,109 @@
       }
     },
     {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+      "title": "Lizzie Magie",
+      "link": "https://en.wikipedia.org/wiki/Lizzie_Magie",
+      "summary": "Article URL: https://en.wikipedia.org/wiki/Lizzie_Magie Comments URL: https://news.ycombinator.com/item?id=50681158 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:28:27+00:00",
+      "domain": "en.wikipedia.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "The Shaving of Yaks is a difficult matter",
+      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "summary": "Article URL: https://www.gilesthomas.com/2026/11/yak-shaving Comments URL: https://news.ycombinator.com/item?id=50681136 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:24:54+00:00",
+      "domain": "gilesthomas.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "5.0 Earthquake West of LA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
       "summary": "Comments",
-      "published": "2026-11-27T13:30:20+00:00",
-      "domain": "worldofinteriors.com",
+      "published": "2026-11-28T17:53:53+00:00",
+      "domain": "earthquake.usgs.gov",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "summary": "Comments",
+      "published": "2026-11-28T17:53:02+00:00",
+      "domain": "cs.stanford.edu",
+      "scores": {
+        "chaos": 33.0,
+        "anarchy": 3.0,
+        "overall": 18.0
+      },
+      "keywords": {
+        "chaos": [
+          "error"
+        ],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Computer Disease",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "summary": "Comments",
+      "published": "2026-11-28T17:12:25+00:00",
+      "domain": "blog.adafruit.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "summary": "Comments",
+      "published": "2026-11-28T11:51:27+00:00",
+      "domain": "consumerrights.wiki",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "summary": "Comments",
+      "published": "2026-11-28T10:37:40+00:00",
+      "domain": "xinyadu.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -325,106 +329,28 @@
   ],
   "overall_ranked": [
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea def...",
-      "published": "2026-11-27T16:36:11+00:00",
-      "domain": "thehackernews.com",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "summary": "Comments",
+      "published": "2026-11-28T17:53:02+00:00",
+      "domain": "cs.stanford.edu",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusi...",
-      "published": "2026-11-27T11:49:34+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
-      "link": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
-      "summary": "Article URL: https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/ Comments URL: https://news.ycombinator.com/item?id=50675274 Points: 1 # Comments: 1",
-      "published": "2026-11-28T06:33:31+00:00",
-      "domain": "research.google",
-      "scores": {
-        "chaos": 3.0,
+        "chaos": 33.0,
         "anarchy": 3.0,
-        "overall": 3.0
+        "overall": 18.0
       },
       "keywords": {
-        "chaos": [],
+        "chaos": [
+          "error"
+        ],
         "anarchy": []
       }
     },
     {
-      "title": "An Empty EV Tried to Park Itself 868 Times in One Night",
-      "link": "https://insideevs.com/news/816535/self-driving-ev-parking-868/",
-      "summary": "Article URL: https://insideevs.com/news/816535/self-driving-ev-parking-868/ Comments URL: https://news.ycombinator.com/item?id=50675254 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:29:20+00:00",
-      "domain": "insideevs.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Why AI is solving maths' hardest problems. Here's why you should care",
-      "link": "https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298",
-      "summary": "Article URL: https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298 Comments URL: https://news.ycombinator.com/item?id=50675248 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:28:03+00:00",
-      "domain": "news.sky.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nvidia and Kioxia 1.1PB SSD Memory Experiment Could Transform AI Infrastructure",
-      "link": "https://www.gizmoweek.com/gpu-memory-nvme-ssds/",
-      "summary": "Article URL: https://www.gizmoweek.com/gpu-memory-nvme-ssds/ Comments URL: https://news.ycombinator.com/item?id=50675234 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:24:04+00:00",
-      "domain": "gizmoweek.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Locus \u2013 A fast Windows database client built with Rust and GPUI",
-      "link": "https://github.com/sao-coding/locus",
-      "summary": "Article URL: https://github.com/sao-coding/locus Comments URL: https://news.ycombinator.com/item?id=50675226 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:21:48+00:00",
+      "title": "LLM.asm: Ring -1 Kernel Surgeon",
+      "link": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
+      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:30:22+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -437,11 +363,11 @@
       }
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "summary": "Comments",
-      "published": "2026-11-28T03:19:20+00:00",
-      "domain": "unkernel.dev",
+      "title": "How do you know your AI agent is quietly wrong in production?",
+      "link": "https://github.com/openlit/openlit",
+      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:29:40+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -453,11 +379,11 @@
       }
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "Comments",
-      "published": "2026-11-27T23:06:29+00:00",
-      "domain": "research.google",
+      "title": "Find Your Protien Bar",
+      "link": "https://worth-the-bar.vercel.app/",
+      "summary": "Article URL: https://worth-the-bar.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50681163 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:29:00+00:00",
+      "domain": "worth-the-bar.vercel.app",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -469,11 +395,91 @@
       }
     },
     {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+      "title": "Lizzie Magie",
+      "link": "https://en.wikipedia.org/wiki/Lizzie_Magie",
+      "summary": "Article URL: https://en.wikipedia.org/wiki/Lizzie_Magie Comments URL: https://news.ycombinator.com/item?id=50681158 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:28:27+00:00",
+      "domain": "en.wikipedia.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "The Shaving of Yaks is a difficult matter",
+      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "summary": "Article URL: https://www.gilesthomas.com/2026/11/yak-shaving Comments URL: https://news.ycombinator.com/item?id=50681136 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:24:54+00:00",
+      "domain": "gilesthomas.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "5.0 Earthquake West of LA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
       "summary": "Comments",
-      "published": "2026-11-27T13:30:20+00:00",
-      "domain": "worldofinteriors.com",
+      "published": "2026-11-28T17:53:53+00:00",
+      "domain": "earthquake.usgs.gov",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Computer Disease",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "summary": "Comments",
+      "published": "2026-11-28T17:12:25+00:00",
+      "domain": "blog.adafruit.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "summary": "Comments",
+      "published": "2026-11-28T11:51:27+00:00",
+      "domain": "consumerrights.wiki",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "summary": "Comments",
+      "published": "2026-11-28T10:37:40+00:00",
+      "domain": "xinyadu.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -487,74 +493,10 @@
   ],
   "all_articles": [
     {
-      "title": "MilleMiglia: A realistic instance generator for middle-mile logistics",
-      "link": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
-      "summary": "Article URL: https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/ Comments URL: https://news.ycombinator.com/item?id=50675274 Points: 1 # Comments: 1",
-      "published": "2026-11-28T06:33:31+00:00",
-      "domain": "research.google",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "An Empty EV Tried to Park Itself 868 Times in One Night",
-      "link": "https://insideevs.com/news/816535/self-driving-ev-parking-868/",
-      "summary": "Article URL: https://insideevs.com/news/816535/self-driving-ev-parking-868/ Comments URL: https://news.ycombinator.com/item?id=50675254 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:29:20+00:00",
-      "domain": "insideevs.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Why AI is solving maths' hardest problems. Here's why you should care",
-      "link": "https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298",
-      "summary": "Article URL: https://news.sky.com/video/why-ai-is-solving-maths-hardest-problems-heres-why-you-should-care-13617298 Comments URL: https://news.ycombinator.com/item?id=50675248 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:28:03+00:00",
-      "domain": "news.sky.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nvidia and Kioxia 1.1PB SSD Memory Experiment Could Transform AI Infrastructure",
-      "link": "https://www.gizmoweek.com/gpu-memory-nvme-ssds/",
-      "summary": "Article URL: https://www.gizmoweek.com/gpu-memory-nvme-ssds/ Comments URL: https://news.ycombinator.com/item?id=50675234 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:24:04+00:00",
-      "domain": "gizmoweek.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Locus \u2013 A fast Windows database client built with Rust and GPUI",
-      "link": "https://github.com/sao-coding/locus",
-      "summary": "Article URL: https://github.com/sao-coding/locus Comments URL: https://news.ycombinator.com/item?id=50675226 Points: 1 # Comments: 0",
-      "published": "2026-11-28T06:21:48+00:00",
+      "title": "LLM.asm: Ring -1 Kernel Surgeon",
+      "link": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
+      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:30:22+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -567,11 +509,11 @@
       }
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "summary": "Comments",
-      "published": "2026-11-28T03:19:20+00:00",
-      "domain": "unkernel.dev",
+      "title": "How do you know your AI agent is quietly wrong in production?",
+      "link": "https://github.com/openlit/openlit",
+      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:29:40+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -583,11 +525,11 @@
       }
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "Comments",
-      "published": "2026-11-27T23:06:29+00:00",
-      "domain": "research.google",
+      "title": "Find Your Protien Bar",
+      "link": "https://worth-the-bar.vercel.app/",
+      "summary": "Article URL: https://worth-the-bar.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50681163 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:29:00+00:00",
+      "domain": "worth-the-bar.vercel.app",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -599,27 +541,11 @@
       }
     },
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea def...",
-      "published": "2026-11-27T16:36:11+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-      "summary": "Comments",
-      "published": "2026-11-27T13:30:20+00:00",
-      "domain": "worldofinteriors.com",
+      "title": "Lizzie Magie",
+      "link": "https://en.wikipedia.org/wiki/Lizzie_Magie",
+      "summary": "Article URL: https://en.wikipedia.org/wiki/Lizzie_Magie Comments URL: https://news.ycombinator.com/item?id=50681158 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:28:27+00:00",
+      "domain": "en.wikipedia.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -631,15 +557,97 @@
       }
     },
     {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusi...",
-      "published": "2026-11-27T11:49:34+00:00",
-      "domain": "thehackernews.com",
+      "title": "The Shaving of Yaks is a difficult matter",
+      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "summary": "Article URL: https://www.gilesthomas.com/2026/11/yak-shaving Comments URL: https://news.ycombinator.com/item?id=50681136 Points: 1 # Comments: 0",
+      "published": "2026-11-28T19:24:54+00:00",
+      "domain": "gilesthomas.com",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "5.0 Earthquake West of LA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "summary": "Comments",
+      "published": "2026-11-28T17:53:53+00:00",
+      "domain": "earthquake.usgs.gov",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "summary": "Comments",
+      "published": "2026-11-28T17:53:02+00:00",
+      "domain": "cs.stanford.edu",
+      "scores": {
+        "chaos": 33.0,
+        "anarchy": 3.0,
+        "overall": 18.0
+      },
+      "keywords": {
+        "chaos": [
+          "error"
+        ],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Computer Disease",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "summary": "Comments",
+      "published": "2026-11-28T17:12:25+00:00",
+      "domain": "blog.adafruit.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "summary": "Comments",
+      "published": "2026-11-28T11:51:27+00:00",
+      "domain": "consumerrights.wiki",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "summary": "Comments",
+      "published": "2026-11-28T10:37:40+00:00",
+      "domain": "xinyadu.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -647,7 +655,7 @@
       }
     }
   ],
-  "last_updated": "2026-11-28T06:41:43.415862",
+  "last_updated": "2026-11-28T19:38:39.164325",
   "stats": {
     "total_feeds": 5,
     "successful": 4,

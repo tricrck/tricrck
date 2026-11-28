@@ -14,15 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign
-- **Published**: November 27, 2026
-- **Summary**: A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an...
-- [Read more](https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html)
+### Donald Knuth suspends error bounties due to an influx of AI-generated reports
+- **Published**: November 28, 2026
+- **Summary**: Comments
+- **Keywords**: error
+- [Read more](https://cs.stanford.edu/~knuth/moratorium.html)
 
-### Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control
-- **Published**: November 27, 2026
-- **Summary**: Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote...
-- [Read more](https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html)
+### LLM.asm: Ring -1 Kernel Surgeon
+- **Published**: November 28, 2026
+- **Summary**: Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Point...
+- [Read more](https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon)
 
 ---
 
