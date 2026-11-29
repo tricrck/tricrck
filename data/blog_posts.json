@@ -1,28 +1,58 @@
 {
   "chaos_ranked": [
     {
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "summary": "Comments",
-      "published": "2026-11-28T17:53:02+00:00",
-      "domain": "cs.stanford.edu",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCl...",
+      "published": "2026-11-28T08:08:11+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 33.0,
-        "anarchy": 3.0,
-        "overall": 18.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
-        "chaos": [
-          "error"
-        ],
+        "chaos": [],
         "anarchy": []
       }
     },
     {
-      "title": "LLM.asm: Ring -1 Kernel Surgeon",
-      "link": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
-      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:30:22+00:00",
+      "title": "Schneier: Recent outages have economic causes",
+      "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?id=50685303 Points: 5 # Comments: 0",
+      "published": "2026-11-29T05:35:06+00:00",
+      "domain": "schneier.com",
+      "scores": {
+        "chaos": 15.0,
+        "anarchy": 15.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Finish engineering \u2013 the half AI doesn't make cheap",
+      "link": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "summary": "Article URL: https://roderick.dev/writing/2026-11-28-finish-engineering/ Comments URL: https://news.ycombinator.com/item?id=50685347 Points: 1 # Comments: 0",
+      "published": "2026-11-29T05:46:39+00:00",
+      "domain": "roderick.dev",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Daisy \u2013 Rewrites Windows programs, old 32-bit Mac apps into 64-bit Mac apps",
+      "link": "https://github.com/nullmoth/daisy",
+      "summary": "Article URL: https://github.com/nullmoth/daisy Comments URL: https://news.ycombinator.com/item?id=50685340 Points: 2 # Comments: 0",
+      "published": "2026-11-29T05:44:43+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -35,10 +65,74 @@
       }
     },
     {
-      "title": "How do you know your AI agent is quietly wrong in production?",
-      "link": "https://github.com/openlit/openlit",
-      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:29:40+00:00",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Comments",
+      "published": "2026-11-29T05:43:28+00:00",
+      "domain": "johngustafson.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 2 # Comments: 0",
+      "published": "2026-11-29T05:43:28+00:00",
+      "domain": "johngustafson.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "I came to write THAT paper with Leslie Lamport",
+      "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+      "summary": "Article URL: https://lawrencecpaulson.github.io/2026/08/21/Lamport.html Comments URL: https://news.ycombinator.com/item?id=50685328 Points: 1 # Comments: 0",
+      "published": "2026-11-29T05:41:37+00:00",
+      "domain": "lawrencecpaulson.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "summary": "Comments",
+      "published": "2026-11-29T02:24:23+00:00",
+      "domain": "attentionshoppers.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Comments",
+      "published": "2026-11-28T22:12:15+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -51,107 +145,11 @@
       }
     },
     {
-      "title": "Find Your Protien Bar",
-      "link": "https://worth-the-bar.vercel.app/",
-      "summary": "Article URL: https://worth-the-bar.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50681163 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:29:00+00:00",
-      "domain": "worth-the-bar.vercel.app",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Lizzie Magie",
-      "link": "https://en.wikipedia.org/wiki/Lizzie_Magie",
-      "summary": "Article URL: https://en.wikipedia.org/wiki/Lizzie_Magie Comments URL: https://news.ycombinator.com/item?id=50681158 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:28:27+00:00",
-      "domain": "en.wikipedia.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "The Shaving of Yaks is a difficult matter",
-      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
-      "summary": "Article URL: https://www.gilesthomas.com/2026/11/yak-shaving Comments URL: https://news.ycombinator.com/item?id=50681136 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:24:54+00:00",
-      "domain": "gilesthomas.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "5.0 Earthquake West of LA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
       "summary": "Comments",
-      "published": "2026-11-28T17:53:53+00:00",
-      "domain": "earthquake.usgs.gov",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Computer Disease",
-      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "summary": "Comments",
-      "published": "2026-11-28T17:12:25+00:00",
-      "domain": "blog.adafruit.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Audible removes download option for purchased audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "Comments",
-      "published": "2026-11-28T11:51:27+00:00",
-      "domain": "consumerrights.wiki",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "summary": "Comments",
-      "published": "2026-11-28T10:37:40+00:00",
-      "domain": "xinyadu.github.io",
+      "published": "2026-11-28T20:19:37+00:00",
+      "domain": "tinysfo.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -165,10 +163,58 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "LLM.asm: Ring -1 Kernel Surgeon",
-      "link": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
-      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:30:22+00:00",
+      "title": "Schneier: Recent outages have economic causes",
+      "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?id=50685303 Points: 5 # Comments: 0",
+      "published": "2026-11-29T05:35:06+00:00",
+      "domain": "schneier.com",
+      "scores": {
+        "chaos": 15.0,
+        "anarchy": 15.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCl...",
+      "published": "2026-11-28T08:08:11+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Finish engineering \u2013 the half AI doesn't make cheap",
+      "link": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "summary": "Article URL: https://roderick.dev/writing/2026-11-28-finish-engineering/ Comments URL: https://news.ycombinator.com/item?id=50685347 Points: 1 # Comments: 0",
+      "published": "2026-11-29T05:46:39+00:00",
+      "domain": "roderick.dev",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Daisy \u2013 Rewrites Windows programs, old 32-bit Mac apps into 64-bit Mac apps",
+      "link": "https://github.com/nullmoth/daisy",
+      "summary": "Article URL: https://github.com/nullmoth/daisy Comments URL: https://news.ycombinator.com/item?id=50685340 Points: 2 # Comments: 0",
+      "published": "2026-11-29T05:44:43+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -181,10 +227,74 @@
       }
     },
     {
-      "title": "How do you know your AI agent is quietly wrong in production?",
-      "link": "https://github.com/openlit/openlit",
-      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:29:40+00:00",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Comments",
+      "published": "2026-11-29T05:43:28+00:00",
+      "domain": "johngustafson.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 2 # Comments: 0",
+      "published": "2026-11-29T05:43:28+00:00",
+      "domain": "johngustafson.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "I came to write THAT paper with Leslie Lamport",
+      "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+      "summary": "Article URL: https://lawrencecpaulson.github.io/2026/08/21/Lamport.html Comments URL: https://news.ycombinator.com/item?id=50685328 Points: 1 # Comments: 0",
+      "published": "2026-11-29T05:41:37+00:00",
+      "domain": "lawrencecpaulson.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "summary": "Comments",
+      "published": "2026-11-29T02:24:23+00:00",
+      "domain": "attentionshoppers.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Comments",
+      "published": "2026-11-28T22:12:15+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -197,125 +307,11 @@
       }
     },
     {
-      "title": "Find Your Protien Bar",
-      "link": "https://worth-the-bar.vercel.app/",
-      "summary": "Article URL: https://worth-the-bar.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50681163 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:29:00+00:00",
-      "domain": "worth-the-bar.vercel.app",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Lizzie Magie",
-      "link": "https://en.wikipedia.org/wiki/Lizzie_Magie",
-      "summary": "Article URL: https://en.wikipedia.org/wiki/Lizzie_Magie Comments URL: https://news.ycombinator.com/item?id=50681158 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:28:27+00:00",
-      "domain": "en.wikipedia.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "The Shaving of Yaks is a difficult matter",
-      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
-      "summary": "Article URL: https://www.gilesthomas.com/2026/11/yak-shaving Comments URL: https://news.ycombinator.com/item?id=50681136 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:24:54+00:00",
-      "domain": "gilesthomas.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "5.0 Earthquake West of LA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
       "summary": "Comments",
-      "published": "2026-11-28T17:53:53+00:00",
-      "domain": "earthquake.usgs.gov",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "summary": "Comments",
-      "published": "2026-11-28T17:53:02+00:00",
-      "domain": "cs.stanford.edu",
-      "scores": {
-        "chaos": 33.0,
-        "anarchy": 3.0,
-        "overall": 18.0
-      },
-      "keywords": {
-        "chaos": [
-          "error"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Computer Disease",
-      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "summary": "Comments",
-      "published": "2026-11-28T17:12:25+00:00",
-      "domain": "blog.adafruit.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Audible removes download option for purchased audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "Comments",
-      "published": "2026-11-28T11:51:27+00:00",
-      "domain": "consumerrights.wiki",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "summary": "Comments",
-      "published": "2026-11-28T10:37:40+00:00",
-      "domain": "xinyadu.github.io",
+      "published": "2026-11-28T20:19:37+00:00",
+      "domain": "tinysfo.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -329,28 +325,58 @@
   ],
   "overall_ranked": [
     {
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "summary": "Comments",
-      "published": "2026-11-28T17:53:02+00:00",
-      "domain": "cs.stanford.edu",
+      "title": "Schneier: Recent outages have economic causes",
+      "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?id=50685303 Points: 5 # Comments: 0",
+      "published": "2026-11-29T05:35:06+00:00",
+      "domain": "schneier.com",
       "scores": {
-        "chaos": 33.0,
-        "anarchy": 3.0,
-        "overall": 18.0
+        "chaos": 15.0,
+        "anarchy": 15.0,
+        "overall": 15.0
       },
       "keywords": {
-        "chaos": [
-          "error"
-        ],
+        "chaos": [],
         "anarchy": []
       }
     },
     {
-      "title": "LLM.asm: Ring -1 Kernel Surgeon",
-      "link": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
-      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:30:22+00:00",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCl...",
+      "published": "2026-11-28T08:08:11+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Finish engineering \u2013 the half AI doesn't make cheap",
+      "link": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "summary": "Article URL: https://roderick.dev/writing/2026-11-28-finish-engineering/ Comments URL: https://news.ycombinator.com/item?id=50685347 Points: 1 # Comments: 0",
+      "published": "2026-11-29T05:46:39+00:00",
+      "domain": "roderick.dev",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Daisy \u2013 Rewrites Windows programs, old 32-bit Mac apps into 64-bit Mac apps",
+      "link": "https://github.com/nullmoth/daisy",
+      "summary": "Article URL: https://github.com/nullmoth/daisy Comments URL: https://news.ycombinator.com/item?id=50685340 Points: 2 # Comments: 0",
+      "published": "2026-11-29T05:44:43+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -363,10 +389,74 @@
       }
     },
     {
-      "title": "How do you know your AI agent is quietly wrong in production?",
-      "link": "https://github.com/openlit/openlit",
-      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:29:40+00:00",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Comments",
+      "published": "2026-11-29T05:43:28+00:00",
+      "domain": "johngustafson.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 2 # Comments: 0",
+      "published": "2026-11-29T05:43:28+00:00",
+      "domain": "johngustafson.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "I came to write THAT paper with Leslie Lamport",
+      "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+      "summary": "Article URL: https://lawrencecpaulson.github.io/2026/08/21/Lamport.html Comments URL: https://news.ycombinator.com/item?id=50685328 Points: 1 # Comments: 0",
+      "published": "2026-11-29T05:41:37+00:00",
+      "domain": "lawrencecpaulson.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "summary": "Comments",
+      "published": "2026-11-29T02:24:23+00:00",
+      "domain": "attentionshoppers.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Comments",
+      "published": "2026-11-28T22:12:15+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -379,107 +469,11 @@
       }
     },
     {
-      "title": "Find Your Protien Bar",
-      "link": "https://worth-the-bar.vercel.app/",
-      "summary": "Article URL: https://worth-the-bar.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50681163 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:29:00+00:00",
-      "domain": "worth-the-bar.vercel.app",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Lizzie Magie",
-      "link": "https://en.wikipedia.org/wiki/Lizzie_Magie",
-      "summary": "Article URL: https://en.wikipedia.org/wiki/Lizzie_Magie Comments URL: https://news.ycombinator.com/item?id=50681158 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:28:27+00:00",
-      "domain": "en.wikipedia.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "The Shaving of Yaks is a difficult matter",
-      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
-      "summary": "Article URL: https://www.gilesthomas.com/2026/11/yak-shaving Comments URL: https://news.ycombinator.com/item?id=50681136 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:24:54+00:00",
-      "domain": "gilesthomas.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "5.0 Earthquake West of LA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
       "summary": "Comments",
-      "published": "2026-11-28T17:53:53+00:00",
-      "domain": "earthquake.usgs.gov",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Computer Disease",
-      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "summary": "Comments",
-      "published": "2026-11-28T17:12:25+00:00",
-      "domain": "blog.adafruit.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Audible removes download option for purchased audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "Comments",
-      "published": "2026-11-28T11:51:27+00:00",
-      "domain": "consumerrights.wiki",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "summary": "Comments",
-      "published": "2026-11-28T10:37:40+00:00",
-      "domain": "xinyadu.github.io",
+      "published": "2026-11-28T20:19:37+00:00",
+      "domain": "tinysfo.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -493,10 +487,26 @@
   ],
   "all_articles": [
     {
-      "title": "LLM.asm: Ring -1 Kernel Surgeon",
-      "link": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
-      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:30:22+00:00",
+      "title": "Finish engineering \u2013 the half AI doesn't make cheap",
+      "link": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "summary": "Article URL: https://roderick.dev/writing/2026-11-28-finish-engineering/ Comments URL: https://news.ycombinator.com/item?id=50685347 Points: 1 # Comments: 0",
+      "published": "2026-11-29T05:46:39+00:00",
+      "domain": "roderick.dev",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Daisy \u2013 Rewrites Windows programs, old 32-bit Mac apps into 64-bit Mac apps",
+      "link": "https://github.com/nullmoth/daisy",
+      "summary": "Article URL: https://github.com/nullmoth/daisy Comments URL: https://news.ycombinator.com/item?id=50685340 Points: 2 # Comments: 0",
+      "published": "2026-11-29T05:44:43+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -509,10 +519,90 @@
       }
     },
     {
-      "title": "How do you know your AI agent is quietly wrong in production?",
-      "link": "https://github.com/openlit/openlit",
-      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:29:40+00:00",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Comments",
+      "published": "2026-11-29T05:43:28+00:00",
+      "domain": "johngustafson.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 2 # Comments: 0",
+      "published": "2026-11-29T05:43:28+00:00",
+      "domain": "johngustafson.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "I came to write THAT paper with Leslie Lamport",
+      "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+      "summary": "Article URL: https://lawrencecpaulson.github.io/2026/08/21/Lamport.html Comments URL: https://news.ycombinator.com/item?id=50685328 Points: 1 # Comments: 0",
+      "published": "2026-11-29T05:41:37+00:00",
+      "domain": "lawrencecpaulson.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Schneier: Recent outages have economic causes",
+      "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?id=50685303 Points: 5 # Comments: 0",
+      "published": "2026-11-29T05:35:06+00:00",
+      "domain": "schneier.com",
+      "scores": {
+        "chaos": 15.0,
+        "anarchy": 15.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+      "link": "https://www.attentionshoppers.net/",
+      "summary": "Comments",
+      "published": "2026-11-29T02:24:23+00:00",
+      "domain": "attentionshoppers.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Comments",
+      "published": "2026-11-28T22:12:15+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -525,59 +615,11 @@
       }
     },
     {
-      "title": "Find Your Protien Bar",
-      "link": "https://worth-the-bar.vercel.app/",
-      "summary": "Article URL: https://worth-the-bar.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50681163 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:29:00+00:00",
-      "domain": "worth-the-bar.vercel.app",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Lizzie Magie",
-      "link": "https://en.wikipedia.org/wiki/Lizzie_Magie",
-      "summary": "Article URL: https://en.wikipedia.org/wiki/Lizzie_Magie Comments URL: https://news.ycombinator.com/item?id=50681158 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:28:27+00:00",
-      "domain": "en.wikipedia.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "The Shaving of Yaks is a difficult matter",
-      "link": "https://www.gilesthomas.com/2026/11/yak-shaving",
-      "summary": "Article URL: https://www.gilesthomas.com/2026/11/yak-shaving Comments URL: https://news.ycombinator.com/item?id=50681136 Points: 1 # Comments: 0",
-      "published": "2026-11-28T19:24:54+00:00",
-      "domain": "gilesthomas.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "5.0 Earthquake West of LA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "link": "https://tinysfo.com/",
       "summary": "Comments",
-      "published": "2026-11-28T17:53:53+00:00",
-      "domain": "earthquake.usgs.gov",
+      "published": "2026-11-28T20:19:37+00:00",
+      "domain": "tinysfo.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -589,65 +631,15 @@
       }
     },
     {
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "summary": "Comments",
-      "published": "2026-11-28T17:53:02+00:00",
-      "domain": "cs.stanford.edu",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCl...",
+      "published": "2026-11-28T08:08:11+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 33.0,
-        "anarchy": 3.0,
-        "overall": 18.0
-      },
-      "keywords": {
-        "chaos": [
-          "error"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Computer Disease",
-      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "summary": "Comments",
-      "published": "2026-11-28T17:12:25+00:00",
-      "domain": "blog.adafruit.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Audible removes download option for purchased audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "Comments",
-      "published": "2026-11-28T11:51:27+00:00",
-      "domain": "consumerrights.wiki",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "summary": "Comments",
-      "published": "2026-11-28T10:37:40+00:00",
-      "domain": "xinyadu.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -655,7 +647,7 @@
       }
     }
   ],
-  "last_updated": "2026-11-28T19:38:39.164325",
+  "last_updated": "2026-11-29T06:01:26.449172",
   "stats": {
     "total_feeds": 5,
     "successful": 4,

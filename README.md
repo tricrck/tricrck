@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Donald Knuth suspends error bounties due to an influx of AI-generated reports
+### pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts
 - **Published**: November 28, 2026
-- **Summary**: Comments
-- **Keywords**: error
-- [Read more](https://cs.stanford.edu/~knuth/moratorium.html)
+- **Summary**: Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connecte...
+- [Read more](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
 
-### LLM.asm: Ring -1 Kernel Surgeon
-- **Published**: November 28, 2026
-- **Summary**: Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Point...
-- [Read more](https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon)
+### Schneier: Recent outages have economic causes
+- **Published**: November 29, 2026
+- **Summary**: Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?i...
+- [Read more](https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html)
 
 ---
 
