@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts
-- **Published**: November 28, 2026
-- **Summary**: Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connecte...
-- [Read more](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
-
-### Schneier: Recent outages have economic causes
+### Why Every Frontier Lab Uses Our Webhook Standard
 - **Published**: November 29, 2026
-- **Summary**: Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?i...
-- [Read more](https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html)
+- **Summary**: Article URL: https://www.svix.com/blog/why-every-frontier-lab-uses-our-webhook-standard/ Comments URL: https://news.ycombinator.com/item?id=50691496 P...
+- [Read more](https://www.svix.com/blog/why-every-frontier-lab-uses-our-webhook-standard/)
+
+### Proof of the Extended Riemann Hypothesis from Axiom Math
+- **Published**: November 29, 2026
+- **Summary**: Article URL: https://github.com/AxiomMath/erh-totally-real Comments URL: https://news.ycombinator.com/item?id=50691472 Points: 2 # Comments: 0
+- [Read more](https://github.com/AxiomMath/erh-totally-real)
 
 ---
 
