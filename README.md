@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Why Every Frontier Lab Uses Our Webhook Standard
-- **Published**: November 29, 2026
-- **Summary**: Article URL: https://www.svix.com/blog/why-every-frontier-lab-uses-our-webhook-standard/ Comments URL: https://news.ycombinator.com/item?id=50691496 P...
-- [Read more](https://www.svix.com/blog/why-every-frontier-lab-uses-our-webhook-standard/)
+### Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
+- **Published**: November 30, 2026
+- **Summary**: A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate...
+- [Read more](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
 
-### Proof of the Extended Riemann Hypothesis from Axiom Math
-- **Published**: November 29, 2026
-- **Summary**: Article URL: https://github.com/AxiomMath/erh-totally-real Comments URL: https://news.ycombinator.com/item?id=50691472 Points: 2 # Comments: 0
-- [Read more](https://github.com/AxiomMath/erh-totally-real)
+### Nations Must Die
+- **Published**: November 30, 2026
+- **Summary**: Article URL: https://marvindanig.com/ Comments URL: https://news.ycombinator.com/item?id=50696420 Points: 1 # Comments: 0
+- [Read more](https://marvindanig.com/)
 
 ---
 
