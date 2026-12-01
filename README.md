@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
+### New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware
 - **Published**: November 30, 2026
-- **Summary**: A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate...
-- [Read more](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html)
+- **Summary**: Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence...
+- [Read more](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
 
-### Nations Must Die
-- **Published**: November 30, 2026
-- **Summary**: Article URL: https://marvindanig.com/ Comments URL: https://news.ycombinator.com/item?id=50696420 Points: 1 # Comments: 0
-- [Read more](https://marvindanig.com/)
+### Back up browser cookies, logins and wallets with a one-liner
+- **Published**: December 01, 2026
+- **Summary**: Article URL: https://df2eb91fec54ed.app.lhr.life/fb3473023ae76b48 Comments URL: https://news.ycombinator.com/item?id=50709377 Points: 1 # Comments: 0
+- [Read more](https://df2eb91fec54ed.app.lhr.life/fb3473023ae76b48)
 
 ---
 
