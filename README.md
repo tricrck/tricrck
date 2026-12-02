@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware
-- **Published**: November 30, 2026
-- **Summary**: Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence...
-- [Read more](https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html)
-
-### Back up browser cookies, logins and wallets with a one-liner
+### WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
 - **Published**: December 01, 2026
-- **Summary**: Article URL: https://df2eb91fec54ed.app.lhr.life/fb3473023ae76b48 Comments URL: https://news.ycombinator.com/item?id=50709377 Points: 1 # Comments: 0
-- [Read more](https://df2eb91fec54ed.app.lhr.life/fb3473023ae76b48)
+- **Summary**: Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to inf...
+- [Read more](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+
+### Pumpkin: multi-sandbox orchestration: How we run FrontierCS 2 tasks now
+- **Published**: December 02, 2026
+- **Summary**: Article URL: https://frontier-cs.org/blog/pumpkin-task-runner/ Comments URL: https://news.ycombinator.com/item?id=50723682 Points: 1 # Comments: 0
+- [Read more](https://frontier-cs.org/blog/pumpkin-task-runner/)
 
 ---
 
