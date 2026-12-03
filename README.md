@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
-- **Published**: December 01, 2026
-- **Summary**: Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to inf...
-- [Read more](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+### Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems
+- **Published**: December 03, 2026
+- **Summary**: A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater,...
+- [Read more](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
 
-### Pumpkin: multi-sandbox orchestration: How we run FrontierCS 2 tasks now
-- **Published**: December 02, 2026
-- **Summary**: Article URL: https://frontier-cs.org/blog/pumpkin-task-runner/ Comments URL: https://news.ycombinator.com/item?id=50723682 Points: 1 # Comments: 0
-- [Read more](https://frontier-cs.org/blog/pumpkin-task-runner/)
+### Ask HN: Are software services businesses dead?
+- **Published**: December 03, 2026
+- **Summary**: I work in this sector. Making something from nothing in software is now trivial for an AI model, e.g. website, web app, internal platform, designs. An...
+- [Read more](https://news.ycombinator.com/item?id=50741351)
 
 ---
 
