@@ -14,15 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs
+### Rare books destroyed in freakish truck crash, upending Oakland man's future
 - **Published**: December 04, 2026
-- **Summary**: The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gang...
-- [Read more](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
+- **Summary**: Comments
+- **Keywords**: crash
+- [Read more](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
 
-### Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
+### Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin
 - **Published**: December 04, 2026
-- **Summary**: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin f...
-- [Read more](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
+- **Summary**: Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in atta...
+- [Read more](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 
 ---
 
