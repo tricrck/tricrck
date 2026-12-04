@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems
-- **Published**: December 03, 2026
-- **Summary**: A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater,...
-- [Read more](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
+### U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs
+- **Published**: December 04, 2026
+- **Summary**: The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gang...
+- [Read more](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
 
-### Ask HN: Are software services businesses dead?
-- **Published**: December 03, 2026
-- **Summary**: I work in this sector. Making something from nothing in software is now trivial for an AI model, e.g. website, web app, internal platform, designs. An...
-- [Read more](https://news.ycombinator.com/item?id=50741351)
+### Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
+- **Published**: December 04, 2026
+- **Summary**: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin f...
+- [Read more](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
 
 ---
 
