@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Rare books destroyed in freakish truck crash, upending Oakland man's future
-- **Published**: December 04, 2026
-- **Summary**: Comments
-- **Keywords**: crash
-- [Read more](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
+### CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
+- **Published**: December 05, 2026
+- **Summary**: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Ident...
+- [Read more](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 
-### Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin
-- **Published**: December 04, 2026
-- **Summary**: Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in atta...
-- [Read more](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
+### Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)
+- **Published**: December 05, 2026
+- **Summary**: Comments URL: https://news.ycombinator.com/item?id=50770821 Points: 1 # Comments: 0
+- [Read more](https://news.ycombinator.com/item?id=50770821)
 
 ---
 
