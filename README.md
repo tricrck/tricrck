@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
+### OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing
 - **Published**: December 05, 2026
-- **Summary**: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Ident...
-- [Read more](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
+- **Summary**: Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said to...
+- [Read more](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
 
-### Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)
+### FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure
 - **Published**: December 05, 2026
-- **Summary**: Comments URL: https://news.ycombinator.com/item?id=50770821 Points: 1 # Comments: 0
-- [Read more](https://news.ycombinator.com/item?id=50770821)
+- **Summary**: Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations...
+- [Read more](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
 
 ---
 

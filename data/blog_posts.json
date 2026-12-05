@@ -1,10 +1,10 @@
 {
   "chaos_ranked": [
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management...",
-      "published": "2026-12-05T05:51:09+00:00",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during...",
+      "published": "2026-12-05T18:12:30+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -17,43 +17,30 @@
       }
     },
     {
-      "title": "Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)",
-      "link": "https://news.ycombinator.com/item?id=50770821",
-      "summary": "Comments URL: https://news.ycombinator.com/item?id=50770821 Points: 1 # Comments: 0",
-      "published": "2026-12-05T06:12:23+00:00",
-      "domain": "news.ycombinator.com",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves...",
+      "published": "2026-12-05T17:28:53+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
+        "chaos": 18.0,
+        "anarchy": 33.0,
+        "overall": 25.5
       },
       "keywords": {
         "chaos": [],
-        "anarchy": []
+        "anarchy": [
+          "autonomous",
+          "autonomous"
+        ]
       }
     },
     {
-      "title": "Ask HN: Is there is any offline password manager that use PQC?",
-      "link": "https://news.ycombinator.com/item?id=50770776",
-      "summary": "The only one I was able to find is Paw, anything else available? Refrance: https://github.com/lucor/paw Comments URL: https://news.ycombinator.com/item?id=50770776 Points: 2 # Comments: 0",
-      "published": "2026-12-05T06:03:52+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
-      "link": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
-      "summary": "Article URL: https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/ Comments URL: https://news.ycombinator.com/item?id=50770858 Points: 1 # Comments: 0",
-      "published": "2026-12-05T06:18:34+00:00",
-      "domain": "blog.tiltastech.com",
+      "title": "Kubushka \u2013 Notes on Endless Cubes",
+      "link": "https://kubushka.github.io/Kubushka/",
+      "summary": "Article URL: https://kubushka.github.io/Kubushka/ Comments URL: https://news.ycombinator.com/item?id=50777217 Points: 1 # Comments: 1",
+      "published": "2026-12-05T19:56:51+00:00",
+      "domain": "kubushka.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -65,74 +52,10 @@
       }
     },
     {
-      "title": "GTA VI's lessons for the Chinese gaming industry",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
-      "summary": "Article URL: https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent Comments URL: https://news.ycombinator.com/item?id=50770795 Points...",
-      "published": "2026-12-05T06:08:58+00:00",
-      "domain": "scmp.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "SlimPeak Review: Benefits, Features, Ingredients and Results",
-      "link": "https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp",
-      "summary": "Article URL: https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp Comments URL: https://news.ycombinator.com/item?id=50770765 Points: 1 # Comments: 1",
-      "published": "2026-12-05T06:01:02+00:00",
-      "domain": "open.spotify.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "link": "https://bspicesim.com/",
-      "summary": "Comments",
-      "published": "2026-12-05T04:52:49+00:00",
-      "domain": "bspicesim.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "summary": "Comments",
-      "published": "2026-12-05T04:34:53+00:00",
-      "domain": "nordlenord.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "summary": "Comments",
-      "published": "2026-12-05T01:56:13+00:00",
+      "title": "Show HN: Status Pane \u2013 steer your AI agent's plan in real-time via terminal pane",
+      "link": "https://github.com/naorlov/status-pane",
+      "summary": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and status pane. Works from the box with Rex, iTerm and others a...",
+      "published": "2026-12-05T19:55:52+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -145,11 +68,91 @@
       }
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "link": "https://echo.ls/dots-cwc/",
+      "title": "Philosophy Needs Debate",
+      "link": "https://neonomos.substack.com/p/philosophy-needs-debate",
+      "summary": "Article URL: https://neonomos.substack.com/p/philosophy-needs-debate Comments URL: https://news.ycombinator.com/item?id=50777199 Points: 1 # Comments: 0",
+      "published": "2026-12-05T19:55:23+00:00",
+      "domain": "neonomos.substack.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: The Million Dollar Homepage, but on the Mona Lisa",
+      "link": "https://www.milliondollarmonalisa.com",
+      "summary": "Article URL: https://www.milliondollarmonalisa.com Comments URL: https://news.ycombinator.com/item?id=50777184 Points: 1 # Comments: 0",
+      "published": "2026-12-05T19:54:07+00:00",
+      "domain": "milliondollarmonalisa.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: SN-16C, an HP-16C emulator for macOS checked against HP's firmware",
+      "link": "https://sn16c.com/",
+      "summary": "Hey HN, I built SN-16C, an HP-16C emulator for macOS. Hewlett-Packard made the HP-16C \"Computer Scientist\" from 1982 to 1989. It came out the same year I started programming professionally, and I used...",
+      "published": "2026-12-05T19:53:37+00:00",
+      "domain": "sn16c.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
       "summary": "Comments",
-      "published": "2026-12-05T00:32:42+00:00",
-      "domain": "echo.ls",
+      "published": "2026-12-05T19:12:56+00:00",
+      "domain": "dreamstation.systems",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Comments",
+      "published": "2026-12-05T17:22:31+00:00",
+      "domain": "anthropic.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "summary": "Comments",
+      "published": "2026-12-05T15:38:36+00:00",
+      "domain": "mistral.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -163,10 +166,29 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management...",
-      "published": "2026-12-05T05:51:09+00:00",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves...",
+      "published": "2026-12-05T17:28:53+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 33.0,
+        "overall": 25.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": [
+          "autonomous",
+          "autonomous"
+        ]
+      }
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during...",
+      "published": "2026-12-05T18:12:30+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -179,43 +201,11 @@
       }
     },
     {
-      "title": "Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)",
-      "link": "https://news.ycombinator.com/item?id=50770821",
-      "summary": "Comments URL: https://news.ycombinator.com/item?id=50770821 Points: 1 # Comments: 0",
-      "published": "2026-12-05T06:12:23+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: Is there is any offline password manager that use PQC?",
-      "link": "https://news.ycombinator.com/item?id=50770776",
-      "summary": "The only one I was able to find is Paw, anything else available? Refrance: https://github.com/lucor/paw Comments URL: https://news.ycombinator.com/item?id=50770776 Points: 2 # Comments: 0",
-      "published": "2026-12-05T06:03:52+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
-      "link": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
-      "summary": "Article URL: https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/ Comments URL: https://news.ycombinator.com/item?id=50770858 Points: 1 # Comments: 0",
-      "published": "2026-12-05T06:18:34+00:00",
-      "domain": "blog.tiltastech.com",
+      "title": "Kubushka \u2013 Notes on Endless Cubes",
+      "link": "https://kubushka.github.io/Kubushka/",
+      "summary": "Article URL: https://kubushka.github.io/Kubushka/ Comments URL: https://news.ycombinator.com/item?id=50777217 Points: 1 # Comments: 1",
+      "published": "2026-12-05T19:56:51+00:00",
+      "domain": "kubushka.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -227,74 +217,10 @@
       }
     },
     {
-      "title": "GTA VI's lessons for the Chinese gaming industry",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
-      "summary": "Article URL: https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent Comments URL: https://news.ycombinator.com/item?id=50770795 Points...",
-      "published": "2026-12-05T06:08:58+00:00",
-      "domain": "scmp.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "SlimPeak Review: Benefits, Features, Ingredients and Results",
-      "link": "https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp",
-      "summary": "Article URL: https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp Comments URL: https://news.ycombinator.com/item?id=50770765 Points: 1 # Comments: 1",
-      "published": "2026-12-05T06:01:02+00:00",
-      "domain": "open.spotify.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "link": "https://bspicesim.com/",
-      "summary": "Comments",
-      "published": "2026-12-05T04:52:49+00:00",
-      "domain": "bspicesim.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "summary": "Comments",
-      "published": "2026-12-05T04:34:53+00:00",
-      "domain": "nordlenord.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "summary": "Comments",
-      "published": "2026-12-05T01:56:13+00:00",
+      "title": "Show HN: Status Pane \u2013 steer your AI agent's plan in real-time via terminal pane",
+      "link": "https://github.com/naorlov/status-pane",
+      "summary": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and status pane. Works from the box with Rex, iTerm and others a...",
+      "published": "2026-12-05T19:55:52+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -307,11 +233,91 @@
       }
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "link": "https://echo.ls/dots-cwc/",
+      "title": "Philosophy Needs Debate",
+      "link": "https://neonomos.substack.com/p/philosophy-needs-debate",
+      "summary": "Article URL: https://neonomos.substack.com/p/philosophy-needs-debate Comments URL: https://news.ycombinator.com/item?id=50777199 Points: 1 # Comments: 0",
+      "published": "2026-12-05T19:55:23+00:00",
+      "domain": "neonomos.substack.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: The Million Dollar Homepage, but on the Mona Lisa",
+      "link": "https://www.milliondollarmonalisa.com",
+      "summary": "Article URL: https://www.milliondollarmonalisa.com Comments URL: https://news.ycombinator.com/item?id=50777184 Points: 1 # Comments: 0",
+      "published": "2026-12-05T19:54:07+00:00",
+      "domain": "milliondollarmonalisa.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: SN-16C, an HP-16C emulator for macOS checked against HP's firmware",
+      "link": "https://sn16c.com/",
+      "summary": "Hey HN, I built SN-16C, an HP-16C emulator for macOS. Hewlett-Packard made the HP-16C \"Computer Scientist\" from 1982 to 1989. It came out the same year I started programming professionally, and I used...",
+      "published": "2026-12-05T19:53:37+00:00",
+      "domain": "sn16c.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
       "summary": "Comments",
-      "published": "2026-12-05T00:32:42+00:00",
-      "domain": "echo.ls",
+      "published": "2026-12-05T19:12:56+00:00",
+      "domain": "dreamstation.systems",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Comments",
+      "published": "2026-12-05T17:22:31+00:00",
+      "domain": "anthropic.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "summary": "Comments",
+      "published": "2026-12-05T15:38:36+00:00",
+      "domain": "mistral.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -325,10 +331,29 @@
   ],
   "overall_ranked": [
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management...",
-      "published": "2026-12-05T05:51:09+00:00",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves...",
+      "published": "2026-12-05T17:28:53+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 33.0,
+        "overall": 25.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": [
+          "autonomous",
+          "autonomous"
+        ]
+      }
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during...",
+      "published": "2026-12-05T18:12:30+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -341,43 +366,11 @@
       }
     },
     {
-      "title": "Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)",
-      "link": "https://news.ycombinator.com/item?id=50770821",
-      "summary": "Comments URL: https://news.ycombinator.com/item?id=50770821 Points: 1 # Comments: 0",
-      "published": "2026-12-05T06:12:23+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: Is there is any offline password manager that use PQC?",
-      "link": "https://news.ycombinator.com/item?id=50770776",
-      "summary": "The only one I was able to find is Paw, anything else available? Refrance: https://github.com/lucor/paw Comments URL: https://news.ycombinator.com/item?id=50770776 Points: 2 # Comments: 0",
-      "published": "2026-12-05T06:03:52+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
-      "link": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
-      "summary": "Article URL: https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/ Comments URL: https://news.ycombinator.com/item?id=50770858 Points: 1 # Comments: 0",
-      "published": "2026-12-05T06:18:34+00:00",
-      "domain": "blog.tiltastech.com",
+      "title": "Kubushka \u2013 Notes on Endless Cubes",
+      "link": "https://kubushka.github.io/Kubushka/",
+      "summary": "Article URL: https://kubushka.github.io/Kubushka/ Comments URL: https://news.ycombinator.com/item?id=50777217 Points: 1 # Comments: 1",
+      "published": "2026-12-05T19:56:51+00:00",
+      "domain": "kubushka.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -389,74 +382,10 @@
       }
     },
     {
-      "title": "GTA VI's lessons for the Chinese gaming industry",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
-      "summary": "Article URL: https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent Comments URL: https://news.ycombinator.com/item?id=50770795 Points...",
-      "published": "2026-12-05T06:08:58+00:00",
-      "domain": "scmp.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "SlimPeak Review: Benefits, Features, Ingredients and Results",
-      "link": "https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp",
-      "summary": "Article URL: https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp Comments URL: https://news.ycombinator.com/item?id=50770765 Points: 1 # Comments: 1",
-      "published": "2026-12-05T06:01:02+00:00",
-      "domain": "open.spotify.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "link": "https://bspicesim.com/",
-      "summary": "Comments",
-      "published": "2026-12-05T04:52:49+00:00",
-      "domain": "bspicesim.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "summary": "Comments",
-      "published": "2026-12-05T04:34:53+00:00",
-      "domain": "nordlenord.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "summary": "Comments",
-      "published": "2026-12-05T01:56:13+00:00",
+      "title": "Show HN: Status Pane \u2013 steer your AI agent's plan in real-time via terminal pane",
+      "link": "https://github.com/naorlov/status-pane",
+      "summary": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and status pane. Works from the box with Rex, iTerm and others a...",
+      "published": "2026-12-05T19:55:52+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -469,11 +398,91 @@
       }
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "link": "https://echo.ls/dots-cwc/",
+      "title": "Philosophy Needs Debate",
+      "link": "https://neonomos.substack.com/p/philosophy-needs-debate",
+      "summary": "Article URL: https://neonomos.substack.com/p/philosophy-needs-debate Comments URL: https://news.ycombinator.com/item?id=50777199 Points: 1 # Comments: 0",
+      "published": "2026-12-05T19:55:23+00:00",
+      "domain": "neonomos.substack.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: The Million Dollar Homepage, but on the Mona Lisa",
+      "link": "https://www.milliondollarmonalisa.com",
+      "summary": "Article URL: https://www.milliondollarmonalisa.com Comments URL: https://news.ycombinator.com/item?id=50777184 Points: 1 # Comments: 0",
+      "published": "2026-12-05T19:54:07+00:00",
+      "domain": "milliondollarmonalisa.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: SN-16C, an HP-16C emulator for macOS checked against HP's firmware",
+      "link": "https://sn16c.com/",
+      "summary": "Hey HN, I built SN-16C, an HP-16C emulator for macOS. Hewlett-Packard made the HP-16C \"Computer Scientist\" from 1982 to 1989. It came out the same year I started programming professionally, and I used...",
+      "published": "2026-12-05T19:53:37+00:00",
+      "domain": "sn16c.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
       "summary": "Comments",
-      "published": "2026-12-05T00:32:42+00:00",
-      "domain": "echo.ls",
+      "published": "2026-12-05T19:12:56+00:00",
+      "domain": "dreamstation.systems",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Comments",
+      "published": "2026-12-05T17:22:31+00:00",
+      "domain": "anthropic.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "summary": "Comments",
+      "published": "2026-12-05T15:38:36+00:00",
+      "domain": "mistral.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -487,11 +496,11 @@
   ],
   "all_articles": [
     {
-      "title": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
-      "link": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
-      "summary": "Article URL: https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/ Comments URL: https://news.ycombinator.com/item?id=50770858 Points: 1 # Comments: 0",
-      "published": "2026-12-05T06:18:34+00:00",
-      "domain": "blog.tiltastech.com",
+      "title": "Kubushka \u2013 Notes on Endless Cubes",
+      "link": "https://kubushka.github.io/Kubushka/",
+      "summary": "Article URL: https://kubushka.github.io/Kubushka/ Comments URL: https://news.ycombinator.com/item?id=50777217 Points: 1 # Comments: 1",
+      "published": "2026-12-05T19:56:51+00:00",
+      "domain": "kubushka.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -503,122 +512,10 @@
       }
     },
     {
-      "title": "Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)",
-      "link": "https://news.ycombinator.com/item?id=50770821",
-      "summary": "Comments URL: https://news.ycombinator.com/item?id=50770821 Points: 1 # Comments: 0",
-      "published": "2026-12-05T06:12:23+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "GTA VI's lessons for the Chinese gaming industry",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
-      "summary": "Article URL: https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent Comments URL: https://news.ycombinator.com/item?id=50770795 Points...",
-      "published": "2026-12-05T06:08:58+00:00",
-      "domain": "scmp.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: Is there is any offline password manager that use PQC?",
-      "link": "https://news.ycombinator.com/item?id=50770776",
-      "summary": "The only one I was able to find is Paw, anything else available? Refrance: https://github.com/lucor/paw Comments URL: https://news.ycombinator.com/item?id=50770776 Points: 2 # Comments: 0",
-      "published": "2026-12-05T06:03:52+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "SlimPeak Review: Benefits, Features, Ingredients and Results",
-      "link": "https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp",
-      "summary": "Article URL: https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp Comments URL: https://news.ycombinator.com/item?id=50770765 Points: 1 # Comments: 1",
-      "published": "2026-12-05T06:01:02+00:00",
-      "domain": "open.spotify.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management...",
-      "published": "2026-12-05T05:51:09+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "link": "https://bspicesim.com/",
-      "summary": "Comments",
-      "published": "2026-12-05T04:52:49+00:00",
-      "domain": "bspicesim.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "summary": "Comments",
-      "published": "2026-12-05T04:34:53+00:00",
-      "domain": "nordlenord.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "summary": "Comments",
-      "published": "2026-12-05T01:56:13+00:00",
+      "title": "Show HN: Status Pane \u2013 steer your AI agent's plan in real-time via terminal pane",
+      "link": "https://github.com/naorlov/status-pane",
+      "summary": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and status pane. Works from the box with Rex, iTerm and others a...",
+      "published": "2026-12-05T19:55:52+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -631,11 +528,126 @@
       }
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "link": "https://echo.ls/dots-cwc/",
+      "title": "Philosophy Needs Debate",
+      "link": "https://neonomos.substack.com/p/philosophy-needs-debate",
+      "summary": "Article URL: https://neonomos.substack.com/p/philosophy-needs-debate Comments URL: https://news.ycombinator.com/item?id=50777199 Points: 1 # Comments: 0",
+      "published": "2026-12-05T19:55:23+00:00",
+      "domain": "neonomos.substack.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: The Million Dollar Homepage, but on the Mona Lisa",
+      "link": "https://www.milliondollarmonalisa.com",
+      "summary": "Article URL: https://www.milliondollarmonalisa.com Comments URL: https://news.ycombinator.com/item?id=50777184 Points: 1 # Comments: 0",
+      "published": "2026-12-05T19:54:07+00:00",
+      "domain": "milliondollarmonalisa.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: SN-16C, an HP-16C emulator for macOS checked against HP's firmware",
+      "link": "https://sn16c.com/",
+      "summary": "Hey HN, I built SN-16C, an HP-16C emulator for macOS. Hewlett-Packard made the HP-16C \"Computer Scientist\" from 1982 to 1989. It came out the same year I started programming professionally, and I used...",
+      "published": "2026-12-05T19:53:37+00:00",
+      "domain": "sn16c.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
       "summary": "Comments",
-      "published": "2026-12-05T00:32:42+00:00",
-      "domain": "echo.ls",
+      "published": "2026-12-05T19:12:56+00:00",
+      "domain": "dreamstation.systems",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during...",
+      "published": "2026-12-05T18:12:30+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves...",
+      "published": "2026-12-05T17:28:53+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 33.0,
+        "overall": 25.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": [
+          "autonomous",
+          "autonomous"
+        ]
+      }
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Comments",
+      "published": "2026-12-05T17:22:31+00:00",
+      "domain": "anthropic.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "summary": "Comments",
+      "published": "2026-12-05T15:38:36+00:00",
+      "domain": "mistral.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -647,7 +659,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-05T06:28:07.245584",
+  "last_updated": "2026-12-05T19:58:25.996930",
   "stats": {
     "total_feeds": 5,
     "successful": 4,
