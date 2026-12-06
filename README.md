@@ -19,10 +19,10 @@
 - **Summary**: Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said to...
 - [Read more](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
 
-### FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure
-- **Published**: December 05, 2026
-- **Summary**: Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations...
-- [Read more](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)
+### Apple can beat instinct and muse at the personal AI agents game
+- **Published**: December 06, 2026
+- **Summary**: Article URL: https://www.notespink.com Comments URL: https://news.ycombinator.com/item?id=50781419 Points: 1 # Comments: 1
+- [Read more](https://www.notespink.com)
 
 ---
 
