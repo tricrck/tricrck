@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Forward Error Correction for Live Video: When to Use It
-- **Published**: December 06, 2026
-- **Summary**: Article URL: https://www.red5.net/blog/forward-error-correction-live-video-streaming/ Comments URL: https://news.ycombinator.com/item?id=50787018 Poin...
-- **Keywords**: error
-- [Read more](https://www.red5.net/blog/forward-error-correction-live-video-streaming/)
-
 ### OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing
 - **Published**: December 05, 2026
 - **Summary**: Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said to...
 - [Read more](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
+
+### 1. Show HN: pqc – find and fix quantum-vulnerable crypto in code and configs
+- **Published**: December 07, 2026
+- **Summary**: Article URL: https://github.com/YoungsoonLee/pqc Comments URL: https://news.ycombinator.com/item?id=50791861 Points: 1 # Comments: 0
+- [Read more](https://github.com/YoungsoonLee/pqc)
 
 ---
 
