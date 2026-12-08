@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Thank You HN: Six Years of Mathematics
-- **Published**: December 07, 2026
-- **Summary**: Comments
-- [Read more](https://news.ycombinator.com/item?id=50798828)
-
-### Daily routines change with age and responsibilities
+### Nano Banana 3
 - **Published**: December 08, 2026
-- **Summary**: Article URL: https://flowingdata.com/2026/11/18/american-daily-routine-age/ Comments URL: https://news.ycombinator.com/item?id=50803066 Points: 1 # Co...
-- [Read more](https://flowingdata.com/2026/11/18/american-daily-routine-age/)
+- **Summary**: Comments
+- [Read more](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+
+### Create and edit images in Search with Nano Banana 3, our best image model yet.
+- **Published**: December 08, 2026
+- **Summary**: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new
+- [Read more](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
 
 ---
 
