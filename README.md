@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing
-- **Published**: December 05, 2026
-- **Summary**: Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said to...
-- [Read more](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html)
-
-### 1. Show HN: pqc – find and fix quantum-vulnerable crypto in code and configs
+### Thank You HN: Six Years of Mathematics
 - **Published**: December 07, 2026
-- **Summary**: Article URL: https://github.com/YoungsoonLee/pqc Comments URL: https://news.ycombinator.com/item?id=50791861 Points: 1 # Comments: 0
-- [Read more](https://github.com/YoungsoonLee/pqc)
+- **Summary**: Comments
+- [Read more](https://news.ycombinator.com/item?id=50798828)
+
+### Daily routines change with age and responsibilities
+- **Published**: December 08, 2026
+- **Summary**: Article URL: https://flowingdata.com/2026/11/18/american-daily-routine-age/ Comments URL: https://news.ycombinator.com/item?id=50803066 Points: 1 # Co...
+- [Read more](https://flowingdata.com/2026/11/18/american-daily-routine-age/)
 
 ---
 
