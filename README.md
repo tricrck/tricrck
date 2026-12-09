@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Nano Banana 3
-- **Published**: December 08, 2026
-- **Summary**: Comments
-- [Read more](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+### Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign
+- **Published**: December 09, 2026
+- **Summary**: Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations acros...
+- [Read more](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
 
-### Create and edit images in Search with Nano Banana 3, our best image model yet.
-- **Published**: December 08, 2026
-- **Summary**: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new
-- [Read more](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
+### AI'S Jevons Paradox May Be Losing Steam
+- **Published**: December 09, 2026
+- **Summary**: Article URL: https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/ Comments URL: https://news.ycombinator.com/item?id=50828050 Poi...
+- [Read more](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
 
 ---
 
