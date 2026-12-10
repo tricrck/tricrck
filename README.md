@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign
-- **Published**: December 09, 2026
-- **Summary**: Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations acros...
-- [Read more](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
+### The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It
+- **Published**: December 10, 2026
+- **Summary**: Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it c...
+- [Read more](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
 
-### AI'S Jevons Paradox May Be Losing Steam
-- **Published**: December 09, 2026
-- **Summary**: Article URL: https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/ Comments URL: https://news.ycombinator.com/item?id=50828050 Poi...
-- [Read more](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
+### Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
+- **Published**: December 10, 2026
+- **Summary**: Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate...
+- [Read more](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
 
 ---
 
