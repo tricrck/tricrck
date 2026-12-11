@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It
-- **Published**: December 10, 2026
-- **Summary**: Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it c...
-- [Read more](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
+### GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls
+- **Published**: December 11, 2026
+- **Summary**: GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle...
+- [Read more](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
 
-### Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
-- **Published**: December 10, 2026
-- **Summary**: Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate...
-- [Read more](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
+### Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
+- **Published**: December 11, 2026
+- **Summary**: The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the...
+- [Read more](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)
 
 ---
 
