@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls
+### Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
 - **Published**: December 11, 2026
-- **Summary**: GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle...
-- [Read more](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
+- **Summary**: Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based sh...
+- [Read more](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
 
-### Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
-- **Published**: December 11, 2026
-- **Summary**: The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the...
-- [Read more](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)
+### Ask HN: How do App Store and Google Play reviews compare for B2B apps?
+- **Published**: December 12, 2026
+- **Summary**: We’ve shipped custom web applications in healthcare for years, but we’re new to shipping mobile apps. More customers have been asking for them, so we...
+- [Read more](https://news.ycombinator.com/item?id=50862829)
 
 ---
 
