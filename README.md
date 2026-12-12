@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
-- **Published**: December 11, 2026
-- **Summary**: Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based sh...
-- [Read more](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
-
-### Ask HN: How do App Store and Google Play reviews compare for B2B apps?
+### Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps
 - **Published**: December 12, 2026
-- **Summary**: We’ve shipped custom web applications in healthcare for years, but we’re new to shipping mobile apps. More customers have been asking for them, so we...
-- [Read more](https://news.ycombinator.com/item?id=50862829)
+- **Summary**: A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said ye...
+- [Read more](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+
+### HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+- **Published**: December 12, 2026
+- **Summary**: A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said...
+- [Read more](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
 
 ---
 
