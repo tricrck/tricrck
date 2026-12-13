@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps
-- **Published**: December 12, 2026
-- **Summary**: A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said ye...
-- [Read more](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+### China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200
+- **Published**: December 13, 2026
+- **Summary**: A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an ai...
+- [Read more](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
 
-### HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
-- **Published**: December 12, 2026
-- **Summary**: A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said...
-- [Read more](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
+### Ask HN: What are you optimistic about?
+- **Published**: December 13, 2026
+- **Summary**: Comments
+- [Read more](https://news.ycombinator.com/item?id=50872798)
 
 ---
 
