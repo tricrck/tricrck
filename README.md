@@ -14,15 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200
-- **Published**: December 13, 2026
-- **Summary**: A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an ai...
-- [Read more](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
-
-### Ask HN: What are you optimistic about?
-- **Published**: December 13, 2026
+### High Disruption WhatsApp Business API
+- **Published**: December 14, 2026
 - **Summary**: Comments
-- [Read more](https://news.ycombinator.com/item?id=50872798)
+- **Keywords**: disruption
+- [Read more](https://metastatus.com/whatsapp-business-api)
+
+### Ukraine's push for lethality: More than a battlefield tactic
+- **Published**: December 14, 2026
+- **Summary**: Article URL: https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic Comments URL: https://news.ycombi...
+- [Read more](https://www.lowyinstitute.org/the-interpreter/ukraine-push-for-lethality-more-than-a-battlefield-tactic)
 
 ---
 
