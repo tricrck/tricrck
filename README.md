@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication
-- **Published**: December 14, 2026
-- **Summary**: Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious cam...
-- [Read more](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
+### Nscale's Anthropic data center on hold as Nvidia's austerity bites
+- **Published**: December 16, 2026
+- **Summary**: Article URL: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/ Comments URL: https://news.ycombinato...
+- [Read more](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
 
-### Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
-- **Published**: December 14, 2026
-- **Summary**: An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware grou...
-- [Read more](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
+### A more helpful creative agent in Google Flow
+- **Published**: December 15, 2026
+- **Summary**: a video showing the flow launch film
+- [Read more](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
 
 ---
 
