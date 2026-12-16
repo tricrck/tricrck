@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Nscale's Anthropic data center on hold as Nvidia's austerity bites
+### New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
 - **Published**: December 16, 2026
-- **Summary**: Article URL: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/ Comments URL: https://news.ycombinato...
-- [Read more](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
+- **Summary**: Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The...
+- [Read more](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
 
-### A more helpful creative agent in Google Flow
-- **Published**: December 15, 2026
-- **Summary**: a video showing the flow launch film
-- [Read more](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
+### Anthropic API traps: 5x Haiku cliff, cache minimums, and Jan 2027 sunsets
+- **Published**: December 16, 2026
+- **Summary**: Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ymdmbr/anthropic_api_pricing_limits_diff_verified_16_dec/ Comments URL: https://news.ycombina...
+- [Read more](https://www.reddit.com/r/ClaudeAI/comments/1ymdmbr/anthropic_api_pricing_limits_diff_verified_16_dec/)
 
 ---
 
