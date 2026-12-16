@@ -14,15 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection
+### EPA shutting down key tool to fight climate crisis and pollution
 - **Published**: December 16, 2026
-- **Summary**: Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The...
-- [Read more](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html)
+- **Summary**: Article URL: https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive Comments URL: https://news.ycombinator.com/i...
+- **Keywords**: crisis, down
+- [Read more](https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive)
 
-### Anthropic API traps: 5x Haiku cliff, cache minimums, and Jan 2027 sunsets
+### New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions
 - **Published**: December 16, 2026
-- **Summary**: Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ymdmbr/anthropic_api_pricing_limits_diff_verified_16_dec/ Comments URL: https://news.ycombina...
-- [Read more](https://www.reddit.com/r/ClaudeAI/comments/1ymdmbr/anthropic_api_pricing_limits_diff_verified_16_dec/)
+- **Summary**: A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher al...
+- [Read more](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
 
 ---
 
