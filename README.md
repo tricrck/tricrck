@@ -14,15 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions
-- **Published**: December 16, 2026
-- **Summary**: A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher al...
-- [Read more](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
+### Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
+- **Published**: December 17, 2026
+- **Summary**: Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people f...
+- **Keywords**: emergency
+- [Read more](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
 
-### Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
-- **Published**: December 16, 2026
-- **Summary**: Comments
-- [Read more](https://news.ycombinator.com/item?id=50927980)
+### Open models had a moment this year: Here's what you need to know about them
+- **Published**: December 17, 2026
+- **Summary**: Article URL: https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/ Comments URL: https://news....
+- [Read more](https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/)
 
 ---
 
