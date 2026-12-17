@@ -1,26 +1,6 @@
 {
   "chaos_ranked": [
     {
-      "title": "EPA shutting down key tool to fight climate crisis and pollution",
-      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
-      "summary": "Article URL: https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive Comments URL: https://news.ycombinator.com/item?id=50927958 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:42:10+00:00",
-      "domain": "theguardian.com",
-      "scores": {
-        "chaos": 29.7,
-        "anarchy": 3.0,
-        "overall": 16.3
-      },
-      "keywords": {
-        "chaos": [
-          "down",
-          "crisis",
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
       "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker contain...",
@@ -37,9 +17,9 @@
       }
     },
     {
-      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service\u2013your messaging apps, smart home devices, your laptop or your phone\u2013to build surveillance t...",
+      "summary": "Comments",
       "published": "2026-12-16T23:44:46+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
@@ -53,27 +33,91 @@
       }
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+      "link": "https://github.com/RohitEdathil/microapps",
+      "summary": "Article URL: https://github.com/RohitEdathil/microapps Comments URL: https://news.ycombinator.com/item?id=50930828 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:46:07+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "(Not) Solitaire",
+      "link": "https://notsolitaire.com/",
+      "summary": "Article URL: https://notsolitaire.com/ Comments URL: https://news.ycombinator.com/item?id=50930824 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:45:49+00:00",
+      "domain": "notsolitaire.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Epstein Files Unshredded",
+      "link": "https://thijs.net/posts/epstein-files-unshredded",
+      "summary": "Article URL: https://thijs.net/posts/epstein-files-unshredded Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:44:07+00:00",
+      "domain": "thijs.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Core War",
+      "link": "https://crypto.stanford.edu/~blynn/play/redcode.html",
+      "summary": "Article URL: https://crypto.stanford.edu/~blynn/play/redcode.html Comments URL: https://news.ycombinator.com/item?id=50930815 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:43:52+00:00",
+      "domain": "crypto.stanford.edu",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "SphereLUT \u2013 Zero-multiply K(4) LUT LLM runtime in zero-dep C++20",
+      "link": "https://github.com/inSeas0n/SphereLUT",
+      "summary": "Article URL: https://github.com/inSeas0n/SphereLUT Comments URL: https://news.ycombinator.com/item?id=50930806 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:43:08+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
       "summary": "Comments",
-      "published": "2026-12-16T20:07:25+00:00",
-      "domain": "blog.google",
-      "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "PeerLoom: Own your data. Weave your own web",
-      "link": "https://peerloomllc.com/",
-      "summary": "Article URL: https://peerloomllc.com/ Comments URL: https://news.ycombinator.com/item?id=50927960 Points: 1 # Comments: 1",
-      "published": "2026-12-16T23:43:11+00:00",
-      "domain": "peerloomllc.com",
+      "published": "2026-12-17T01:12:08+00:00",
+      "domain": "pgbouncer.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -85,11 +129,11 @@
       }
     },
     {
-      "title": "Rivian Point-to-Point: FAQ",
-      "link": "https://rivian.com/stories/point-to-point-questions-answered",
-      "summary": "Article URL: https://rivian.com/stories/point-to-point-questions-answered Comments URL: https://news.ycombinator.com/item?id=50927949 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:41:26+00:00",
-      "domain": "rivian.com",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "Comments",
+      "published": "2026-12-17T00:04:32+00:00",
+      "domain": "seclists.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -101,59 +145,11 @@
       }
     },
     {
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
-      "link": "https://arxiv.org/abs/2612.25095",
-      "summary": "Article URL: https://arxiv.org/abs/2612.25095 Comments URL: https://news.ycombinator.com/item?id=50927940 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:40:12+00:00",
-      "domain": "arxiv.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Own Your Phone Initiative",
+      "title": "Own Your Phone",
       "link": "https://www.ownyourphone.org/",
       "summary": "Comments",
       "published": "2026-12-16T19:58:25+00:00",
       "domain": "ownyourphone.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "summary": "Comments",
-      "published": "2026-12-16T19:19:40+00:00",
-      "domain": "dbg.re",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "The end of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "summary": "Comments",
-      "published": "2026-12-16T18:58:40+00:00",
-      "domain": "annas-archive.gl",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -183,9 +179,9 @@
       }
     },
     {
-      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service\u2013your messaging apps, smart home devices, your laptop or your phone\u2013to build surveillance t...",
+      "summary": "Comments",
       "published": "2026-12-16T23:44:46+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
@@ -199,11 +195,11 @@
       }
     },
     {
-      "title": "PeerLoom: Own your data. Weave your own web",
-      "link": "https://peerloomllc.com/",
-      "summary": "Article URL: https://peerloomllc.com/ Comments URL: https://news.ycombinator.com/item?id=50927960 Points: 1 # Comments: 1",
-      "published": "2026-12-16T23:43:11+00:00",
-      "domain": "peerloomllc.com",
+      "title": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+      "link": "https://github.com/RohitEdathil/microapps",
+      "summary": "Article URL: https://github.com/RohitEdathil/microapps Comments URL: https://news.ycombinator.com/item?id=50930828 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:46:07+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -215,31 +211,11 @@
       }
     },
     {
-      "title": "EPA shutting down key tool to fight climate crisis and pollution",
-      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
-      "summary": "Article URL: https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive Comments URL: https://news.ycombinator.com/item?id=50927958 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:42:10+00:00",
-      "domain": "theguardian.com",
-      "scores": {
-        "chaos": 29.7,
-        "anarchy": 3.0,
-        "overall": 16.3
-      },
-      "keywords": {
-        "chaos": [
-          "down",
-          "crisis",
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Rivian Point-to-Point: FAQ",
-      "link": "https://rivian.com/stories/point-to-point-questions-answered",
-      "summary": "Article URL: https://rivian.com/stories/point-to-point-questions-answered Comments URL: https://news.ycombinator.com/item?id=50927949 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:41:26+00:00",
-      "domain": "rivian.com",
+      "title": "(Not) Solitaire",
+      "link": "https://notsolitaire.com/",
+      "summary": "Article URL: https://notsolitaire.com/ Comments URL: https://news.ycombinator.com/item?id=50930824 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:45:49+00:00",
+      "domain": "notsolitaire.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -251,11 +227,11 @@
       }
     },
     {
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
-      "link": "https://arxiv.org/abs/2612.25095",
-      "summary": "Article URL: https://arxiv.org/abs/2612.25095 Comments URL: https://news.ycombinator.com/item?id=50927940 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:40:12+00:00",
-      "domain": "arxiv.org",
+      "title": "Epstein Files Unshredded",
+      "link": "https://thijs.net/posts/epstein-files-unshredded",
+      "summary": "Article URL: https://thijs.net/posts/epstein-files-unshredded Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:44:07+00:00",
+      "domain": "thijs.net",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -267,15 +243,47 @@
       }
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Core War",
+      "link": "https://crypto.stanford.edu/~blynn/play/redcode.html",
+      "summary": "Article URL: https://crypto.stanford.edu/~blynn/play/redcode.html Comments URL: https://news.ycombinator.com/item?id=50930815 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:43:52+00:00",
+      "domain": "crypto.stanford.edu",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "SphereLUT \u2013 Zero-multiply K(4) LUT LLM runtime in zero-dep C++20",
+      "link": "https://github.com/inSeas0n/SphereLUT",
+      "summary": "Article URL: https://github.com/inSeas0n/SphereLUT Comments URL: https://news.ycombinator.com/item?id=50930806 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:43:08+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
       "summary": "Comments",
-      "published": "2026-12-16T20:07:25+00:00",
-      "domain": "blog.google",
+      "published": "2026-12-17T01:12:08+00:00",
+      "domain": "pgbouncer.org",
       "scores": {
-        "chaos": 6.0,
+        "chaos": 3.0,
         "anarchy": 3.0,
-        "overall": 4.5
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -283,43 +291,27 @@
       }
     },
     {
-      "title": "Own Your Phone Initiative",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "Comments",
+      "published": "2026-12-17T00:04:32+00:00",
+      "domain": "seclists.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Own Your Phone",
       "link": "https://www.ownyourphone.org/",
       "summary": "Comments",
       "published": "2026-12-16T19:58:25+00:00",
       "domain": "ownyourphone.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "summary": "Comments",
-      "published": "2026-12-16T19:19:40+00:00",
-      "domain": "dbg.re",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "The end of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "summary": "Comments",
-      "published": "2026-12-16T18:58:40+00:00",
-      "domain": "annas-archive.gl",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -333,26 +325,6 @@
   ],
   "overall_ranked": [
     {
-      "title": "EPA shutting down key tool to fight climate crisis and pollution",
-      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
-      "summary": "Article URL: https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive Comments URL: https://news.ycombinator.com/item?id=50927958 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:42:10+00:00",
-      "domain": "theguardian.com",
-      "scores": {
-        "chaos": 29.7,
-        "anarchy": 3.0,
-        "overall": 16.3
-      },
-      "keywords": {
-        "chaos": [
-          "down",
-          "crisis",
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
       "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker contain...",
@@ -369,9 +341,9 @@
       }
     },
     {
-      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service\u2013your messaging apps, smart home devices, your laptop or your phone\u2013to build surveillance t...",
+      "summary": "Comments",
       "published": "2026-12-16T23:44:46+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
@@ -385,27 +357,91 @@
       }
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+      "link": "https://github.com/RohitEdathil/microapps",
+      "summary": "Article URL: https://github.com/RohitEdathil/microapps Comments URL: https://news.ycombinator.com/item?id=50930828 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:46:07+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "(Not) Solitaire",
+      "link": "https://notsolitaire.com/",
+      "summary": "Article URL: https://notsolitaire.com/ Comments URL: https://news.ycombinator.com/item?id=50930824 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:45:49+00:00",
+      "domain": "notsolitaire.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Epstein Files Unshredded",
+      "link": "https://thijs.net/posts/epstein-files-unshredded",
+      "summary": "Article URL: https://thijs.net/posts/epstein-files-unshredded Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:44:07+00:00",
+      "domain": "thijs.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Core War",
+      "link": "https://crypto.stanford.edu/~blynn/play/redcode.html",
+      "summary": "Article URL: https://crypto.stanford.edu/~blynn/play/redcode.html Comments URL: https://news.ycombinator.com/item?id=50930815 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:43:52+00:00",
+      "domain": "crypto.stanford.edu",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "SphereLUT \u2013 Zero-multiply K(4) LUT LLM runtime in zero-dep C++20",
+      "link": "https://github.com/inSeas0n/SphereLUT",
+      "summary": "Article URL: https://github.com/inSeas0n/SphereLUT Comments URL: https://news.ycombinator.com/item?id=50930806 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:43:08+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
       "summary": "Comments",
-      "published": "2026-12-16T20:07:25+00:00",
-      "domain": "blog.google",
-      "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "PeerLoom: Own your data. Weave your own web",
-      "link": "https://peerloomllc.com/",
-      "summary": "Article URL: https://peerloomllc.com/ Comments URL: https://news.ycombinator.com/item?id=50927960 Points: 1 # Comments: 1",
-      "published": "2026-12-16T23:43:11+00:00",
-      "domain": "peerloomllc.com",
+      "published": "2026-12-17T01:12:08+00:00",
+      "domain": "pgbouncer.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -417,11 +453,11 @@
       }
     },
     {
-      "title": "Rivian Point-to-Point: FAQ",
-      "link": "https://rivian.com/stories/point-to-point-questions-answered",
-      "summary": "Article URL: https://rivian.com/stories/point-to-point-questions-answered Comments URL: https://news.ycombinator.com/item?id=50927949 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:41:26+00:00",
-      "domain": "rivian.com",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "Comments",
+      "published": "2026-12-17T00:04:32+00:00",
+      "domain": "seclists.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -433,59 +469,11 @@
       }
     },
     {
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
-      "link": "https://arxiv.org/abs/2612.25095",
-      "summary": "Article URL: https://arxiv.org/abs/2612.25095 Comments URL: https://news.ycombinator.com/item?id=50927940 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:40:12+00:00",
-      "domain": "arxiv.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Own Your Phone Initiative",
+      "title": "Own Your Phone",
       "link": "https://www.ownyourphone.org/",
       "summary": "Comments",
       "published": "2026-12-16T19:58:25+00:00",
       "domain": "ownyourphone.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "summary": "Comments",
-      "published": "2026-12-16T19:19:40+00:00",
-      "domain": "dbg.re",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "The end of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "summary": "Comments",
-      "published": "2026-12-16T18:58:40+00:00",
-      "domain": "annas-archive.gl",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -499,9 +487,121 @@
   ],
   "all_articles": [
     {
-      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+      "title": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+      "link": "https://github.com/RohitEdathil/microapps",
+      "summary": "Article URL: https://github.com/RohitEdathil/microapps Comments URL: https://news.ycombinator.com/item?id=50930828 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:46:07+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "(Not) Solitaire",
+      "link": "https://notsolitaire.com/",
+      "summary": "Article URL: https://notsolitaire.com/ Comments URL: https://news.ycombinator.com/item?id=50930824 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:45:49+00:00",
+      "domain": "notsolitaire.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Epstein Files Unshredded",
+      "link": "https://thijs.net/posts/epstein-files-unshredded",
+      "summary": "Article URL: https://thijs.net/posts/epstein-files-unshredded Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:44:07+00:00",
+      "domain": "thijs.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Core War",
+      "link": "https://crypto.stanford.edu/~blynn/play/redcode.html",
+      "summary": "Article URL: https://crypto.stanford.edu/~blynn/play/redcode.html Comments URL: https://news.ycombinator.com/item?id=50930815 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:43:52+00:00",
+      "domain": "crypto.stanford.edu",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "SphereLUT \u2013 Zero-multiply K(4) LUT LLM runtime in zero-dep C++20",
+      "link": "https://github.com/inSeas0n/SphereLUT",
+      "summary": "Article URL: https://github.com/inSeas0n/SphereLUT Comments URL: https://news.ycombinator.com/item?id=50930806 Points: 1 # Comments: 0",
+      "published": "2026-12-17T04:43:08+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "summary": "Comments",
+      "published": "2026-12-17T01:12:08+00:00",
+      "domain": "pgbouncer.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "Comments",
+      "published": "2026-12-17T00:04:32+00:00",
+      "domain": "seclists.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "link": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service\u2013your messaging apps, smart home devices, your laptop or your phone\u2013to build surveillance t...",
+      "summary": "Comments",
       "published": "2026-12-16T23:44:46+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
@@ -515,91 +615,7 @@
       }
     },
     {
-      "title": "PeerLoom: Own your data. Weave your own web",
-      "link": "https://peerloomllc.com/",
-      "summary": "Article URL: https://peerloomllc.com/ Comments URL: https://news.ycombinator.com/item?id=50927960 Points: 1 # Comments: 1",
-      "published": "2026-12-16T23:43:11+00:00",
-      "domain": "peerloomllc.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "EPA shutting down key tool to fight climate crisis and pollution",
-      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
-      "summary": "Article URL: https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive Comments URL: https://news.ycombinator.com/item?id=50927958 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:42:10+00:00",
-      "domain": "theguardian.com",
-      "scores": {
-        "chaos": 29.7,
-        "anarchy": 3.0,
-        "overall": 16.3
-      },
-      "keywords": {
-        "chaos": [
-          "down",
-          "crisis",
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Rivian Point-to-Point: FAQ",
-      "link": "https://rivian.com/stories/point-to-point-questions-answered",
-      "summary": "Article URL: https://rivian.com/stories/point-to-point-questions-answered Comments URL: https://news.ycombinator.com/item?id=50927949 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:41:26+00:00",
-      "domain": "rivian.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
-      "link": "https://arxiv.org/abs/2612.25095",
-      "summary": "Article URL: https://arxiv.org/abs/2612.25095 Comments URL: https://news.ycombinator.com/item?id=50927940 Points: 1 # Comments: 0",
-      "published": "2026-12-16T23:40:12+00:00",
-      "domain": "arxiv.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "summary": "Comments",
-      "published": "2026-12-16T20:07:25+00:00",
-      "domain": "blog.google",
-      "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Own Your Phone Initiative",
+      "title": "Own Your Phone",
       "link": "https://www.ownyourphone.org/",
       "summary": "Comments",
       "published": "2026-12-16T19:58:25+00:00",
@@ -629,41 +645,9 @@
         "chaos": [],
         "anarchy": []
       }
-    },
-    {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "summary": "Comments",
-      "published": "2026-12-16T19:19:40+00:00",
-      "domain": "dbg.re",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "The end of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "summary": "Comments",
-      "published": "2026-12-16T18:58:40+00:00",
-      "domain": "annas-archive.gl",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
     }
   ],
-  "last_updated": "2026-12-16T23:48:44.217639",
+  "last_updated": "2026-12-17T04:55:44.057687",
   "stats": {
     "total_feeds": 5,
     "successful": 4,
