@@ -14,16 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools
+### Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution
 - **Published**: December 17, 2026
-- **Summary**: Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people f...
-- **Keywords**: emergency
-- [Read more](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
+- **Summary**: A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login neede...
+- **Keywords**: crash
+- [Read more](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
 
-### Open models had a moment this year: Here's what you need to know about them
+### ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories
 - **Published**: December 17, 2026
-- **Summary**: Article URL: https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/ Comments URL: https://news....
-- [Read more](https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/)
+- **Summary**: How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vuln...
+- [Read more](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
 
 ---
 

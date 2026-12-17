@@ -1,45 +1,28 @@
 {
   "chaos_ranked": [
     {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the s...",
-      "published": "2026-12-17T08:01:26+00:00",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by t...",
+      "published": "2026-12-17T19:48:21+00:00",
       "domain": "thehackernews.com",
       "scores": {
-        "chaos": 36.3,
+        "chaos": 29.4,
         "anarchy": 12.0,
-        "overall": 24.1
+        "overall": 20.7
       },
       "keywords": {
         "chaos": [
-          "emergency",
-          "emergency"
+          "crash"
         ],
         "anarchy": []
       }
     },
     {
-      "title": "Open models had a moment this year: Here's what you need to know about them",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "summary": "Article URL: https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/ Comments URL: https://news.ycombinator.com/item?id=50934646 Points: 2 # Comme...",
-      "published": "2026-12-17T12:14:37+00:00",
-      "domain": "arstechnica.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December...",
-      "published": "2026-12-17T08:47:35+00:00",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i...",
+      "published": "2026-12-17T18:55:47+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -52,15 +35,15 @@
       }
     },
     {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday....",
-      "published": "2026-12-17T08:36:28+00:00",
-      "domain": "thehackernews.com",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "published": "2026-12-17T17:00:00+00:00",
+      "domain": "blog.google",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 6.0,
+        "anarchy": 3.0,
+        "overall": 4.5
       },
       "keywords": {
         "chaos": [],
@@ -68,15 +51,15 @@
       }
     },
     {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emira...",
-      "published": "2026-12-17T08:30:11+00:00",
-      "domain": "thehackernews.com",
+      "title": "Hcsec-2026-64 \u2013 Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50943198 Poi...",
+      "published": "2026-12-17T21:42:51+00:00",
+      "domain": "discuss.hashicorp.com",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -84,27 +67,75 @@
       }
     },
     {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "link": "https://news.ycombinator.com/item?id=50933107",
+      "title": "Afaia: Agentic Framework for AI-Driven Analysis",
+      "link": "https://github.com/rodispantelis/AFAIA",
+      "summary": "Article URL: https://github.com/rodispantelis/AFAIA Comments URL: https://news.ycombinator.com/item?id=50943190 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:42:18+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Marshall AI",
+      "link": "https://whoismarshall.com/",
+      "summary": "Article URL: https://whoismarshall.com/ Comments URL: https://news.ycombinator.com/item?id=50943189 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:42:17+00:00",
+      "domain": "whoismarshall.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Industrial USB Duplicator [video]",
+      "link": "https://www.youtube.com/watch?v=jA5wcHCIo5U",
+      "summary": "Article URL: https://www.youtube.com/watch?v=jA5wcHCIo5U Comments URL: https://news.ycombinator.com/item?id=50943181 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:41:36+00:00",
+      "domain": "youtube.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+      "link": "https://wordgap.app/",
+      "summary": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn't find a game like this where you have some starting bounds, any word length, and the alph...",
+      "published": "2026-12-17T21:41:27+00:00",
+      "domain": "wordgap.app",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "summary": "Comments",
-      "published": "2026-12-17T09:18:12+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tektronix TDS3000B) Rotary Encoder Repair",
-      "link": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
-      "summary": "Article URL: https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html Comments URL: https://news.ycombinator.com/item?id=50934692 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:20:08+00:00",
-      "domain": "tomverbeure.github.io",
+      "published": "2026-12-17T20:44:55+00:00",
+      "domain": "nvd.nist.gov",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -116,43 +147,11 @@
       }
     },
     {
-      "title": "Tesla spent 2026 quitting the car business",
-      "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "summary": "Article URL: https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab Comments URL: https://news.ycombinator.com/item?id=50934670 Points: 1 # Comments...",
-      "published": "2026-12-17T12:17:33+00:00",
-      "domain": "theverge.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Quodari is the European platform for easy content sharing and collaboration",
-      "link": "https://quodari.com/en",
-      "summary": "Article URL: https://quodari.com/en Comments URL: https://news.ycombinator.com/item?id=50934649 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:15:09+00:00",
-      "domain": "quodari.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Vector search without a vector index: quantized codecs in ClickHouse",
-      "link": "https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse",
-      "summary": "Article URL: https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse Comments URL: https://news.ycombinator.com/item?id=50934643 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:14:17+00:00",
-      "domain": "clickhouse.com",
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "summary": "Comments",
+      "published": "2026-12-17T18:33:57+00:00",
+      "domain": "mistral.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -166,110 +165,125 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Open models had a moment this year: Here's what you need to know about them",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "summary": "Article URL: https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/ Comments URL: https://news.ycombinator.com/item?id=50934646 Points: 2 # Comme...",
-      "published": "2026-12-17T12:14:37+00:00",
-      "domain": "arstechnica.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December...",
-      "published": "2026-12-17T08:47:35+00:00",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by t...",
+      "published": "2026-12-17T19:48:21+00:00",
       "domain": "thehackernews.com",
       "scores": {
-        "chaos": 18.0,
+        "chaos": 29.4,
         "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday....",
-      "published": "2026-12-17T08:36:28+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emira...",
-      "published": "2026-12-17T08:30:11+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the s...",
-      "published": "2026-12-17T08:01:26+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 36.3,
-        "anarchy": 12.0,
-        "overall": 24.1
+        "overall": 20.7
       },
       "keywords": {
         "chaos": [
-          "emergency",
-          "emergency"
+          "crash"
         ],
         "anarchy": []
       }
     },
     {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "link": "https://news.ycombinator.com/item?id=50933107",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i...",
+      "published": "2026-12-17T18:55:47+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Hcsec-2026-64 \u2013 Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50943198 Poi...",
+      "published": "2026-12-17T21:42:51+00:00",
+      "domain": "discuss.hashicorp.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Afaia: Agentic Framework for AI-Driven Analysis",
+      "link": "https://github.com/rodispantelis/AFAIA",
+      "summary": "Article URL: https://github.com/rodispantelis/AFAIA Comments URL: https://news.ycombinator.com/item?id=50943190 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:42:18+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Marshall AI",
+      "link": "https://whoismarshall.com/",
+      "summary": "Article URL: https://whoismarshall.com/ Comments URL: https://news.ycombinator.com/item?id=50943189 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:42:17+00:00",
+      "domain": "whoismarshall.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Industrial USB Duplicator [video]",
+      "link": "https://www.youtube.com/watch?v=jA5wcHCIo5U",
+      "summary": "Article URL: https://www.youtube.com/watch?v=jA5wcHCIo5U Comments URL: https://news.ycombinator.com/item?id=50943181 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:41:36+00:00",
+      "domain": "youtube.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+      "link": "https://wordgap.app/",
+      "summary": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn't find a game like this where you have some starting bounds, any word length, and the alph...",
+      "published": "2026-12-17T21:41:27+00:00",
+      "domain": "wordgap.app",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "summary": "Comments",
-      "published": "2026-12-17T09:18:12+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tektronix TDS3000B) Rotary Encoder Repair",
-      "link": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
-      "summary": "Article URL: https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html Comments URL: https://news.ycombinator.com/item?id=50934692 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:20:08+00:00",
-      "domain": "tomverbeure.github.io",
+      "published": "2026-12-17T20:44:55+00:00",
+      "domain": "nvd.nist.gov",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -281,11 +295,11 @@
       }
     },
     {
-      "title": "Tesla spent 2026 quitting the car business",
-      "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "summary": "Article URL: https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab Comments URL: https://news.ycombinator.com/item?id=50934670 Points: 1 # Comments...",
-      "published": "2026-12-17T12:17:33+00:00",
-      "domain": "theverge.com",
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "summary": "Comments",
+      "published": "2026-12-17T18:33:57+00:00",
+      "domain": "mistral.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -297,31 +311,15 @@
       }
     },
     {
-      "title": "Quodari is the European platform for easy content sharing and collaboration",
-      "link": "https://quodari.com/en",
-      "summary": "Article URL: https://quodari.com/en Comments URL: https://news.ycombinator.com/item?id=50934649 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:15:09+00:00",
-      "domain": "quodari.com",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "published": "2026-12-17T17:00:00+00:00",
+      "domain": "blog.google",
       "scores": {
-        "chaos": 3.0,
+        "chaos": 6.0,
         "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Vector search without a vector index: quantized codecs in ClickHouse",
-      "link": "https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse",
-      "summary": "Article URL: https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse Comments URL: https://news.ycombinator.com/item?id=50934643 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:14:17+00:00",
-      "domain": "clickhouse.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "overall": 4.5
       },
       "keywords": {
         "chaos": [],
@@ -331,45 +329,28 @@
   ],
   "overall_ranked": [
     {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the s...",
-      "published": "2026-12-17T08:01:26+00:00",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by t...",
+      "published": "2026-12-17T19:48:21+00:00",
       "domain": "thehackernews.com",
       "scores": {
-        "chaos": 36.3,
+        "chaos": 29.4,
         "anarchy": 12.0,
-        "overall": 24.1
+        "overall": 20.7
       },
       "keywords": {
         "chaos": [
-          "emergency",
-          "emergency"
+          "crash"
         ],
         "anarchy": []
       }
     },
     {
-      "title": "Open models had a moment this year: Here's what you need to know about them",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "summary": "Article URL: https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/ Comments URL: https://news.ycombinator.com/item?id=50934646 Points: 2 # Comme...",
-      "published": "2026-12-17T12:14:37+00:00",
-      "domain": "arstechnica.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December...",
-      "published": "2026-12-17T08:47:35+00:00",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i...",
+      "published": "2026-12-17T18:55:47+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -382,15 +363,15 @@
       }
     },
     {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday....",
-      "published": "2026-12-17T08:36:28+00:00",
-      "domain": "thehackernews.com",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "published": "2026-12-17T17:00:00+00:00",
+      "domain": "blog.google",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 6.0,
+        "anarchy": 3.0,
+        "overall": 4.5
       },
       "keywords": {
         "chaos": [],
@@ -398,15 +379,15 @@
       }
     },
     {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emira...",
-      "published": "2026-12-17T08:30:11+00:00",
-      "domain": "thehackernews.com",
+      "title": "Hcsec-2026-64 \u2013 Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50943198 Poi...",
+      "published": "2026-12-17T21:42:51+00:00",
+      "domain": "discuss.hashicorp.com",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -414,27 +395,75 @@
       }
     },
     {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "link": "https://news.ycombinator.com/item?id=50933107",
+      "title": "Afaia: Agentic Framework for AI-Driven Analysis",
+      "link": "https://github.com/rodispantelis/AFAIA",
+      "summary": "Article URL: https://github.com/rodispantelis/AFAIA Comments URL: https://news.ycombinator.com/item?id=50943190 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:42:18+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Marshall AI",
+      "link": "https://whoismarshall.com/",
+      "summary": "Article URL: https://whoismarshall.com/ Comments URL: https://news.ycombinator.com/item?id=50943189 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:42:17+00:00",
+      "domain": "whoismarshall.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Industrial USB Duplicator [video]",
+      "link": "https://www.youtube.com/watch?v=jA5wcHCIo5U",
+      "summary": "Article URL: https://www.youtube.com/watch?v=jA5wcHCIo5U Comments URL: https://news.ycombinator.com/item?id=50943181 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:41:36+00:00",
+      "domain": "youtube.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+      "link": "https://wordgap.app/",
+      "summary": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn't find a game like this where you have some starting bounds, any word length, and the alph...",
+      "published": "2026-12-17T21:41:27+00:00",
+      "domain": "wordgap.app",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "summary": "Comments",
-      "published": "2026-12-17T09:18:12+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tektronix TDS3000B) Rotary Encoder Repair",
-      "link": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
-      "summary": "Article URL: https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html Comments URL: https://news.ycombinator.com/item?id=50934692 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:20:08+00:00",
-      "domain": "tomverbeure.github.io",
+      "published": "2026-12-17T20:44:55+00:00",
+      "domain": "nvd.nist.gov",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -446,43 +475,11 @@
       }
     },
     {
-      "title": "Tesla spent 2026 quitting the car business",
-      "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "summary": "Article URL: https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab Comments URL: https://news.ycombinator.com/item?id=50934670 Points: 1 # Comments...",
-      "published": "2026-12-17T12:17:33+00:00",
-      "domain": "theverge.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Quodari is the European platform for easy content sharing and collaboration",
-      "link": "https://quodari.com/en",
-      "summary": "Article URL: https://quodari.com/en Comments URL: https://news.ycombinator.com/item?id=50934649 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:15:09+00:00",
-      "domain": "quodari.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Vector search without a vector index: quantized codecs in ClickHouse",
-      "link": "https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse",
-      "summary": "Article URL: https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse Comments URL: https://news.ycombinator.com/item?id=50934643 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:14:17+00:00",
-      "domain": "clickhouse.com",
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "summary": "Comments",
+      "published": "2026-12-17T18:33:57+00:00",
+      "domain": "mistral.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -496,11 +493,11 @@
   ],
   "all_articles": [
     {
-      "title": "Tektronix TDS3000B) Rotary Encoder Repair",
-      "link": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
-      "summary": "Article URL: https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html Comments URL: https://news.ycombinator.com/item?id=50934692 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:20:08+00:00",
-      "domain": "tomverbeure.github.io",
+      "title": "Hcsec-2026-64 \u2013 Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50943198 Poi...",
+      "published": "2026-12-17T21:42:51+00:00",
+      "domain": "discuss.hashicorp.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -512,11 +509,11 @@
       }
     },
     {
-      "title": "Tesla spent 2026 quitting the car business",
-      "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "summary": "Article URL: https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab Comments URL: https://news.ycombinator.com/item?id=50934670 Points: 1 # Comments...",
-      "published": "2026-12-17T12:17:33+00:00",
-      "domain": "theverge.com",
+      "title": "Afaia: Agentic Framework for AI-Driven Analysis",
+      "link": "https://github.com/rodispantelis/AFAIA",
+      "summary": "Article URL: https://github.com/rodispantelis/AFAIA Comments URL: https://news.ycombinator.com/item?id=50943190 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:42:18+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -528,11 +525,11 @@
       }
     },
     {
-      "title": "Quodari is the European platform for easy content sharing and collaboration",
-      "link": "https://quodari.com/en",
-      "summary": "Article URL: https://quodari.com/en Comments URL: https://news.ycombinator.com/item?id=50934649 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:15:09+00:00",
-      "domain": "quodari.com",
+      "title": "Marshall AI",
+      "link": "https://whoismarshall.com/",
+      "summary": "Article URL: https://whoismarshall.com/ Comments URL: https://news.ycombinator.com/item?id=50943189 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:42:17+00:00",
+      "domain": "whoismarshall.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -544,27 +541,11 @@
       }
     },
     {
-      "title": "Open models had a moment this year: Here's what you need to know about them",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "summary": "Article URL: https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/ Comments URL: https://news.ycombinator.com/item?id=50934646 Points: 2 # Comme...",
-      "published": "2026-12-17T12:14:37+00:00",
-      "domain": "arstechnica.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Vector search without a vector index: quantized codecs in ClickHouse",
-      "link": "https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse",
-      "summary": "Article URL: https://clickhouse.com/blog/vector-search-without-a-vector-index-quantized-codecs-in-clickhouse Comments URL: https://news.ycombinator.com/item?id=50934643 Points: 1 # Comments: 0",
-      "published": "2026-12-17T12:14:17+00:00",
-      "domain": "clickhouse.com",
+      "title": "Industrial USB Duplicator [video]",
+      "link": "https://www.youtube.com/watch?v=jA5wcHCIo5U",
+      "summary": "Article URL: https://www.youtube.com/watch?v=jA5wcHCIo5U Comments URL: https://news.ycombinator.com/item?id=50943181 Points: 1 # Comments: 0",
+      "published": "2026-12-17T21:41:36+00:00",
+      "domain": "youtube.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -576,15 +557,31 @@
       }
     },
     {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "link": "https://news.ycombinator.com/item?id=50933107",
+      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+      "link": "https://wordgap.app/",
+      "summary": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn't find a game like this where you have some starting bounds, any word length, and the alph...",
+      "published": "2026-12-17T21:41:27+00:00",
+      "domain": "wordgap.app",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "summary": "Comments",
-      "published": "2026-12-17T09:18:12+00:00",
-      "domain": "news.ycombinator.com",
+      "published": "2026-12-17T20:44:55+00:00",
+      "domain": "nvd.nist.gov",
       "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -592,74 +589,73 @@
       }
     },
     {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December...",
-      "published": "2026-12-17T08:47:35+00:00",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by t...",
+      "published": "2026-12-17T19:48:21+00:00",
       "domain": "thehackernews.com",
       "scores": {
-        "chaos": 18.0,
+        "chaos": 29.4,
         "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday....",
-      "published": "2026-12-17T08:36:28+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emira...",
-      "published": "2026-12-17T08:30:11+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the s...",
-      "published": "2026-12-17T08:01:26+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 36.3,
-        "anarchy": 12.0,
-        "overall": 24.1
+        "overall": 20.7
       },
       "keywords": {
         "chaos": [
-          "emergency",
-          "emergency"
+          "crash"
         ],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i...",
+      "published": "2026-12-17T18:55:47+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "summary": "Comments",
+      "published": "2026-12-17T18:33:57+00:00",
+      "domain": "mistral.ai",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "published": "2026-12-17T17:00:00+00:00",
+      "domain": "blog.google",
+      "scores": {
+        "chaos": 6.0,
+        "anarchy": 3.0,
+        "overall": 4.5
+      },
+      "keywords": {
+        "chaos": [],
         "anarchy": []
       }
     }
   ],
-  "last_updated": "2026-12-17T12:31:36.069552",
+  "last_updated": "2026-12-17T21:50:57.282311",
   "stats": {
     "total_feeds": 5,
     "successful": 4,
