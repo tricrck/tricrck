@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution
-- **Published**: December 17, 2026
-- **Summary**: A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login neede...
-- **Keywords**: crash
-- [Read more](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
+### Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0
+- **Published**: December 18, 2026
+- **Summary**: The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and c...
+- [Read more](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
 
-### ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories
-- **Published**: December 17, 2026
-- **Summary**: How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vuln...
-- [Read more](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
+### CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal
+- **Published**: December 18, 2026
+- **Summary**: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Securi...
+- [Read more](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
 
 ---
 

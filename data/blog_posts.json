@@ -1,28 +1,10 @@
 {
   "chaos_ranked": [
     {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by t...",
-      "published": "2026-12-17T19:48:21+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 29.4,
-        "anarchy": 12.0,
-        "overall": 20.7
-      },
-      "keywords": {
-        "chaos": [
-          "crash"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i...",
-      "published": "2026-12-17T18:55:47+00:00",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
+      "published": "2026-12-18T11:13:35+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -35,15 +17,15 @@
       }
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "published": "2026-12-17T17:00:00+00:00",
-      "domain": "blog.google",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp...",
+      "published": "2026-12-18T08:56:08+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -51,15 +33,15 @@
       }
     },
     {
-      "title": "Why Is Anthropic Hiding This Werner Herzog Interview from Us?",
-      "link": "https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870",
-      "summary": "Article URL: https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870 Comments URL: https://news.ycombinator.com/item?id=50946870 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:13:10+00:00",
-      "domain": "gizmodo.com",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor...",
+      "published": "2026-12-18T06:04:58+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -67,15 +49,15 @@
       }
     },
     {
-      "title": "The Game Footage Archive",
-      "link": "https://gamefootage.org/",
-      "summary": "Article URL: https://gamefootage.org/ Comments URL: https://news.ycombinator.com/item?id=50946854 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:09:17+00:00",
-      "domain": "gamefootage.org",
+      "title": "Ask HN: Anyone wrapping coding assistant in API proxy?",
+      "link": "https://news.ycombinator.com/item?id=50950213",
+      "summary": "Get more tokens this way. I assume they have ways of blocking this. Goal would be to use my coding assistant like an OpenAI response format. Comments URL: https://news.ycombinator.com/item?id=50950213...",
+      "published": "2026-12-18T11:57:05+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -83,42 +65,10 @@
       }
     },
     {
-      "title": "NASA's Roman Completes Orbital Insertion Burn, Arrives at L2",
-      "link": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-      "summary": "Article URL: https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/ Comments URL: https://news.ycombinator.com/item?id=50946824 Points: 1 # Comment...",
-      "published": "2026-12-18T04:04:11+00:00",
-      "domain": "science.nasa.gov",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
-      "link": "https://flaremail.app/",
-      "summary": "Article URL: https://flaremail.app/ Comments URL: https://news.ycombinator.com/item?id=50946815 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:02:07+00:00",
-      "domain": "flaremail.app",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Patzer \u2013 self-hosted Chess.com with an AI coach on your own Ollama",
-      "link": "https://github.com/SikamikanikoBG/patzer",
-      "summary": "Article URL: https://github.com/SikamikanikoBG/patzer Comments URL: https://news.ycombinator.com/item?id=50946799 Points: 1 # Comments: 0",
-      "published": "2026-12-18T03:59:41+00:00",
+      "title": "Show HN: SutraDB\u2013Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
+      "link": "https://github.com/Sam-CodesAI/SutraDB",
+      "summary": "Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:55:35+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -131,11 +81,11 @@
       }
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "Comments",
-      "published": "2026-12-17T20:44:55+00:00",
-      "domain": "nvd.nist.gov",
+      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
+      "link": "https://gitlab.com/ocudu/ocudu",
+      "summary": "Article URL: https://gitlab.com/ocudu/ocudu Comments URL: https://news.ycombinator.com/item?id=50950202 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:55:22+00:00",
+      "domain": "gitlab.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -147,11 +97,59 @@
       }
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
+      "title": "Who does Claude 'actually' work for?",
+      "link": "https://techstackups.com/articles/who-does-claude-work-for/",
+      "summary": "Article URL: https://techstackups.com/articles/who-does-claude-work-for/ Comments URL: https://news.ycombinator.com/item?id=50950190 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:53:45+00:00",
+      "domain": "techstackups.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A one-wheeled nomadic trailer to roam the world [video]",
+      "link": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
+      "summary": "Article URL: https://www.youtube.com/watch?v=fpmFhbZmNOQ Comments URL: https://news.ycombinator.com/item?id=50950183 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:53:05+00:00",
+      "domain": "youtube.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
       "summary": "Comments",
-      "published": "2026-12-17T18:33:57+00:00",
-      "domain": "mistral.ai",
+      "published": "2026-12-18T11:30:32+00:00",
+      "domain": "bundestag.de",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "Comments",
+      "published": "2026-12-18T08:44:07+00:00",
+      "domain": "hamel.dev",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -165,28 +163,10 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by t...",
-      "published": "2026-12-17T19:48:21+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 29.4,
-        "anarchy": 12.0,
-        "overall": 20.7
-      },
-      "keywords": {
-        "chaos": [
-          "crash"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i...",
-      "published": "2026-12-17T18:55:47+00:00",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
+      "published": "2026-12-18T11:13:35+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -199,15 +179,15 @@
       }
     },
     {
-      "title": "Why Is Anthropic Hiding This Werner Herzog Interview from Us?",
-      "link": "https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870",
-      "summary": "Article URL: https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870 Comments URL: https://news.ycombinator.com/item?id=50946870 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:13:10+00:00",
-      "domain": "gizmodo.com",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp...",
+      "published": "2026-12-18T08:56:08+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -215,15 +195,15 @@
       }
     },
     {
-      "title": "The Game Footage Archive",
-      "link": "https://gamefootage.org/",
-      "summary": "Article URL: https://gamefootage.org/ Comments URL: https://news.ycombinator.com/item?id=50946854 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:09:17+00:00",
-      "domain": "gamefootage.org",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor...",
+      "published": "2026-12-18T06:04:58+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -231,15 +211,15 @@
       }
     },
     {
-      "title": "NASA's Roman Completes Orbital Insertion Burn, Arrives at L2",
-      "link": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-      "summary": "Article URL: https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/ Comments URL: https://news.ycombinator.com/item?id=50946824 Points: 1 # Comment...",
-      "published": "2026-12-18T04:04:11+00:00",
-      "domain": "science.nasa.gov",
+      "title": "Ask HN: Anyone wrapping coding assistant in API proxy?",
+      "link": "https://news.ycombinator.com/item?id=50950213",
+      "summary": "Get more tokens this way. I assume they have ways of blocking this. Goal would be to use my coding assistant like an OpenAI response format. Comments URL: https://news.ycombinator.com/item?id=50950213...",
+      "published": "2026-12-18T11:57:05+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -247,26 +227,10 @@
       }
     },
     {
-      "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
-      "link": "https://flaremail.app/",
-      "summary": "Article URL: https://flaremail.app/ Comments URL: https://news.ycombinator.com/item?id=50946815 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:02:07+00:00",
-      "domain": "flaremail.app",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Patzer \u2013 self-hosted Chess.com with an AI coach on your own Ollama",
-      "link": "https://github.com/SikamikanikoBG/patzer",
-      "summary": "Article URL: https://github.com/SikamikanikoBG/patzer Comments URL: https://news.ycombinator.com/item?id=50946799 Points: 1 # Comments: 0",
-      "published": "2026-12-18T03:59:41+00:00",
+      "title": "Show HN: SutraDB\u2013Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
+      "link": "https://github.com/Sam-CodesAI/SutraDB",
+      "summary": "Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:55:35+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -279,11 +243,11 @@
       }
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "Comments",
-      "published": "2026-12-17T20:44:55+00:00",
-      "domain": "nvd.nist.gov",
+      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
+      "link": "https://gitlab.com/ocudu/ocudu",
+      "summary": "Article URL: https://gitlab.com/ocudu/ocudu Comments URL: https://news.ycombinator.com/item?id=50950202 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:55:22+00:00",
+      "domain": "gitlab.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -295,11 +259,11 @@
       }
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "summary": "Comments",
-      "published": "2026-12-17T18:33:57+00:00",
-      "domain": "mistral.ai",
+      "title": "Who does Claude 'actually' work for?",
+      "link": "https://techstackups.com/articles/who-does-claude-work-for/",
+      "summary": "Article URL: https://techstackups.com/articles/who-does-claude-work-for/ Comments URL: https://news.ycombinator.com/item?id=50950190 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:53:45+00:00",
+      "domain": "techstackups.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -311,15 +275,47 @@
       }
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "published": "2026-12-17T17:00:00+00:00",
-      "domain": "blog.google",
+      "title": "A one-wheeled nomadic trailer to roam the world [video]",
+      "link": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
+      "summary": "Article URL: https://www.youtube.com/watch?v=fpmFhbZmNOQ Comments URL: https://news.ycombinator.com/item?id=50950183 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:53:05+00:00",
+      "domain": "youtube.com",
       "scores": {
-        "chaos": 6.0,
+        "chaos": 3.0,
         "anarchy": 3.0,
-        "overall": 4.5
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "summary": "Comments",
+      "published": "2026-12-18T11:30:32+00:00",
+      "domain": "bundestag.de",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "Comments",
+      "published": "2026-12-18T08:44:07+00:00",
+      "domain": "hamel.dev",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -329,28 +325,10 @@
   ],
   "overall_ranked": [
     {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by t...",
-      "published": "2026-12-17T19:48:21+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 29.4,
-        "anarchy": 12.0,
-        "overall": 20.7
-      },
-      "keywords": {
-        "chaos": [
-          "crash"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i...",
-      "published": "2026-12-17T18:55:47+00:00",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
+      "published": "2026-12-18T11:13:35+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -363,15 +341,15 @@
       }
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "published": "2026-12-17T17:00:00+00:00",
-      "domain": "blog.google",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp...",
+      "published": "2026-12-18T08:56:08+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -379,15 +357,15 @@
       }
     },
     {
-      "title": "Why Is Anthropic Hiding This Werner Herzog Interview from Us?",
-      "link": "https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870",
-      "summary": "Article URL: https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870 Comments URL: https://news.ycombinator.com/item?id=50946870 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:13:10+00:00",
-      "domain": "gizmodo.com",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor...",
+      "published": "2026-12-18T06:04:58+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -395,15 +373,15 @@
       }
     },
     {
-      "title": "The Game Footage Archive",
-      "link": "https://gamefootage.org/",
-      "summary": "Article URL: https://gamefootage.org/ Comments URL: https://news.ycombinator.com/item?id=50946854 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:09:17+00:00",
-      "domain": "gamefootage.org",
+      "title": "Ask HN: Anyone wrapping coding assistant in API proxy?",
+      "link": "https://news.ycombinator.com/item?id=50950213",
+      "summary": "Get more tokens this way. I assume they have ways of blocking this. Goal would be to use my coding assistant like an OpenAI response format. Comments URL: https://news.ycombinator.com/item?id=50950213...",
+      "published": "2026-12-18T11:57:05+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -411,42 +389,10 @@
       }
     },
     {
-      "title": "NASA's Roman Completes Orbital Insertion Burn, Arrives at L2",
-      "link": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-      "summary": "Article URL: https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/ Comments URL: https://news.ycombinator.com/item?id=50946824 Points: 1 # Comment...",
-      "published": "2026-12-18T04:04:11+00:00",
-      "domain": "science.nasa.gov",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
-      "link": "https://flaremail.app/",
-      "summary": "Article URL: https://flaremail.app/ Comments URL: https://news.ycombinator.com/item?id=50946815 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:02:07+00:00",
-      "domain": "flaremail.app",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Patzer \u2013 self-hosted Chess.com with an AI coach on your own Ollama",
-      "link": "https://github.com/SikamikanikoBG/patzer",
-      "summary": "Article URL: https://github.com/SikamikanikoBG/patzer Comments URL: https://news.ycombinator.com/item?id=50946799 Points: 1 # Comments: 0",
-      "published": "2026-12-18T03:59:41+00:00",
+      "title": "Show HN: SutraDB\u2013Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
+      "link": "https://github.com/Sam-CodesAI/SutraDB",
+      "summary": "Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:55:35+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -459,11 +405,11 @@
       }
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "Comments",
-      "published": "2026-12-17T20:44:55+00:00",
-      "domain": "nvd.nist.gov",
+      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
+      "link": "https://gitlab.com/ocudu/ocudu",
+      "summary": "Article URL: https://gitlab.com/ocudu/ocudu Comments URL: https://news.ycombinator.com/item?id=50950202 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:55:22+00:00",
+      "domain": "gitlab.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -475,11 +421,59 @@
       }
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
+      "title": "Who does Claude 'actually' work for?",
+      "link": "https://techstackups.com/articles/who-does-claude-work-for/",
+      "summary": "Article URL: https://techstackups.com/articles/who-does-claude-work-for/ Comments URL: https://news.ycombinator.com/item?id=50950190 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:53:45+00:00",
+      "domain": "techstackups.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A one-wheeled nomadic trailer to roam the world [video]",
+      "link": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
+      "summary": "Article URL: https://www.youtube.com/watch?v=fpmFhbZmNOQ Comments URL: https://news.ycombinator.com/item?id=50950183 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:53:05+00:00",
+      "domain": "youtube.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
       "summary": "Comments",
-      "published": "2026-12-17T18:33:57+00:00",
-      "domain": "mistral.ai",
+      "published": "2026-12-18T11:30:32+00:00",
+      "domain": "bundestag.de",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "Comments",
+      "published": "2026-12-18T08:44:07+00:00",
+      "domain": "hamel.dev",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -493,15 +487,15 @@
   ],
   "all_articles": [
     {
-      "title": "Why Is Anthropic Hiding This Werner Herzog Interview from Us?",
-      "link": "https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870",
-      "summary": "Article URL: https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870 Comments URL: https://news.ycombinator.com/item?id=50946870 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:13:10+00:00",
-      "domain": "gizmodo.com",
+      "title": "Ask HN: Anyone wrapping coding assistant in API proxy?",
+      "link": "https://news.ycombinator.com/item?id=50950213",
+      "summary": "Get more tokens this way. I assume they have ways of blocking this. Goal would be to use my coding assistant like an OpenAI response format. Comments URL: https://news.ycombinator.com/item?id=50950213...",
+      "published": "2026-12-18T11:57:05+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -509,58 +503,10 @@
       }
     },
     {
-      "title": "The Game Footage Archive",
-      "link": "https://gamefootage.org/",
-      "summary": "Article URL: https://gamefootage.org/ Comments URL: https://news.ycombinator.com/item?id=50946854 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:09:17+00:00",
-      "domain": "gamefootage.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "NASA's Roman Completes Orbital Insertion Burn, Arrives at L2",
-      "link": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-      "summary": "Article URL: https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/ Comments URL: https://news.ycombinator.com/item?id=50946824 Points: 1 # Comment...",
-      "published": "2026-12-18T04:04:11+00:00",
-      "domain": "science.nasa.gov",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
-      "link": "https://flaremail.app/",
-      "summary": "Article URL: https://flaremail.app/ Comments URL: https://news.ycombinator.com/item?id=50946815 Points: 1 # Comments: 0",
-      "published": "2026-12-18T04:02:07+00:00",
-      "domain": "flaremail.app",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Patzer \u2013 self-hosted Chess.com with an AI coach on your own Ollama",
-      "link": "https://github.com/SikamikanikoBG/patzer",
-      "summary": "Article URL: https://github.com/SikamikanikoBG/patzer Comments URL: https://news.ycombinator.com/item?id=50946799 Points: 1 # Comments: 0",
-      "published": "2026-12-18T03:59:41+00:00",
+      "title": "Show HN: SutraDB\u2013Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
+      "link": "https://github.com/Sam-CodesAI/SutraDB",
+      "summary": "Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:55:35+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -573,11 +519,11 @@
       }
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "Comments",
-      "published": "2026-12-17T20:44:55+00:00",
-      "domain": "nvd.nist.gov",
+      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
+      "link": "https://gitlab.com/ocudu/ocudu",
+      "summary": "Article URL: https://gitlab.com/ocudu/ocudu Comments URL: https://news.ycombinator.com/item?id=50950202 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:55:22+00:00",
+      "domain": "gitlab.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -589,28 +535,58 @@
       }
     },
     {
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by t...",
-      "published": "2026-12-17T19:48:21+00:00",
-      "domain": "thehackernews.com",
+      "title": "Who does Claude 'actually' work for?",
+      "link": "https://techstackups.com/articles/who-does-claude-work-for/",
+      "summary": "Article URL: https://techstackups.com/articles/who-does-claude-work-for/ Comments URL: https://news.ycombinator.com/item?id=50950190 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:53:45+00:00",
+      "domain": "techstackups.com",
       "scores": {
-        "chaos": 29.4,
-        "anarchy": 12.0,
-        "overall": 20.7
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
-        "chaos": [
-          "crash"
-        ],
+        "chaos": [],
         "anarchy": []
       }
     },
     {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i...",
-      "published": "2026-12-17T18:55:47+00:00",
+      "title": "A one-wheeled nomadic trailer to roam the world [video]",
+      "link": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
+      "summary": "Article URL: https://www.youtube.com/watch?v=fpmFhbZmNOQ Comments URL: https://news.ycombinator.com/item?id=50950183 Points: 1 # Comments: 0",
+      "published": "2026-12-18T11:53:05+00:00",
+      "domain": "youtube.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "summary": "Comments",
+      "published": "2026-12-18T11:30:32+00:00",
+      "domain": "bundestag.de",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
+      "published": "2026-12-18T11:13:35+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -623,11 +599,27 @@
       }
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp...",
+      "published": "2026-12-18T08:56:08+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
       "summary": "Comments",
-      "published": "2026-12-17T18:33:57+00:00",
-      "domain": "mistral.ai",
+      "published": "2026-12-18T08:44:07+00:00",
+      "domain": "hamel.dev",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -639,15 +631,15 @@
       }
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "published": "2026-12-17T17:00:00+00:00",
-      "domain": "blog.google",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor...",
+      "published": "2026-12-18T06:04:58+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -655,7 +647,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-18T04:17:53.310122",
+  "last_updated": "2026-12-18T12:07:11.650544",
   "stats": {
     "total_feeds": 5,
     "successful": 4,
