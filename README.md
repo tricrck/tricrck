@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0
+### As a swe what do you do in a year?
 - **Published**: December 18, 2026
-- **Summary**: The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and c...
-- [Read more](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
+- **Summary**: ive been experimenting with different ai tools and models since the interception of gpt 3. This is the first time ive really realized that there is no...
+- [Read more](https://news.ycombinator.com/item?id=50957580)
 
-### CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal
+### Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO
 - **Published**: December 18, 2026
-- **Summary**: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Securi...
-- [Read more](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
+- **Summary**: Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news...
+- [Read more](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
 
 ---
 

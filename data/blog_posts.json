@@ -1,58 +1,10 @@
 {
   "chaos_ranked": [
     {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
-      "published": "2026-12-18T11:13:35+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp...",
-      "published": "2026-12-18T08:56:08+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor...",
-      "published": "2026-12-18T06:04:58+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: Anyone wrapping coding assistant in API proxy?",
-      "link": "https://news.ycombinator.com/item?id=50950213",
-      "summary": "Get more tokens this way. I assume they have ways of blocking this. Goal would be to use my coding assistant like an OpenAI response format. Comments URL: https://news.ycombinator.com/item?id=50950213...",
-      "published": "2026-12-18T11:57:05+00:00",
+      "title": "As a swe what do you do in a year?",
+      "link": "https://news.ycombinator.com/item?id=50957580",
+      "summary": "ive been experimenting with different ai tools and models since the interception of gpt 3. This is the first time ive really realized that there is no reason that horisontal agents will take it all. I...",
+      "published": "2026-12-18T21:30:09+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -65,10 +17,106 @@
       }
     },
     {
-      "title": "Show HN: SutraDB\u2013Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
-      "link": "https://github.com/Sam-CodesAI/SutraDB",
-      "summary": "Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:55:35+00:00",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 1 # Comm...",
+      "published": "2026-12-18T21:27:37+00:00",
+      "domain": "reuters.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "First showings of Dune 3 in China reportedly cancelled after Dalai Lama comment",
+      "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "summary": "Article URL: https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment Comments URL: https://news.ycombinator.com/item?id=5...",
+      "published": "2026-12-18T21:26:36+00:00",
+      "domain": "theguardian.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Where did you last see it? Finding a dead AirPod with macOS Bluetooth logs",
+      "link": "https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/",
+      "summary": "Article URL: https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/ Comments URL: https://news.ycombinator.com/item?id=50957532 Points: 1 # Comments: 0",
+      "published": "2026-12-18T21:26:12+00:00",
+      "domain": "matt-harrison.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Janus battery-swap system for electric semi trucks gets government funding",
+      "link": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+      "summary": "Article URL: https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/ Comments URL: https://news.ycombinator.com/item?id=50957519 Points: 1 # Comments...",
+      "published": "2026-12-18T21:25:09+00:00",
+      "domain": "electrek.co",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Comments",
+      "published": "2026-12-18T20:56:56+00:00",
+      "domain": "knoxcall.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Comments",
+      "published": "2026-12-18T20:50:26+00:00",
+      "domain": "cockroachlabs.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Comments",
+      "published": "2026-12-18T19:57:18+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -81,59 +129,11 @@
       }
     },
     {
-      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
-      "link": "https://gitlab.com/ocudu/ocudu",
-      "summary": "Article URL: https://gitlab.com/ocudu/ocudu Comments URL: https://news.ycombinator.com/item?id=50950202 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:55:22+00:00",
-      "domain": "gitlab.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Who does Claude 'actually' work for?",
-      "link": "https://techstackups.com/articles/who-does-claude-work-for/",
-      "summary": "Article URL: https://techstackups.com/articles/who-does-claude-work-for/ Comments URL: https://news.ycombinator.com/item?id=50950190 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:53:45+00:00",
-      "domain": "techstackups.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A one-wheeled nomadic trailer to roam the world [video]",
-      "link": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
-      "summary": "Article URL: https://www.youtube.com/watch?v=fpmFhbZmNOQ Comments URL: https://news.ycombinator.com/item?id=50950183 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:53:05+00:00",
-      "domain": "youtube.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
       "summary": "Comments",
-      "published": "2026-12-18T11:30:32+00:00",
-      "domain": "bundestag.de",
+      "published": "2026-12-18T18:06:01+00:00",
+      "domain": "project-elyx.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -145,11 +145,11 @@
       }
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
       "summary": "Comments",
-      "published": "2026-12-18T08:44:07+00:00",
-      "domain": "hamel.dev",
+      "published": "2026-12-18T18:04:36+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -163,58 +163,10 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
-      "published": "2026-12-18T11:13:35+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp...",
-      "published": "2026-12-18T08:56:08+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor...",
-      "published": "2026-12-18T06:04:58+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: Anyone wrapping coding assistant in API proxy?",
-      "link": "https://news.ycombinator.com/item?id=50950213",
-      "summary": "Get more tokens this way. I assume they have ways of blocking this. Goal would be to use my coding assistant like an OpenAI response format. Comments URL: https://news.ycombinator.com/item?id=50950213...",
-      "published": "2026-12-18T11:57:05+00:00",
+      "title": "As a swe what do you do in a year?",
+      "link": "https://news.ycombinator.com/item?id=50957580",
+      "summary": "ive been experimenting with different ai tools and models since the interception of gpt 3. This is the first time ive really realized that there is no reason that horisontal agents will take it all. I...",
+      "published": "2026-12-18T21:30:09+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -227,10 +179,106 @@
       }
     },
     {
-      "title": "Show HN: SutraDB\u2013Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
-      "link": "https://github.com/Sam-CodesAI/SutraDB",
-      "summary": "Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:55:35+00:00",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 1 # Comm...",
+      "published": "2026-12-18T21:27:37+00:00",
+      "domain": "reuters.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "First showings of Dune 3 in China reportedly cancelled after Dalai Lama comment",
+      "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "summary": "Article URL: https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment Comments URL: https://news.ycombinator.com/item?id=5...",
+      "published": "2026-12-18T21:26:36+00:00",
+      "domain": "theguardian.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Where did you last see it? Finding a dead AirPod with macOS Bluetooth logs",
+      "link": "https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/",
+      "summary": "Article URL: https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/ Comments URL: https://news.ycombinator.com/item?id=50957532 Points: 1 # Comments: 0",
+      "published": "2026-12-18T21:26:12+00:00",
+      "domain": "matt-harrison.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Janus battery-swap system for electric semi trucks gets government funding",
+      "link": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+      "summary": "Article URL: https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/ Comments URL: https://news.ycombinator.com/item?id=50957519 Points: 1 # Comments...",
+      "published": "2026-12-18T21:25:09+00:00",
+      "domain": "electrek.co",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Comments",
+      "published": "2026-12-18T20:56:56+00:00",
+      "domain": "knoxcall.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Comments",
+      "published": "2026-12-18T20:50:26+00:00",
+      "domain": "cockroachlabs.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Comments",
+      "published": "2026-12-18T19:57:18+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -243,59 +291,11 @@
       }
     },
     {
-      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
-      "link": "https://gitlab.com/ocudu/ocudu",
-      "summary": "Article URL: https://gitlab.com/ocudu/ocudu Comments URL: https://news.ycombinator.com/item?id=50950202 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:55:22+00:00",
-      "domain": "gitlab.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Who does Claude 'actually' work for?",
-      "link": "https://techstackups.com/articles/who-does-claude-work-for/",
-      "summary": "Article URL: https://techstackups.com/articles/who-does-claude-work-for/ Comments URL: https://news.ycombinator.com/item?id=50950190 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:53:45+00:00",
-      "domain": "techstackups.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A one-wheeled nomadic trailer to roam the world [video]",
-      "link": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
-      "summary": "Article URL: https://www.youtube.com/watch?v=fpmFhbZmNOQ Comments URL: https://news.ycombinator.com/item?id=50950183 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:53:05+00:00",
-      "domain": "youtube.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
       "summary": "Comments",
-      "published": "2026-12-18T11:30:32+00:00",
-      "domain": "bundestag.de",
+      "published": "2026-12-18T18:06:01+00:00",
+      "domain": "project-elyx.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -307,11 +307,11 @@
       }
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
       "summary": "Comments",
-      "published": "2026-12-18T08:44:07+00:00",
-      "domain": "hamel.dev",
+      "published": "2026-12-18T18:04:36+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -325,58 +325,10 @@
   ],
   "overall_ranked": [
     {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
-      "published": "2026-12-18T11:13:35+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp...",
-      "published": "2026-12-18T08:56:08+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor...",
-      "published": "2026-12-18T06:04:58+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: Anyone wrapping coding assistant in API proxy?",
-      "link": "https://news.ycombinator.com/item?id=50950213",
-      "summary": "Get more tokens this way. I assume they have ways of blocking this. Goal would be to use my coding assistant like an OpenAI response format. Comments URL: https://news.ycombinator.com/item?id=50950213...",
-      "published": "2026-12-18T11:57:05+00:00",
+      "title": "As a swe what do you do in a year?",
+      "link": "https://news.ycombinator.com/item?id=50957580",
+      "summary": "ive been experimenting with different ai tools and models since the interception of gpt 3. This is the first time ive really realized that there is no reason that horisontal agents will take it all. I...",
+      "published": "2026-12-18T21:30:09+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -389,10 +341,106 @@
       }
     },
     {
-      "title": "Show HN: SutraDB\u2013Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
-      "link": "https://github.com/Sam-CodesAI/SutraDB",
-      "summary": "Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:55:35+00:00",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 1 # Comm...",
+      "published": "2026-12-18T21:27:37+00:00",
+      "domain": "reuters.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "First showings of Dune 3 in China reportedly cancelled after Dalai Lama comment",
+      "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "summary": "Article URL: https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment Comments URL: https://news.ycombinator.com/item?id=5...",
+      "published": "2026-12-18T21:26:36+00:00",
+      "domain": "theguardian.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Where did you last see it? Finding a dead AirPod with macOS Bluetooth logs",
+      "link": "https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/",
+      "summary": "Article URL: https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/ Comments URL: https://news.ycombinator.com/item?id=50957532 Points: 1 # Comments: 0",
+      "published": "2026-12-18T21:26:12+00:00",
+      "domain": "matt-harrison.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Janus battery-swap system for electric semi trucks gets government funding",
+      "link": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+      "summary": "Article URL: https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/ Comments URL: https://news.ycombinator.com/item?id=50957519 Points: 1 # Comments...",
+      "published": "2026-12-18T21:25:09+00:00",
+      "domain": "electrek.co",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Comments",
+      "published": "2026-12-18T20:56:56+00:00",
+      "domain": "knoxcall.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Comments",
+      "published": "2026-12-18T20:50:26+00:00",
+      "domain": "cockroachlabs.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Comments",
+      "published": "2026-12-18T19:57:18+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -405,59 +453,11 @@
       }
     },
     {
-      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
-      "link": "https://gitlab.com/ocudu/ocudu",
-      "summary": "Article URL: https://gitlab.com/ocudu/ocudu Comments URL: https://news.ycombinator.com/item?id=50950202 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:55:22+00:00",
-      "domain": "gitlab.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Who does Claude 'actually' work for?",
-      "link": "https://techstackups.com/articles/who-does-claude-work-for/",
-      "summary": "Article URL: https://techstackups.com/articles/who-does-claude-work-for/ Comments URL: https://news.ycombinator.com/item?id=50950190 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:53:45+00:00",
-      "domain": "techstackups.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A one-wheeled nomadic trailer to roam the world [video]",
-      "link": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
-      "summary": "Article URL: https://www.youtube.com/watch?v=fpmFhbZmNOQ Comments URL: https://news.ycombinator.com/item?id=50950183 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:53:05+00:00",
-      "domain": "youtube.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
       "summary": "Comments",
-      "published": "2026-12-18T11:30:32+00:00",
-      "domain": "bundestag.de",
+      "published": "2026-12-18T18:06:01+00:00",
+      "domain": "project-elyx.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -469,11 +469,11 @@
       }
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
       "summary": "Comments",
-      "published": "2026-12-18T08:44:07+00:00",
-      "domain": "hamel.dev",
+      "published": "2026-12-18T18:04:36+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -487,10 +487,10 @@
   ],
   "all_articles": [
     {
-      "title": "Ask HN: Anyone wrapping coding assistant in API proxy?",
-      "link": "https://news.ycombinator.com/item?id=50950213",
-      "summary": "Get more tokens this way. I assume they have ways of blocking this. Goal would be to use my coding assistant like an OpenAI response format. Comments URL: https://news.ycombinator.com/item?id=50950213...",
-      "published": "2026-12-18T11:57:05+00:00",
+      "title": "As a swe what do you do in a year?",
+      "link": "https://news.ycombinator.com/item?id=50957580",
+      "summary": "ive been experimenting with different ai tools and models since the interception of gpt 3. This is the first time ive really realized that there is no reason that horisontal agents will take it all. I...",
+      "published": "2026-12-18T21:30:09+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -503,10 +503,106 @@
       }
     },
     {
-      "title": "Show HN: SutraDB\u2013Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
-      "link": "https://github.com/Sam-CodesAI/SutraDB",
-      "summary": "Article URL: https://github.com/Sam-CodesAI/SutraDB Comments URL: https://news.ycombinator.com/item?id=50950205 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:55:35+00:00",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 1 # Comm...",
+      "published": "2026-12-18T21:27:37+00:00",
+      "domain": "reuters.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "First showings of Dune 3 in China reportedly cancelled after Dalai Lama comment",
+      "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "summary": "Article URL: https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment Comments URL: https://news.ycombinator.com/item?id=5...",
+      "published": "2026-12-18T21:26:36+00:00",
+      "domain": "theguardian.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Where did you last see it? Finding a dead AirPod with macOS Bluetooth logs",
+      "link": "https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/",
+      "summary": "Article URL: https://matt-harrison.com/posts/18-12-26-finding-a-dead-airpod-with-macos-logs/ Comments URL: https://news.ycombinator.com/item?id=50957532 Points: 1 # Comments: 0",
+      "published": "2026-12-18T21:26:12+00:00",
+      "domain": "matt-harrison.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Janus battery-swap system for electric semi trucks gets government funding",
+      "link": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+      "summary": "Article URL: https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/ Comments URL: https://news.ycombinator.com/item?id=50957519 Points: 1 # Comments...",
+      "published": "2026-12-18T21:25:09+00:00",
+      "domain": "electrek.co",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Comments",
+      "published": "2026-12-18T20:56:56+00:00",
+      "domain": "knoxcall.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Comments",
+      "published": "2026-12-18T20:50:26+00:00",
+      "domain": "cockroachlabs.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Comments",
+      "published": "2026-12-18T19:57:18+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -519,59 +615,11 @@
       }
     },
     {
-      "title": "Ocudu is a permissively-licensed, open-source 5G (and beyond)",
-      "link": "https://gitlab.com/ocudu/ocudu",
-      "summary": "Article URL: https://gitlab.com/ocudu/ocudu Comments URL: https://news.ycombinator.com/item?id=50950202 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:55:22+00:00",
-      "domain": "gitlab.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Who does Claude 'actually' work for?",
-      "link": "https://techstackups.com/articles/who-does-claude-work-for/",
-      "summary": "Article URL: https://techstackups.com/articles/who-does-claude-work-for/ Comments URL: https://news.ycombinator.com/item?id=50950190 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:53:45+00:00",
-      "domain": "techstackups.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A one-wheeled nomadic trailer to roam the world [video]",
-      "link": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
-      "summary": "Article URL: https://www.youtube.com/watch?v=fpmFhbZmNOQ Comments URL: https://news.ycombinator.com/item?id=50950183 Points: 1 # Comments: 0",
-      "published": "2026-12-18T11:53:05+00:00",
-      "domain": "youtube.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
       "summary": "Comments",
-      "published": "2026-12-18T11:30:32+00:00",
-      "domain": "bundestag.de",
+      "published": "2026-12-18T18:06:01+00:00",
+      "domain": "project-elyx.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -583,63 +631,15 @@
       }
     },
     {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious...",
-      "published": "2026-12-18T11:13:35+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp...",
-      "published": "2026-12-18T08:56:08+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
       "summary": "Comments",
-      "published": "2026-12-18T08:44:07+00:00",
-      "domain": "hamel.dev",
+      "published": "2026-12-18T18:04:36+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
         "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor...",
-      "published": "2026-12-18T06:04:58+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -647,7 +647,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-18T12:07:11.650544",
+  "last_updated": "2026-12-18T21:39:48.328524",
   "stats": {
     "total_feeds": 5,
     "successful": 4,
