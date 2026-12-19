@@ -19,10 +19,10 @@
 - **Summary**: A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero resear...
 - [Read more](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
 
-### Wix refunded my com domain transfer, locked my account, and now claims ownership
+### Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code
 - **Published**: December 19, 2026
 - **Summary**: Comments
-- [Read more](https://news.ycombinator.com/item?id=50962809)
+- [Read more](https://news.ycombinator.com/item?id=50968353)
 
 ---
 
