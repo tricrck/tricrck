@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Keeps getting 503 error when requesting GPUs
-- **Published**: December 19, 2026
-- **Summary**: Article URL: https://colab.research.google.com/ Comments URL: https://news.ycombinator.com/item?id=50964010 Points: 1 # Comments: 1
-- **Keywords**: error
-- [Read more](https://colab.research.google.com/)
-
 ### Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
 - **Published**: December 19, 2026
 - **Summary**: A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero resear...
 - [Read more](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
+
+### Wix refunded my com domain transfer, locked my account, and now claims ownership
+- **Published**: December 19, 2026
+- **Summary**: Comments
+- [Read more](https://news.ycombinator.com/item?id=50962809)
 
 ---
 
