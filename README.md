@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### As a swe what do you do in a year?
-- **Published**: December 18, 2026
-- **Summary**: ive been experimenting with different ai tools and models since the interception of gpt 3. This is the first time ive really realized that there is no...
-- [Read more](https://news.ycombinator.com/item?id=50957580)
+### Statement on Rescinding Regulation NMS Rules 611 and 610(e)
+- **Published**: December 19, 2026
+- **Summary**: Article URL: https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826 Comments URL: https://news.ycombinator.com/item?i...
+- [Read more](https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826)
 
-### Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO
-- **Published**: December 18, 2026
-- **Summary**: Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news...
-- [Read more](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
+### The Invisible Prison
+- **Published**: December 19, 2026
+- **Summary**: Article URL: https://www.youtube.com/watch?v=8v0lqe8j58Y Comments URL: https://news.ycombinator.com/item?id=50961254 Points: 1 # Comments: 0
+- [Read more](https://www.youtube.com/watch?v=8v0lqe8j58Y)
 
 ---
 
