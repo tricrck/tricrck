@@ -14,11 +14,11 @@
 
 ## 🚨 Tech Stories
 
-### Show HN: A web browser for going down rabbit holes
+### A 17 year old macOS bug
 - **Published**: December 20, 2026
 - **Summary**: Comments
-- **Keywords**: down
-- [Read more](https://news.ycombinator.com/item?id=50975131)
+- **Keywords**: bug
+- [Read more](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 
 ### Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
 - **Published**: December 19, 2026
