@@ -14,15 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code
-- **Published**: December 19, 2026
-- **Summary**: Comments
-- [Read more](https://news.ycombinator.com/item?id=50968353)
-
-### Show HN: DeckLab – Lab for evolving roguelike cards/Jokers
+### Show HN: A web browser for going down rabbit holes
 - **Published**: December 20, 2026
-- **Summary**: Article URL: https://decklab-2vs2.onrender.com/ Comments URL: https://news.ycombinator.com/item?id=50973227 Points: 1 # Comments: 0
-- [Read more](https://decklab-2vs2.onrender.com/)
+- **Summary**: Comments
+- **Keywords**: down
+- [Read more](https://news.ycombinator.com/item?id=50975131)
+
+### Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+- **Published**: December 19, 2026
+- **Summary**: A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero resear...
+- [Read more](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
 
 ---
 
