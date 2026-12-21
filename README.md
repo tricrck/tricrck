@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### The Fastest Inkling 2 Mini on a DGX Spark
+### Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer
 - **Published**: December 21, 2026
-- **Summary**: Article URL: https://twitter.com/itsjeffyang/status/2130698850507882792 Comments URL: https://news.ycombinator.com/item?id=50985527 Points: 1 # Commen...
-- [Read more](https://twitter.com/itsjeffyang/status/2130698850507882792)
+- **Summary**: Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFr...
+- [Read more](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
 
-### FrameSync – An Android app that makes low-FPS videos smoother
+### Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
 - **Published**: December 21, 2026
-- **Summary**: Article URL: https://play.google.com/store/apps/details?id=com.yaswanthstudio.framesync&hl=en_US Comments URL: https://news.ycombinator.com/item?id=50...
-- [Read more](https://play.google.com/store/apps/details?id=com.yaswanthstudio.framesync&hl=en_US)
+- **Summary**: Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, research...
+- [Read more](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
 
 ---
 
