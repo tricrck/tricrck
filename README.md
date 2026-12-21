@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### A 17 year old macOS bug
-- **Published**: December 20, 2026
-- **Summary**: Comments
-- **Keywords**: bug
-- [Read more](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+### The Fastest Inkling 2 Mini on a DGX Spark
+- **Published**: December 21, 2026
+- **Summary**: Article URL: https://twitter.com/itsjeffyang/status/2130698850507882792 Comments URL: https://news.ycombinator.com/item?id=50985527 Points: 1 # Commen...
+- [Read more](https://twitter.com/itsjeffyang/status/2130698850507882792)
 
-### Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
-- **Published**: December 19, 2026
-- **Summary**: A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero resear...
-- [Read more](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html)
+### FrameSync – An Android app that makes low-FPS videos smoother
+- **Published**: December 21, 2026
+- **Summary**: Article URL: https://play.google.com/store/apps/details?id=com.yaswanthstudio.framesync&hl=en_US Comments URL: https://news.ycombinator.com/item?id=50...
+- [Read more](https://play.google.com/store/apps/details?id=com.yaswanthstudio.framesync&hl=en_US)
 
 ---
 
