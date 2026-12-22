@@ -1,10 +1,10 @@
 {
   "chaos_ranked": [
     {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi...",
-      "published": "2026-12-22T12:01:04+00:00",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
+      "published": "2026-12-22T17:42:41+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -17,10 +17,10 @@
       }
     },
     {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode...",
-      "published": "2026-12-22T12:00:00+00:00",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even...",
+      "published": "2026-12-22T17:31:20+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -33,26 +33,10 @@
       }
     },
     {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt...",
-      "published": "2026-12-22T08:51:20+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tell HN: Claude won't convert cm to inches for me",
-      "link": "https://news.ycombinator.com/item?id=51006290",
-      "summary": "I recently asked Claude Haiku 5.5 - what is the standard waist size considered healthy. It was quick to summarise .. below 94 cm .. etc, but here's the problem. I prefer inches. I asked it to convert...",
-      "published": "2026-12-22T13:24:52+00:00",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "link": "https://news.ycombinator.com/item?id=51008888",
+      "summary": "Comments",
+      "published": "2026-12-22T16:16:01+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -65,27 +49,93 @@
       }
     },
     {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "summary": "Article URL: https://social.anoxinon.de/@Codeberg/117831508891479730 Comments URL: https://news.ycombinator.com/item?id=51015022 Points: 3 # Comments: 0",
+      "published": "2026-12-22T22:36:08+00:00",
+      "domain": "social.anoxinon.de",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Finding Bugs Early with AI-Assisted Modeling and Simulation",
+      "link": "https://developer.confluent.io/blog/finding-bugs-early-with-ai/",
+      "summary": "Article URL: https://developer.confluent.io/blog/finding-bugs-early-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51015007 Points: 1 # Comments: 0",
+      "published": "2026-12-22T22:35:14+00:00",
+      "domain": "developer.confluent.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Obvious AutoMerge will insure autonomous code up to 1M",
+      "link": "https://www.obvious.ai/automerge",
+      "summary": "Article URL: https://www.obvious.ai/automerge Comments URL: https://news.ycombinator.com/item?id=51015003 Points: 11 # Comments: 1",
+      "published": "2026-12-22T22:35:04+00:00",
+      "domain": "obvious.ai",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 17.5,
+        "overall": 10.2
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": [
+          "autonomous"
+        ]
+      }
+    },
+    {
+      "title": "Philly homicide detective solves years old cases. Causes tension in squad room",
+      "link": "https://www.inquirer.com/crime/inq2/philadelphia-detective-joe-cremen-homicide-social-media-cases-20261216.html",
+      "summary": "Article URL: https://www.inquirer.com/crime/inq2/philadelphia-detective-joe-cremen-homicide-social-media-cases-20261216.html Comments URL: https://news.ycombinator.com/item?id=51015002 Points: 3 # Com...",
+      "published": "2026-12-22T22:35:01+00:00",
+      "domain": "inquirer.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Breaking Agent Sandboxes, Layer by Layer",
+      "link": "https://blog.verina.io/agent-sandbox-layers/",
+      "summary": "Article URL: https://blog.verina.io/agent-sandbox-layers/ Comments URL: https://news.ycombinator.com/item?id=51014987 Points: 1 # Comments: 0",
+      "published": "2026-12-22T22:34:13+00:00",
+      "domain": "blog.verina.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "summary": "Comments",
-      "published": "2026-12-22T09:36:14+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Review the year behind your Obsidian daily notes",
-      "link": "https://pypi.org/project/yearscope/",
-      "summary": "Article URL: https://pypi.org/project/yearscope/ Comments URL: https://news.ycombinator.com/item?id=51006293 Points: 1 # Comments: 0",
-      "published": "2026-12-22T13:25:06+00:00",
-      "domain": "pypi.org",
+      "published": "2026-12-22T20:33:31+00:00",
+      "domain": "openrouter.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -97,59 +147,11 @@
       }
     },
     {
-      "title": "Show HN: Nginr \u2013 A web server, reverse proxy and load balancer in Rust",
-      "link": "https://github.com/svviitzerland/nginr",
-      "summary": "Article URL: https://github.com/svviitzerland/nginr Comments URL: https://news.ycombinator.com/item?id=51006252 Points: 1 # Comments: 1",
-      "published": "2026-12-22T13:21:48+00:00",
-      "domain": "github.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Blue Planet III",
-      "link": "https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v",
-      "summary": "Article URL: https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v Comments URL: https://news.ycombinator.com/item?id=51006244 Points: 1 # Comments: 1",
-      "published": "2026-12-22T13:20:32+00:00",
-      "domain": "thetimes.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Solo App Developer Income: What 931K Apps Earn",
-      "link": "https://www.appsupa.com/blog/solo-app-developer-income",
-      "summary": "Article URL: https://www.appsupa.com/blog/solo-app-developer-income Comments URL: https://news.ycombinator.com/item?id=51006238 Points: 1 # Comments: 0",
-      "published": "2026-12-22T13:19:46+00:00",
-      "domain": "appsupa.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "link": "https://developer.bosch-homecomfortgroup.com/",
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "summary": "Comments",
-      "published": "2026-12-22T11:36:06+00:00",
-      "domain": "developer.bosch-homecomfortgroup.com",
+      "published": "2026-12-22T19:46:26+00:00",
+      "domain": "space.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -163,10 +165,28 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi...",
-      "published": "2026-12-22T12:01:04+00:00",
+      "title": "Obvious AutoMerge will insure autonomous code up to 1M",
+      "link": "https://www.obvious.ai/automerge",
+      "summary": "Article URL: https://www.obvious.ai/automerge Comments URL: https://news.ycombinator.com/item?id=51015003 Points: 11 # Comments: 1",
+      "published": "2026-12-22T22:35:04+00:00",
+      "domain": "obvious.ai",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 17.5,
+        "overall": 10.2
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": [
+          "autonomous"
+        ]
+      }
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
+      "published": "2026-12-22T17:42:41+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -179,10 +199,10 @@
       }
     },
     {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode...",
-      "published": "2026-12-22T12:00:00+00:00",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even...",
+      "published": "2026-12-22T17:31:20+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -195,26 +215,10 @@
       }
     },
     {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt...",
-      "published": "2026-12-22T08:51:20+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tell HN: Claude won't convert cm to inches for me",
-      "link": "https://news.ycombinator.com/item?id=51006290",
-      "summary": "I recently asked Claude Haiku 5.5 - what is the standard waist size considered healthy. It was quick to summarise .. below 94 cm .. etc, but here's the problem. I prefer inches. I asked it to convert...",
-      "published": "2026-12-22T13:24:52+00:00",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "link": "https://news.ycombinator.com/item?id=51008888",
+      "summary": "Comments",
+      "published": "2026-12-22T16:16:01+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -227,27 +231,75 @@
       }
     },
     {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "summary": "Article URL: https://social.anoxinon.de/@Codeberg/117831508891479730 Comments URL: https://news.ycombinator.com/item?id=51015022 Points: 3 # Comments: 0",
+      "published": "2026-12-22T22:36:08+00:00",
+      "domain": "social.anoxinon.de",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Finding Bugs Early with AI-Assisted Modeling and Simulation",
+      "link": "https://developer.confluent.io/blog/finding-bugs-early-with-ai/",
+      "summary": "Article URL: https://developer.confluent.io/blog/finding-bugs-early-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51015007 Points: 1 # Comments: 0",
+      "published": "2026-12-22T22:35:14+00:00",
+      "domain": "developer.confluent.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Philly homicide detective solves years old cases. Causes tension in squad room",
+      "link": "https://www.inquirer.com/crime/inq2/philadelphia-detective-joe-cremen-homicide-social-media-cases-20261216.html",
+      "summary": "Article URL: https://www.inquirer.com/crime/inq2/philadelphia-detective-joe-cremen-homicide-social-media-cases-20261216.html Comments URL: https://news.ycombinator.com/item?id=51015002 Points: 3 # Com...",
+      "published": "2026-12-22T22:35:01+00:00",
+      "domain": "inquirer.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Breaking Agent Sandboxes, Layer by Layer",
+      "link": "https://blog.verina.io/agent-sandbox-layers/",
+      "summary": "Article URL: https://blog.verina.io/agent-sandbox-layers/ Comments URL: https://news.ycombinator.com/item?id=51014987 Points: 1 # Comments: 0",
+      "published": "2026-12-22T22:34:13+00:00",
+      "domain": "blog.verina.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "summary": "Comments",
-      "published": "2026-12-22T09:36:14+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Review the year behind your Obsidian daily notes",
-      "link": "https://pypi.org/project/yearscope/",
-      "summary": "Article URL: https://pypi.org/project/yearscope/ Comments URL: https://news.ycombinator.com/item?id=51006293 Points: 1 # Comments: 0",
-      "published": "2026-12-22T13:25:06+00:00",
-      "domain": "pypi.org",
+      "published": "2026-12-22T20:33:31+00:00",
+      "domain": "openrouter.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -259,59 +311,11 @@
       }
     },
     {
-      "title": "Show HN: Nginr \u2013 A web server, reverse proxy and load balancer in Rust",
-      "link": "https://github.com/svviitzerland/nginr",
-      "summary": "Article URL: https://github.com/svviitzerland/nginr Comments URL: https://news.ycombinator.com/item?id=51006252 Points: 1 # Comments: 1",
-      "published": "2026-12-22T13:21:48+00:00",
-      "domain": "github.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Blue Planet III",
-      "link": "https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v",
-      "summary": "Article URL: https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v Comments URL: https://news.ycombinator.com/item?id=51006244 Points: 1 # Comments: 1",
-      "published": "2026-12-22T13:20:32+00:00",
-      "domain": "thetimes.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Solo App Developer Income: What 931K Apps Earn",
-      "link": "https://www.appsupa.com/blog/solo-app-developer-income",
-      "summary": "Article URL: https://www.appsupa.com/blog/solo-app-developer-income Comments URL: https://news.ycombinator.com/item?id=51006238 Points: 1 # Comments: 0",
-      "published": "2026-12-22T13:19:46+00:00",
-      "domain": "appsupa.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "link": "https://developer.bosch-homecomfortgroup.com/",
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "summary": "Comments",
-      "published": "2026-12-22T11:36:06+00:00",
-      "domain": "developer.bosch-homecomfortgroup.com",
+      "published": "2026-12-22T19:46:26+00:00",
+      "domain": "space.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -325,10 +329,10 @@
   ],
   "overall_ranked": [
     {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi...",
-      "published": "2026-12-22T12:01:04+00:00",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
+      "published": "2026-12-22T17:42:41+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -341,10 +345,10 @@
       }
     },
     {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode...",
-      "published": "2026-12-22T12:00:00+00:00",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even...",
+      "published": "2026-12-22T17:31:20+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -357,26 +361,10 @@
       }
     },
     {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt...",
-      "published": "2026-12-22T08:51:20+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tell HN: Claude won't convert cm to inches for me",
-      "link": "https://news.ycombinator.com/item?id=51006290",
-      "summary": "I recently asked Claude Haiku 5.5 - what is the standard waist size considered healthy. It was quick to summarise .. below 94 cm .. etc, but here's the problem. I prefer inches. I asked it to convert...",
-      "published": "2026-12-22T13:24:52+00:00",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "link": "https://news.ycombinator.com/item?id=51008888",
+      "summary": "Comments",
+      "published": "2026-12-22T16:16:01+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -389,27 +377,93 @@
       }
     },
     {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
+      "title": "Obvious AutoMerge will insure autonomous code up to 1M",
+      "link": "https://www.obvious.ai/automerge",
+      "summary": "Article URL: https://www.obvious.ai/automerge Comments URL: https://news.ycombinator.com/item?id=51015003 Points: 11 # Comments: 1",
+      "published": "2026-12-22T22:35:04+00:00",
+      "domain": "obvious.ai",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 17.5,
+        "overall": 10.2
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": [
+          "autonomous"
+        ]
+      }
+    },
+    {
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "summary": "Article URL: https://social.anoxinon.de/@Codeberg/117831508891479730 Comments URL: https://news.ycombinator.com/item?id=51015022 Points: 3 # Comments: 0",
+      "published": "2026-12-22T22:36:08+00:00",
+      "domain": "social.anoxinon.de",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Finding Bugs Early with AI-Assisted Modeling and Simulation",
+      "link": "https://developer.confluent.io/blog/finding-bugs-early-with-ai/",
+      "summary": "Article URL: https://developer.confluent.io/blog/finding-bugs-early-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51015007 Points: 1 # Comments: 0",
+      "published": "2026-12-22T22:35:14+00:00",
+      "domain": "developer.confluent.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Philly homicide detective solves years old cases. Causes tension in squad room",
+      "link": "https://www.inquirer.com/crime/inq2/philadelphia-detective-joe-cremen-homicide-social-media-cases-20261216.html",
+      "summary": "Article URL: https://www.inquirer.com/crime/inq2/philadelphia-detective-joe-cremen-homicide-social-media-cases-20261216.html Comments URL: https://news.ycombinator.com/item?id=51015002 Points: 3 # Com...",
+      "published": "2026-12-22T22:35:01+00:00",
+      "domain": "inquirer.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Breaking Agent Sandboxes, Layer by Layer",
+      "link": "https://blog.verina.io/agent-sandbox-layers/",
+      "summary": "Article URL: https://blog.verina.io/agent-sandbox-layers/ Comments URL: https://news.ycombinator.com/item?id=51014987 Points: 1 # Comments: 0",
+      "published": "2026-12-22T22:34:13+00:00",
+      "domain": "blog.verina.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "summary": "Comments",
-      "published": "2026-12-22T09:36:14+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Review the year behind your Obsidian daily notes",
-      "link": "https://pypi.org/project/yearscope/",
-      "summary": "Article URL: https://pypi.org/project/yearscope/ Comments URL: https://news.ycombinator.com/item?id=51006293 Points: 1 # Comments: 0",
-      "published": "2026-12-22T13:25:06+00:00",
-      "domain": "pypi.org",
+      "published": "2026-12-22T20:33:31+00:00",
+      "domain": "openrouter.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -421,59 +475,11 @@
       }
     },
     {
-      "title": "Show HN: Nginr \u2013 A web server, reverse proxy and load balancer in Rust",
-      "link": "https://github.com/svviitzerland/nginr",
-      "summary": "Article URL: https://github.com/svviitzerland/nginr Comments URL: https://news.ycombinator.com/item?id=51006252 Points: 1 # Comments: 1",
-      "published": "2026-12-22T13:21:48+00:00",
-      "domain": "github.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Blue Planet III",
-      "link": "https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v",
-      "summary": "Article URL: https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v Comments URL: https://news.ycombinator.com/item?id=51006244 Points: 1 # Comments: 1",
-      "published": "2026-12-22T13:20:32+00:00",
-      "domain": "thetimes.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Solo App Developer Income: What 931K Apps Earn",
-      "link": "https://www.appsupa.com/blog/solo-app-developer-income",
-      "summary": "Article URL: https://www.appsupa.com/blog/solo-app-developer-income Comments URL: https://news.ycombinator.com/item?id=51006238 Points: 1 # Comments: 0",
-      "published": "2026-12-22T13:19:46+00:00",
-      "domain": "appsupa.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "link": "https://developer.bosch-homecomfortgroup.com/",
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "summary": "Comments",
-      "published": "2026-12-22T11:36:06+00:00",
-      "domain": "developer.bosch-homecomfortgroup.com",
+      "published": "2026-12-22T19:46:26+00:00",
+      "domain": "space.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -487,11 +493,11 @@
   ],
   "all_articles": [
     {
-      "title": "Show HN: Review the year behind your Obsidian daily notes",
-      "link": "https://pypi.org/project/yearscope/",
-      "summary": "Article URL: https://pypi.org/project/yearscope/ Comments URL: https://news.ycombinator.com/item?id=51006293 Points: 1 # Comments: 0",
-      "published": "2026-12-22T13:25:06+00:00",
-      "domain": "pypi.org",
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "summary": "Article URL: https://social.anoxinon.de/@Codeberg/117831508891479730 Comments URL: https://news.ycombinator.com/item?id=51015022 Points: 3 # Comments: 0",
+      "published": "2026-12-22T22:36:08+00:00",
+      "domain": "social.anoxinon.de",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -503,143 +509,145 @@
       }
     },
     {
-      "title": "Tell HN: Claude won't convert cm to inches for me",
-      "link": "https://news.ycombinator.com/item?id=51006290",
-      "summary": "I recently asked Claude Haiku 5.5 - what is the standard waist size considered healthy. It was quick to summarise .. below 94 cm .. etc, but here's the problem. I prefer inches. I asked it to convert...",
-      "published": "2026-12-22T13:24:52+00:00",
+      "title": "Finding Bugs Early with AI-Assisted Modeling and Simulation",
+      "link": "https://developer.confluent.io/blog/finding-bugs-early-with-ai/",
+      "summary": "Article URL: https://developer.confluent.io/blog/finding-bugs-early-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51015007 Points: 1 # Comments: 0",
+      "published": "2026-12-22T22:35:14+00:00",
+      "domain": "developer.confluent.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Obvious AutoMerge will insure autonomous code up to 1M",
+      "link": "https://www.obvious.ai/automerge",
+      "summary": "Article URL: https://www.obvious.ai/automerge Comments URL: https://news.ycombinator.com/item?id=51015003 Points: 11 # Comments: 1",
+      "published": "2026-12-22T22:35:04+00:00",
+      "domain": "obvious.ai",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 17.5,
+        "overall": 10.2
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": [
+          "autonomous"
+        ]
+      }
+    },
+    {
+      "title": "Philly homicide detective solves years old cases. Causes tension in squad room",
+      "link": "https://www.inquirer.com/crime/inq2/philadelphia-detective-joe-cremen-homicide-social-media-cases-20261216.html",
+      "summary": "Article URL: https://www.inquirer.com/crime/inq2/philadelphia-detective-joe-cremen-homicide-social-media-cases-20261216.html Comments URL: https://news.ycombinator.com/item?id=51015002 Points: 3 # Com...",
+      "published": "2026-12-22T22:35:01+00:00",
+      "domain": "inquirer.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Breaking Agent Sandboxes, Layer by Layer",
+      "link": "https://blog.verina.io/agent-sandbox-layers/",
+      "summary": "Article URL: https://blog.verina.io/agent-sandbox-layers/ Comments URL: https://news.ycombinator.com/item?id=51014987 Points: 1 # Comments: 0",
+      "published": "2026-12-22T22:34:13+00:00",
+      "domain": "blog.verina.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "summary": "Comments",
+      "published": "2026-12-22T20:33:31+00:00",
+      "domain": "openrouter.ai",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "summary": "Comments",
+      "published": "2026-12-22T19:46:26+00:00",
+      "domain": "space.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
+      "published": "2026-12-22T17:42:41+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even...",
+      "published": "2026-12-22T17:31:20+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "link": "https://news.ycombinator.com/item?id=51008888",
+      "summary": "Comments",
+      "published": "2026-12-22T16:16:01+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
         "anarchy": 9.0,
         "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Nginr \u2013 A web server, reverse proxy and load balancer in Rust",
-      "link": "https://github.com/svviitzerland/nginr",
-      "summary": "Article URL: https://github.com/svviitzerland/nginr Comments URL: https://news.ycombinator.com/item?id=51006252 Points: 1 # Comments: 1",
-      "published": "2026-12-22T13:21:48+00:00",
-      "domain": "github.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Blue Planet III",
-      "link": "https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v",
-      "summary": "Article URL: https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v Comments URL: https://news.ycombinator.com/item?id=51006244 Points: 1 # Comments: 1",
-      "published": "2026-12-22T13:20:32+00:00",
-      "domain": "thetimes.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Solo App Developer Income: What 931K Apps Earn",
-      "link": "https://www.appsupa.com/blog/solo-app-developer-income",
-      "summary": "Article URL: https://www.appsupa.com/blog/solo-app-developer-income Comments URL: https://news.ycombinator.com/item?id=51006238 Points: 1 # Comments: 0",
-      "published": "2026-12-22T13:19:46+00:00",
-      "domain": "appsupa.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi...",
-      "published": "2026-12-22T12:01:04+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode...",
-      "published": "2026-12-22T12:00:00+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "link": "https://developer.bosch-homecomfortgroup.com/",
-      "summary": "Comments",
-      "published": "2026-12-22T11:36:06+00:00",
-      "domain": "developer.bosch-homecomfortgroup.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
-      "summary": "Comments",
-      "published": "2026-12-22T09:36:14+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt...",
-      "published": "2026-12-22T08:51:20+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -647,7 +655,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-22T13:37:13.519601",
+  "last_updated": "2026-12-22T22:47:58.465327",
   "stats": {
     "total_feeds": 5,
     "successful": 4,

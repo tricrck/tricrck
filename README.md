@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities
+### Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
 - **Published**: December 22, 2026
-- **Summary**: Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titani...
-- [Read more](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html)
+- **Summary**: The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through...
+- [Read more](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
 
-### Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym
+### New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
 - **Published**: December 22, 2026
-- **Summary**: Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS...
-- [Read more](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)
+- **Summary**: Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's us...
+- [Read more](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
 
 ---
 
