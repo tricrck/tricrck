@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer
+### Opus 5.6 blocks any research in number theory and algebraic geometry
 - **Published**: December 21, 2026
-- **Summary**: Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFr...
-- [Read more](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
+- **Summary**: Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 2 # Comments:...
+- [Read more](https://twitter.com/littmath/status/2135122318204526837)
 
-### Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests
+### How AI is changing AI research
 - **Published**: December 21, 2026
-- **Summary**: Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, research...
-- [Read more](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
+- **Summary**: Article URL: https://www.anthropic.com/research/ai-changing-ai-research Comments URL: https://news.ycombinator.com/item?id=50999490 Points: 1 # Commen...
+- [Read more](https://www.anthropic.com/research/ai-changing-ai-research)
 
 ---
 
