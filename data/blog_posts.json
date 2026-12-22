@@ -1,11 +1,91 @@
 {
   "chaos_ranked": [
     {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "link": "https://twitter.com/littmath/status/2135122318204526837",
-      "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 2 # Comments: 0",
-      "published": "2026-12-21T23:59:00+00:00",
-      "domain": "twitter.com",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi...",
+      "published": "2026-12-22T12:01:04+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode...",
+      "published": "2026-12-22T12:00:00+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt...",
+      "published": "2026-12-22T08:51:20+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Claude won't convert cm to inches for me",
+      "link": "https://news.ycombinator.com/item?id=51006290",
+      "summary": "I recently asked Claude Haiku 5.5 - what is the standard waist size considered healthy. It was quick to summarise .. below 94 cm .. etc, but here's the problem. I prefer inches. I asked it to convert...",
+      "published": "2026-12-22T13:24:52+00:00",
+      "domain": "news.ycombinator.com",
+      "scores": {
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
+      "summary": "Comments",
+      "published": "2026-12-22T09:36:14+00:00",
+      "domain": "news.ycombinator.com",
+      "scores": {
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: Review the year behind your Obsidian daily notes",
+      "link": "https://pypi.org/project/yearscope/",
+      "summary": "Article URL: https://pypi.org/project/yearscope/ Comments URL: https://news.ycombinator.com/item?id=51006293 Points: 1 # Comments: 0",
+      "published": "2026-12-22T13:25:06+00:00",
+      "domain": "pypi.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -17,58 +97,10 @@
       }
     },
     {
-      "title": "How AI is changing AI research",
-      "link": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "summary": "Article URL: https://www.anthropic.com/research/ai-changing-ai-research Comments URL: https://news.ycombinator.com/item?id=50999490 Points: 1 # Comments: 0",
-      "published": "2026-12-21T23:58:11+00:00",
-      "domain": "anthropic.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Piloting a speed limit on AI self-improvement",
-      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "summary": "Article URL: https://www.anthropic.com/news/piloting-a-speed-limit Comments URL: https://news.ycombinator.com/item?id=50999483 Points: 2 # Comments: 0",
-      "published": "2026-12-21T23:57:42+00:00",
-      "domain": "anthropic.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Pg_search: Solving pgvector's filtered vector search problem",
-      "link": "https://www.paradedb.com/blog/filter-aware-vector-search",
-      "summary": "Article URL: https://www.paradedb.com/blog/filter-aware-vector-search Comments URL: https://news.ycombinator.com/item?id=50999467 Points: 1 # Comments: 0",
-      "published": "2026-12-21T23:56:17+00:00",
-      "domain": "paradedb.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
-      "link": "https://github.com/smk2016-867548/pi-walk-in-the-park",
-      "summary": "A very simple extension to solve edit/write path, etc. problems with Gemma4 on Pi, until the release of Gemma5 this spring. Gemma4 is still probably the best non-coding local model, even in December 2...",
-      "published": "2026-12-21T23:55:37+00:00",
+      "title": "Show HN: Nginr \u2013 A web server, reverse proxy and load balancer in Rust",
+      "link": "https://github.com/svviitzerland/nginr",
+      "summary": "Article URL: https://github.com/svviitzerland/nginr Comments URL: https://news.ycombinator.com/item?id=51006252 Points: 1 # Comments: 1",
+      "published": "2026-12-22T13:21:48+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -81,11 +113,11 @@
       }
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "summary": "Comments",
-      "published": "2026-12-21T23:34:20+00:00",
-      "domain": "claude.ai",
+      "title": "Blue Planet III",
+      "link": "https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v",
+      "summary": "Article URL: https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v Comments URL: https://news.ycombinator.com/item?id=51006244 Points: 1 # Comments: 1",
+      "published": "2026-12-22T13:20:32+00:00",
+      "domain": "thetimes.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -97,11 +129,11 @@
       }
     },
     {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "summary": "Comments",
-      "published": "2026-12-21T20:57:27+00:00",
-      "domain": "cgd.pt",
+      "title": "Solo App Developer Income: What 931K Apps Earn",
+      "link": "https://www.appsupa.com/blog/solo-app-developer-income",
+      "summary": "Article URL: https://www.appsupa.com/blog/solo-app-developer-income Comments URL: https://news.ycombinator.com/item?id=51006238 Points: 1 # Comments: 0",
+      "published": "2026-12-22T13:19:46+00:00",
+      "domain": "appsupa.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -113,43 +145,11 @@
       }
     },
     {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
       "summary": "Comments",
-      "published": "2026-12-21T20:45:25+00:00",
-      "domain": "jonat.li",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
-      "summary": "Comments",
-      "published": "2026-12-21T19:52:37+00:00",
-      "domain": "commontraces.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "Comments",
-      "published": "2026-12-21T19:36:02+00:00",
-      "domain": "anthropic.com",
+      "published": "2026-12-22T11:36:06+00:00",
+      "domain": "developer.bosch-homecomfortgroup.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -163,11 +163,91 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "link": "https://twitter.com/littmath/status/2135122318204526837",
-      "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 2 # Comments: 0",
-      "published": "2026-12-21T23:59:00+00:00",
-      "domain": "twitter.com",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi...",
+      "published": "2026-12-22T12:01:04+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode...",
+      "published": "2026-12-22T12:00:00+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt...",
+      "published": "2026-12-22T08:51:20+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Claude won't convert cm to inches for me",
+      "link": "https://news.ycombinator.com/item?id=51006290",
+      "summary": "I recently asked Claude Haiku 5.5 - what is the standard waist size considered healthy. It was quick to summarise .. below 94 cm .. etc, but here's the problem. I prefer inches. I asked it to convert...",
+      "published": "2026-12-22T13:24:52+00:00",
+      "domain": "news.ycombinator.com",
+      "scores": {
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
+      "summary": "Comments",
+      "published": "2026-12-22T09:36:14+00:00",
+      "domain": "news.ycombinator.com",
+      "scores": {
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: Review the year behind your Obsidian daily notes",
+      "link": "https://pypi.org/project/yearscope/",
+      "summary": "Article URL: https://pypi.org/project/yearscope/ Comments URL: https://news.ycombinator.com/item?id=51006293 Points: 1 # Comments: 0",
+      "published": "2026-12-22T13:25:06+00:00",
+      "domain": "pypi.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -179,58 +259,10 @@
       }
     },
     {
-      "title": "How AI is changing AI research",
-      "link": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "summary": "Article URL: https://www.anthropic.com/research/ai-changing-ai-research Comments URL: https://news.ycombinator.com/item?id=50999490 Points: 1 # Comments: 0",
-      "published": "2026-12-21T23:58:11+00:00",
-      "domain": "anthropic.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Piloting a speed limit on AI self-improvement",
-      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "summary": "Article URL: https://www.anthropic.com/news/piloting-a-speed-limit Comments URL: https://news.ycombinator.com/item?id=50999483 Points: 2 # Comments: 0",
-      "published": "2026-12-21T23:57:42+00:00",
-      "domain": "anthropic.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Pg_search: Solving pgvector's filtered vector search problem",
-      "link": "https://www.paradedb.com/blog/filter-aware-vector-search",
-      "summary": "Article URL: https://www.paradedb.com/blog/filter-aware-vector-search Comments URL: https://news.ycombinator.com/item?id=50999467 Points: 1 # Comments: 0",
-      "published": "2026-12-21T23:56:17+00:00",
-      "domain": "paradedb.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
-      "link": "https://github.com/smk2016-867548/pi-walk-in-the-park",
-      "summary": "A very simple extension to solve edit/write path, etc. problems with Gemma4 on Pi, until the release of Gemma5 this spring. Gemma4 is still probably the best non-coding local model, even in December 2...",
-      "published": "2026-12-21T23:55:37+00:00",
+      "title": "Show HN: Nginr \u2013 A web server, reverse proxy and load balancer in Rust",
+      "link": "https://github.com/svviitzerland/nginr",
+      "summary": "Article URL: https://github.com/svviitzerland/nginr Comments URL: https://news.ycombinator.com/item?id=51006252 Points: 1 # Comments: 1",
+      "published": "2026-12-22T13:21:48+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -243,11 +275,11 @@
       }
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "summary": "Comments",
-      "published": "2026-12-21T23:34:20+00:00",
-      "domain": "claude.ai",
+      "title": "Blue Planet III",
+      "link": "https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v",
+      "summary": "Article URL: https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v Comments URL: https://news.ycombinator.com/item?id=51006244 Points: 1 # Comments: 1",
+      "published": "2026-12-22T13:20:32+00:00",
+      "domain": "thetimes.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -259,11 +291,11 @@
       }
     },
     {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "summary": "Comments",
-      "published": "2026-12-21T20:57:27+00:00",
-      "domain": "cgd.pt",
+      "title": "Solo App Developer Income: What 931K Apps Earn",
+      "link": "https://www.appsupa.com/blog/solo-app-developer-income",
+      "summary": "Article URL: https://www.appsupa.com/blog/solo-app-developer-income Comments URL: https://news.ycombinator.com/item?id=51006238 Points: 1 # Comments: 0",
+      "published": "2026-12-22T13:19:46+00:00",
+      "domain": "appsupa.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -275,43 +307,11 @@
       }
     },
     {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
       "summary": "Comments",
-      "published": "2026-12-21T20:45:25+00:00",
-      "domain": "jonat.li",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
-      "summary": "Comments",
-      "published": "2026-12-21T19:52:37+00:00",
-      "domain": "commontraces.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "Comments",
-      "published": "2026-12-21T19:36:02+00:00",
-      "domain": "anthropic.com",
+      "published": "2026-12-22T11:36:06+00:00",
+      "domain": "developer.bosch-homecomfortgroup.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -325,11 +325,91 @@
   ],
   "overall_ranked": [
     {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "link": "https://twitter.com/littmath/status/2135122318204526837",
-      "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 2 # Comments: 0",
-      "published": "2026-12-21T23:59:00+00:00",
-      "domain": "twitter.com",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi...",
+      "published": "2026-12-22T12:01:04+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode...",
+      "published": "2026-12-22T12:00:00+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt...",
+      "published": "2026-12-22T08:51:20+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Claude won't convert cm to inches for me",
+      "link": "https://news.ycombinator.com/item?id=51006290",
+      "summary": "I recently asked Claude Haiku 5.5 - what is the standard waist size considered healthy. It was quick to summarise .. below 94 cm .. etc, but here's the problem. I prefer inches. I asked it to convert...",
+      "published": "2026-12-22T13:24:52+00:00",
+      "domain": "news.ycombinator.com",
+      "scores": {
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
+      "summary": "Comments",
+      "published": "2026-12-22T09:36:14+00:00",
+      "domain": "news.ycombinator.com",
+      "scores": {
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: Review the year behind your Obsidian daily notes",
+      "link": "https://pypi.org/project/yearscope/",
+      "summary": "Article URL: https://pypi.org/project/yearscope/ Comments URL: https://news.ycombinator.com/item?id=51006293 Points: 1 # Comments: 0",
+      "published": "2026-12-22T13:25:06+00:00",
+      "domain": "pypi.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -341,58 +421,10 @@
       }
     },
     {
-      "title": "How AI is changing AI research",
-      "link": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "summary": "Article URL: https://www.anthropic.com/research/ai-changing-ai-research Comments URL: https://news.ycombinator.com/item?id=50999490 Points: 1 # Comments: 0",
-      "published": "2026-12-21T23:58:11+00:00",
-      "domain": "anthropic.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Piloting a speed limit on AI self-improvement",
-      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "summary": "Article URL: https://www.anthropic.com/news/piloting-a-speed-limit Comments URL: https://news.ycombinator.com/item?id=50999483 Points: 2 # Comments: 0",
-      "published": "2026-12-21T23:57:42+00:00",
-      "domain": "anthropic.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Pg_search: Solving pgvector's filtered vector search problem",
-      "link": "https://www.paradedb.com/blog/filter-aware-vector-search",
-      "summary": "Article URL: https://www.paradedb.com/blog/filter-aware-vector-search Comments URL: https://news.ycombinator.com/item?id=50999467 Points: 1 # Comments: 0",
-      "published": "2026-12-21T23:56:17+00:00",
-      "domain": "paradedb.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
-      "link": "https://github.com/smk2016-867548/pi-walk-in-the-park",
-      "summary": "A very simple extension to solve edit/write path, etc. problems with Gemma4 on Pi, until the release of Gemma5 this spring. Gemma4 is still probably the best non-coding local model, even in December 2...",
-      "published": "2026-12-21T23:55:37+00:00",
+      "title": "Show HN: Nginr \u2013 A web server, reverse proxy and load balancer in Rust",
+      "link": "https://github.com/svviitzerland/nginr",
+      "summary": "Article URL: https://github.com/svviitzerland/nginr Comments URL: https://news.ycombinator.com/item?id=51006252 Points: 1 # Comments: 1",
+      "published": "2026-12-22T13:21:48+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -405,11 +437,11 @@
       }
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "summary": "Comments",
-      "published": "2026-12-21T23:34:20+00:00",
-      "domain": "claude.ai",
+      "title": "Blue Planet III",
+      "link": "https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v",
+      "summary": "Article URL: https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v Comments URL: https://news.ycombinator.com/item?id=51006244 Points: 1 # Comments: 1",
+      "published": "2026-12-22T13:20:32+00:00",
+      "domain": "thetimes.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -421,11 +453,11 @@
       }
     },
     {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "summary": "Comments",
-      "published": "2026-12-21T20:57:27+00:00",
-      "domain": "cgd.pt",
+      "title": "Solo App Developer Income: What 931K Apps Earn",
+      "link": "https://www.appsupa.com/blog/solo-app-developer-income",
+      "summary": "Article URL: https://www.appsupa.com/blog/solo-app-developer-income Comments URL: https://news.ycombinator.com/item?id=51006238 Points: 1 # Comments: 0",
+      "published": "2026-12-22T13:19:46+00:00",
+      "domain": "appsupa.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -437,43 +469,11 @@
       }
     },
     {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
       "summary": "Comments",
-      "published": "2026-12-21T20:45:25+00:00",
-      "domain": "jonat.li",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
-      "summary": "Comments",
-      "published": "2026-12-21T19:52:37+00:00",
-      "domain": "commontraces.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "Comments",
-      "published": "2026-12-21T19:36:02+00:00",
-      "domain": "anthropic.com",
+      "published": "2026-12-22T11:36:06+00:00",
+      "domain": "developer.bosch-homecomfortgroup.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -487,11 +487,11 @@
   ],
   "all_articles": [
     {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "link": "https://twitter.com/littmath/status/2135122318204526837",
-      "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 2 # Comments: 0",
-      "published": "2026-12-21T23:59:00+00:00",
-      "domain": "twitter.com",
+      "title": "Show HN: Review the year behind your Obsidian daily notes",
+      "link": "https://pypi.org/project/yearscope/",
+      "summary": "Article URL: https://pypi.org/project/yearscope/ Comments URL: https://news.ycombinator.com/item?id=51006293 Points: 1 # Comments: 0",
+      "published": "2026-12-22T13:25:06+00:00",
+      "domain": "pypi.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -503,15 +503,15 @@
       }
     },
     {
-      "title": "How AI is changing AI research",
-      "link": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "summary": "Article URL: https://www.anthropic.com/research/ai-changing-ai-research Comments URL: https://news.ycombinator.com/item?id=50999490 Points: 1 # Comments: 0",
-      "published": "2026-12-21T23:58:11+00:00",
-      "domain": "anthropic.com",
+      "title": "Tell HN: Claude won't convert cm to inches for me",
+      "link": "https://news.ycombinator.com/item?id=51006290",
+      "summary": "I recently asked Claude Haiku 5.5 - what is the standard waist size considered healthy. It was quick to summarise .. below 94 cm .. etc, but here's the problem. I prefer inches. I asked it to convert...",
+      "published": "2026-12-22T13:24:52+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -519,42 +519,10 @@
       }
     },
     {
-      "title": "Piloting a speed limit on AI self-improvement",
-      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "summary": "Article URL: https://www.anthropic.com/news/piloting-a-speed-limit Comments URL: https://news.ycombinator.com/item?id=50999483 Points: 2 # Comments: 0",
-      "published": "2026-12-21T23:57:42+00:00",
-      "domain": "anthropic.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Pg_search: Solving pgvector's filtered vector search problem",
-      "link": "https://www.paradedb.com/blog/filter-aware-vector-search",
-      "summary": "Article URL: https://www.paradedb.com/blog/filter-aware-vector-search Comments URL: https://news.ycombinator.com/item?id=50999467 Points: 1 # Comments: 0",
-      "published": "2026-12-21T23:56:17+00:00",
-      "domain": "paradedb.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)",
-      "link": "https://github.com/smk2016-867548/pi-walk-in-the-park",
-      "summary": "A very simple extension to solve edit/write path, etc. problems with Gemma4 on Pi, until the release of Gemma5 this spring. Gemma4 is still probably the best non-coding local model, even in December 2...",
-      "published": "2026-12-21T23:55:37+00:00",
+      "title": "Show HN: Nginr \u2013 A web server, reverse proxy and load balancer in Rust",
+      "link": "https://github.com/svviitzerland/nginr",
+      "summary": "Article URL: https://github.com/svviitzerland/nginr Comments URL: https://news.ycombinator.com/item?id=51006252 Points: 1 # Comments: 1",
+      "published": "2026-12-22T13:21:48+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -567,11 +535,11 @@
       }
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "summary": "Comments",
-      "published": "2026-12-21T23:34:20+00:00",
-      "domain": "claude.ai",
+      "title": "Blue Planet III",
+      "link": "https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v",
+      "summary": "Article URL: https://www.thetimes.com/culture/tv-radio/article/blue-planet-iii-review-rjfv7273v Comments URL: https://news.ycombinator.com/item?id=51006244 Points: 1 # Comments: 1",
+      "published": "2026-12-22T13:20:32+00:00",
+      "domain": "thetimes.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -583,11 +551,11 @@
       }
     },
     {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "summary": "Comments",
-      "published": "2026-12-21T20:57:27+00:00",
-      "domain": "cgd.pt",
+      "title": "Solo App Developer Income: What 931K Apps Earn",
+      "link": "https://www.appsupa.com/blog/solo-app-developer-income",
+      "summary": "Article URL: https://www.appsupa.com/blog/solo-app-developer-income Comments URL: https://news.ycombinator.com/item?id=51006238 Points: 1 # Comments: 0",
+      "published": "2026-12-22T13:19:46+00:00",
+      "domain": "appsupa.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -599,11 +567,43 @@
       }
     },
     {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi...",
+      "published": "2026-12-22T12:01:04+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language mode...",
+      "published": "2026-12-22T12:00:00+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
       "summary": "Comments",
-      "published": "2026-12-21T20:45:25+00:00",
-      "domain": "jonat.li",
+      "published": "2026-12-22T11:36:06+00:00",
+      "domain": "developer.bosch-homecomfortgroup.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -615,15 +615,15 @@
       }
     },
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
       "summary": "Comments",
-      "published": "2026-12-21T19:52:37+00:00",
-      "domain": "commontraces.org",
+      "published": "2026-12-22T09:36:14+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -631,15 +631,15 @@
       }
     },
     {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "Comments",
-      "published": "2026-12-21T19:36:02+00:00",
-      "domain": "anthropic.com",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt...",
+      "published": "2026-12-22T08:51:20+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -647,7 +647,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-22T00:08:10.369120",
+  "last_updated": "2026-12-22T13:37:13.519601",
   "stats": {
     "total_feeds": 5,
     "successful": 4,

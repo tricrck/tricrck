@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Opus 5.6 blocks any research in number theory and algebraic geometry
-- **Published**: December 21, 2026
-- **Summary**: Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 2 # Comments:...
-- [Read more](https://twitter.com/littmath/status/2135122318204526837)
+### Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities
+- **Published**: December 22, 2026
+- **Summary**: Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titani...
+- [Read more](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html)
 
-### How AI is changing AI research
-- **Published**: December 21, 2026
-- **Summary**: Article URL: https://www.anthropic.com/research/ai-changing-ai-research Comments URL: https://news.ycombinator.com/item?id=50999490 Points: 1 # Commen...
-- [Read more](https://www.anthropic.com/research/ai-changing-ai-research)
+### Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym
+- **Published**: December 22, 2026
+- **Summary**: Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS...
+- [Read more](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)
 
 ---
 
