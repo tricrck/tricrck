@@ -1,10 +1,10 @@
 {
   "chaos_ranked": [
     {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
-      "published": "2026-12-22T17:42:41+00:00",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated....",
+      "published": "2026-12-23T12:56:04+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -17,10 +17,10 @@
       }
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even...",
-      "published": "2026-12-22T17:31:20+00:00",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unpri...",
+      "published": "2026-12-23T12:16:48+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -33,15 +33,15 @@
       }
     },
     {
-      "title": "Ask HN: Why don't we accelerate AI faster?",
-      "link": "https://news.ycombinator.com/item?id=51018530",
-      "summary": "I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solv...",
-      "published": "2026-12-23T04:54:25+00:00",
-      "domain": "news.ycombinator.com",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing...",
+      "published": "2026-12-23T12:09:21+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -49,15 +49,15 @@
       }
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "Comments",
-      "published": "2026-12-23T00:28:03+00:00",
-      "domain": "news.ycombinator.com",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session t...",
+      "published": "2026-12-23T11:43:04+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -65,11 +65,27 @@
       }
     },
     {
-      "title": "Forkejo: Security-Focused Forgejo Fork",
-      "link": "https://forkejo.org/forkejo/forkejo",
-      "summary": "Article URL: https://forkejo.org/forkejo/forkejo Comments URL: https://news.ycombinator.com/item?id=51018558 Points: 1 # Comments: 0",
-      "published": "2026-12-23T05:00:20+00:00",
-      "domain": "forkejo.org",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej T...",
+      "published": "2026-12-23T11:41:17+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "SketchUp for Woodworkers",
+      "link": "https://benchup.io/",
+      "summary": "Article URL: https://benchup.io/ Comments URL: https://news.ycombinator.com/item?id=51022546 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:06:42+00:00",
+      "domain": "benchup.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -81,10 +97,10 @@
       }
     },
     {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51018540 Points: 1 # Comme...",
-      "published": "2026-12-23T04:55:36+00:00",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51022545 Points: 1 # Comme...",
+      "published": "2026-12-23T13:06:35+00:00",
       "domain": "bleepingcomputer.com",
       "scores": {
         "chaos": 3.0,
@@ -97,11 +113,11 @@
       }
     },
     {
-      "title": "Einstein and G\u00f6del, Reversed",
-      "link": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
-      "summary": "Article URL: https://mikecaulfield.substack.com/p/einstein-and-godel-reversed Comments URL: https://news.ycombinator.com/item?id=51018510 Points: 1 # Comments: 0",
-      "published": "2026-12-23T04:50:36+00:00",
-      "domain": "mikecaulfield.substack.com",
+      "title": "Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach",
+      "link": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
+      "summary": "Article URL: https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/ Comments URL: https://news.ycombinator.com/item?id=51022533 Points: 1 # Comments...",
+      "published": "2026-12-23T13:05:20+00:00",
+      "domain": "machinelearningmastery.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -113,11 +129,11 @@
       }
     },
     {
-      "title": "9,190 Bids for One $9 Job: A Live Snapshot of Agent Bounty Boards",
-      "link": "https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa",
-      "summary": "Article URL: https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa Comments URL: https://news.ycombinator.com/item?id=51018495 Points: 2 # Comments: 0",
-      "published": "2026-12-23T04:48:20+00:00",
-      "domain": "hum.pub",
+      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+      "link": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+      "summary": "Article URL: https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/ Comments URL: https://news.ycombinator.com/item?id=51022509 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:03:36+00:00",
+      "domain": "hotcars.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -129,27 +145,11 @@
       }
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "summary": "Comments",
-      "published": "2026-12-22T20:33:31+00:00",
-      "domain": "openrouter.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Starship Caught",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "summary": "Comments",
-      "published": "2026-12-22T19:46:26+00:00",
-      "domain": "space.com",
+      "title": "The Mysticism in My Work",
+      "link": "https://johnoestmannmusic.com/the-mysticism-in-my-work/",
+      "summary": "Article URL: https://johnoestmannmusic.com/the-mysticism-in-my-work/ Comments URL: https://news.ycombinator.com/item?id=51022508 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:03:36+00:00",
+      "domain": "johnoestmannmusic.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -163,10 +163,10 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
-      "published": "2026-12-22T17:42:41+00:00",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated....",
+      "published": "2026-12-23T12:56:04+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -179,10 +179,10 @@
       }
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even...",
-      "published": "2026-12-22T17:31:20+00:00",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unpri...",
+      "published": "2026-12-23T12:16:48+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -195,15 +195,15 @@
       }
     },
     {
-      "title": "Ask HN: Why don't we accelerate AI faster?",
-      "link": "https://news.ycombinator.com/item?id=51018530",
-      "summary": "I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solv...",
-      "published": "2026-12-23T04:54:25+00:00",
-      "domain": "news.ycombinator.com",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing...",
+      "published": "2026-12-23T12:09:21+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -211,15 +211,15 @@
       }
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "Comments",
-      "published": "2026-12-23T00:28:03+00:00",
-      "domain": "news.ycombinator.com",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session t...",
+      "published": "2026-12-23T11:43:04+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -227,11 +227,27 @@
       }
     },
     {
-      "title": "Forkejo: Security-Focused Forgejo Fork",
-      "link": "https://forkejo.org/forkejo/forkejo",
-      "summary": "Article URL: https://forkejo.org/forkejo/forkejo Comments URL: https://news.ycombinator.com/item?id=51018558 Points: 1 # Comments: 0",
-      "published": "2026-12-23T05:00:20+00:00",
-      "domain": "forkejo.org",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej T...",
+      "published": "2026-12-23T11:41:17+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "SketchUp for Woodworkers",
+      "link": "https://benchup.io/",
+      "summary": "Article URL: https://benchup.io/ Comments URL: https://news.ycombinator.com/item?id=51022546 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:06:42+00:00",
+      "domain": "benchup.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -243,10 +259,10 @@
       }
     },
     {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51018540 Points: 1 # Comme...",
-      "published": "2026-12-23T04:55:36+00:00",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51022545 Points: 1 # Comme...",
+      "published": "2026-12-23T13:06:35+00:00",
       "domain": "bleepingcomputer.com",
       "scores": {
         "chaos": 3.0,
@@ -259,11 +275,11 @@
       }
     },
     {
-      "title": "Einstein and G\u00f6del, Reversed",
-      "link": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
-      "summary": "Article URL: https://mikecaulfield.substack.com/p/einstein-and-godel-reversed Comments URL: https://news.ycombinator.com/item?id=51018510 Points: 1 # Comments: 0",
-      "published": "2026-12-23T04:50:36+00:00",
-      "domain": "mikecaulfield.substack.com",
+      "title": "Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach",
+      "link": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
+      "summary": "Article URL: https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/ Comments URL: https://news.ycombinator.com/item?id=51022533 Points: 1 # Comments...",
+      "published": "2026-12-23T13:05:20+00:00",
+      "domain": "machinelearningmastery.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -275,11 +291,11 @@
       }
     },
     {
-      "title": "9,190 Bids for One $9 Job: A Live Snapshot of Agent Bounty Boards",
-      "link": "https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa",
-      "summary": "Article URL: https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa Comments URL: https://news.ycombinator.com/item?id=51018495 Points: 2 # Comments: 0",
-      "published": "2026-12-23T04:48:20+00:00",
-      "domain": "hum.pub",
+      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+      "link": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+      "summary": "Article URL: https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/ Comments URL: https://news.ycombinator.com/item?id=51022509 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:03:36+00:00",
+      "domain": "hotcars.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -291,27 +307,11 @@
       }
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "summary": "Comments",
-      "published": "2026-12-22T20:33:31+00:00",
-      "domain": "openrouter.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Starship Caught",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "summary": "Comments",
-      "published": "2026-12-22T19:46:26+00:00",
-      "domain": "space.com",
+      "title": "The Mysticism in My Work",
+      "link": "https://johnoestmannmusic.com/the-mysticism-in-my-work/",
+      "summary": "Article URL: https://johnoestmannmusic.com/the-mysticism-in-my-work/ Comments URL: https://news.ycombinator.com/item?id=51022508 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:03:36+00:00",
+      "domain": "johnoestmannmusic.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -325,10 +325,10 @@
   ],
   "overall_ranked": [
     {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
-      "published": "2026-12-22T17:42:41+00:00",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated....",
+      "published": "2026-12-23T12:56:04+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -341,10 +341,10 @@
       }
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even...",
-      "published": "2026-12-22T17:31:20+00:00",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unpri...",
+      "published": "2026-12-23T12:16:48+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -357,15 +357,15 @@
       }
     },
     {
-      "title": "Ask HN: Why don't we accelerate AI faster?",
-      "link": "https://news.ycombinator.com/item?id=51018530",
-      "summary": "I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solv...",
-      "published": "2026-12-23T04:54:25+00:00",
-      "domain": "news.ycombinator.com",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing...",
+      "published": "2026-12-23T12:09:21+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -373,15 +373,15 @@
       }
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "Comments",
-      "published": "2026-12-23T00:28:03+00:00",
-      "domain": "news.ycombinator.com",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session t...",
+      "published": "2026-12-23T11:43:04+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -389,11 +389,27 @@
       }
     },
     {
-      "title": "Forkejo: Security-Focused Forgejo Fork",
-      "link": "https://forkejo.org/forkejo/forkejo",
-      "summary": "Article URL: https://forkejo.org/forkejo/forkejo Comments URL: https://news.ycombinator.com/item?id=51018558 Points: 1 # Comments: 0",
-      "published": "2026-12-23T05:00:20+00:00",
-      "domain": "forkejo.org",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej T...",
+      "published": "2026-12-23T11:41:17+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "SketchUp for Woodworkers",
+      "link": "https://benchup.io/",
+      "summary": "Article URL: https://benchup.io/ Comments URL: https://news.ycombinator.com/item?id=51022546 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:06:42+00:00",
+      "domain": "benchup.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -405,10 +421,10 @@
       }
     },
     {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51018540 Points: 1 # Comme...",
-      "published": "2026-12-23T04:55:36+00:00",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51022545 Points: 1 # Comme...",
+      "published": "2026-12-23T13:06:35+00:00",
       "domain": "bleepingcomputer.com",
       "scores": {
         "chaos": 3.0,
@@ -421,11 +437,11 @@
       }
     },
     {
-      "title": "Einstein and G\u00f6del, Reversed",
-      "link": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
-      "summary": "Article URL: https://mikecaulfield.substack.com/p/einstein-and-godel-reversed Comments URL: https://news.ycombinator.com/item?id=51018510 Points: 1 # Comments: 0",
-      "published": "2026-12-23T04:50:36+00:00",
-      "domain": "mikecaulfield.substack.com",
+      "title": "Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach",
+      "link": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
+      "summary": "Article URL: https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/ Comments URL: https://news.ycombinator.com/item?id=51022533 Points: 1 # Comments...",
+      "published": "2026-12-23T13:05:20+00:00",
+      "domain": "machinelearningmastery.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -437,11 +453,11 @@
       }
     },
     {
-      "title": "9,190 Bids for One $9 Job: A Live Snapshot of Agent Bounty Boards",
-      "link": "https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa",
-      "summary": "Article URL: https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa Comments URL: https://news.ycombinator.com/item?id=51018495 Points: 2 # Comments: 0",
-      "published": "2026-12-23T04:48:20+00:00",
-      "domain": "hum.pub",
+      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+      "link": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+      "summary": "Article URL: https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/ Comments URL: https://news.ycombinator.com/item?id=51022509 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:03:36+00:00",
+      "domain": "hotcars.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -453,27 +469,11 @@
       }
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "summary": "Comments",
-      "published": "2026-12-22T20:33:31+00:00",
-      "domain": "openrouter.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Starship Caught",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "summary": "Comments",
-      "published": "2026-12-22T19:46:26+00:00",
-      "domain": "space.com",
+      "title": "The Mysticism in My Work",
+      "link": "https://johnoestmannmusic.com/the-mysticism-in-my-work/",
+      "summary": "Article URL: https://johnoestmannmusic.com/the-mysticism-in-my-work/ Comments URL: https://news.ycombinator.com/item?id=51022508 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:03:36+00:00",
+      "domain": "johnoestmannmusic.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -487,11 +487,11 @@
   ],
   "all_articles": [
     {
-      "title": "Forkejo: Security-Focused Forgejo Fork",
-      "link": "https://forkejo.org/forkejo/forkejo",
-      "summary": "Article URL: https://forkejo.org/forkejo/forkejo Comments URL: https://news.ycombinator.com/item?id=51018558 Points: 1 # Comments: 0",
-      "published": "2026-12-23T05:00:20+00:00",
-      "domain": "forkejo.org",
+      "title": "SketchUp for Woodworkers",
+      "link": "https://benchup.io/",
+      "summary": "Article URL: https://benchup.io/ Comments URL: https://news.ycombinator.com/item?id=51022546 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:06:42+00:00",
+      "domain": "benchup.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -503,10 +503,10 @@
       }
     },
     {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51018540 Points: 1 # Comme...",
-      "published": "2026-12-23T04:55:36+00:00",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/ Comments URL: https://news.ycombinator.com/item?id=51022545 Points: 1 # Comme...",
+      "published": "2026-12-23T13:06:35+00:00",
       "domain": "bleepingcomputer.com",
       "scores": {
         "chaos": 3.0,
@@ -519,27 +519,11 @@
       }
     },
     {
-      "title": "Ask HN: Why don't we accelerate AI faster?",
-      "link": "https://news.ycombinator.com/item?id=51018530",
-      "summary": "I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solv...",
-      "published": "2026-12-23T04:54:25+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Einstein and G\u00f6del, Reversed",
-      "link": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
-      "summary": "Article URL: https://mikecaulfield.substack.com/p/einstein-and-godel-reversed Comments URL: https://news.ycombinator.com/item?id=51018510 Points: 1 # Comments: 0",
-      "published": "2026-12-23T04:50:36+00:00",
-      "domain": "mikecaulfield.substack.com",
+      "title": "Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach",
+      "link": "https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/",
+      "summary": "Article URL: https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/ Comments URL: https://news.ycombinator.com/item?id=51022533 Points: 1 # Comments...",
+      "published": "2026-12-23T13:05:20+00:00",
+      "domain": "machinelearningmastery.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -551,11 +535,11 @@
       }
     },
     {
-      "title": "9,190 Bids for One $9 Job: A Live Snapshot of Agent Bounty Boards",
-      "link": "https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa",
-      "summary": "Article URL: https://hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa Comments URL: https://news.ycombinator.com/item?id=51018495 Points: 2 # Comments: 0",
-      "published": "2026-12-23T04:48:20+00:00",
-      "domain": "hum.pub",
+      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+      "link": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+      "summary": "Article URL: https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/ Comments URL: https://news.ycombinator.com/item?id=51022509 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:03:36+00:00",
+      "domain": "hotcars.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -567,27 +551,11 @@
       }
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "Comments",
-      "published": "2026-12-23T00:28:03+00:00",
-      "domain": "news.ycombinator.com",
-      "scores": {
-        "chaos": 12.0,
-        "anarchy": 9.0,
-        "overall": 10.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "summary": "Comments",
-      "published": "2026-12-22T20:33:31+00:00",
-      "domain": "openrouter.ai",
+      "title": "The Mysticism in My Work",
+      "link": "https://johnoestmannmusic.com/the-mysticism-in-my-work/",
+      "summary": "Article URL: https://johnoestmannmusic.com/the-mysticism-in-my-work/ Comments URL: https://news.ycombinator.com/item?id=51022508 Points: 1 # Comments: 0",
+      "published": "2026-12-23T13:03:36+00:00",
+      "domain": "johnoestmannmusic.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -599,26 +567,10 @@
       }
     },
     {
-      "title": "Starship Caught",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "summary": "Comments",
-      "published": "2026-12-22T19:46:26+00:00",
-      "domain": "space.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
-      "published": "2026-12-22T17:42:41+00:00",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated....",
+      "published": "2026-12-23T12:56:04+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -631,10 +583,58 @@
       }
     },
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even...",
-      "published": "2026-12-22T17:31:20+00:00",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unpri...",
+      "published": "2026-12-23T12:16:48+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing...",
+      "published": "2026-12-23T12:09:21+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session t...",
+      "published": "2026-12-23T11:43:04+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej T...",
+      "published": "2026-12-23T11:41:17+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -647,7 +647,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-23T05:03:08.590160",
+  "last_updated": "2026-12-23T13:14:23.994606",
   "stats": {
     "total_feeds": 5,
     "successful": 4,

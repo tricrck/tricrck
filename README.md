@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
-- **Published**: December 22, 2026
-- **Summary**: The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through...
-- [Read more](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+### DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers
+- **Published**: December 23, 2026
+- **Summary**: A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexi...
+- [Read more](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
 
-### New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
-- **Published**: December 22, 2026
-- **Summary**: Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's us...
-- [Read more](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
+### 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability
+- **Published**: December 23, 2026
+- **Summary**: The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old f...
+- [Read more](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
 
 ---
 
