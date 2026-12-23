@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers
+### Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
 - **Published**: December 23, 2026
-- **Summary**: A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexi...
-- [Read more](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+- **Summary**: Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using...
+- [Read more](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
 
-### 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability
+### Blog Writer for Doctors
 - **Published**: December 23, 2026
-- **Summary**: The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old f...
-- [Read more](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+- **Summary**: Article URL: https://publishanswers.com/who-its-for/medical-professionals Comments URL: https://news.ycombinator.com/item?id=51030027 Points: 1 # Comm...
+- [Read more](https://publishanswers.com/who-its-for/medical-professionals)
 
 ---
 
