@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure
+### PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
 - **Published**: December 24, 2026
-- **Summary**: Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target a...
-- [Read more](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
+- **Summary**: PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print manag...
+- [Read more](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
 
-### What PostgreSQL has to say about 2027
+### Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals
 - **Published**: December 24, 2026
-- **Summary**: Article URL: https://boringsql.com/posts/postgres-2027/ Comments URL: https://news.ycombinator.com/item?id=51037229 Points: 1 # Comments: 0
-- [Read more](https://boringsql.com/posts/postgres-2027/)
+- **Summary**: The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a...
+- [Read more](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
 
 ---
 
