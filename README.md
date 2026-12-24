@@ -19,10 +19,10 @@
 - **Summary**: Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using...
 - [Read more](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
 
-### Blog Writer for Doctors
+### New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords
 - **Published**: December 23, 2026
-- **Summary**: Article URL: https://publishanswers.com/who-its-for/medical-professionals Comments URL: https://news.ycombinator.com/item?id=51030027 Points: 1 # Comm...
-- [Read more](https://publishanswers.com/who-its-for/medical-professionals)
+- **Summary**: Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific...
+- [Read more](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
 
 ---
 
