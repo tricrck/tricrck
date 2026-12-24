@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
-- **Published**: December 23, 2026
-- **Summary**: Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using...
-- [Read more](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
+### Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure
+- **Published**: December 24, 2026
+- **Summary**: Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target a...
+- [Read more](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
 
-### New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords
-- **Published**: December 23, 2026
-- **Summary**: Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific...
-- [Read more](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
+### What PostgreSQL has to say about 2027
+- **Published**: December 24, 2026
+- **Summary**: Article URL: https://boringsql.com/posts/postgres-2027/ Comments URL: https://news.ycombinator.com/item?id=51037229 Points: 1 # Comments: 0
+- [Read more](https://boringsql.com/posts/postgres-2027/)
 
 ---
 
