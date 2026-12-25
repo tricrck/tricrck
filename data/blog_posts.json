@@ -1,6 +1,24 @@
 {
   "chaos_ranked": [
     {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "summary": "Comments",
+      "published": "2026-12-24T21:42:31+00:00",
+      "domain": "calif.io",
+      "scores": {
+        "chaos": 34.8,
+        "anarchy": 3.0,
+        "overall": 18.9
+      },
+      "keywords": {
+        "chaos": [
+          "bug"
+        ],
+        "anarchy": []
+      }
+    },
+    {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi...",
@@ -33,10 +51,74 @@
       }
     },
     {
-      "title": "Show HN: Callix \u2013 a polyglot code graph built in Rust",
-      "link": "https://github.com/Callix-Tools/callix",
-      "summary": "Article URL: https://github.com/Callix-Tools/callix Comments URL: https://news.ycombinator.com/item?id=51043544 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:23:04+00:00",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:43:34+00:00",
+      "domain": "archive.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Happy Holidays HN",
+      "link": "https://octetta.github.io/skred-web/holiday.html",
+      "summary": "Article URL: https://octetta.github.io/skred-web/holiday.html Comments URL: https://news.ycombinator.com/item?id=51046199 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:41:49+00:00",
+      "domain": "octetta.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A proposal for a new KDE design system",
+      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 1 # Comments: 1",
+      "published": "2026-12-25T04:38:21+00:00",
+      "domain": "thelibre.news",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
+      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
+      "summary": "Article URL: https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider Comments URL: https://news.ycombinator.com/item?id=51046163 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:34:30+00:00",
+      "domain": "euronews.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Awesome-object-storage \u2013 A curated guide to S3-compatible object storage",
+      "link": "https://github.com/mixpeek/awesome-object-storage",
+      "summary": "Article URL: https://github.com/mixpeek/awesome-object-storage Comments URL: https://news.ycombinator.com/item?id=51046139 Points: 3 # Comments: 0",
+      "published": "2026-12-25T04:29:17+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -49,75 +131,11 @@
       }
     },
     {
-      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
-      "link": "https://flovv.github.io/digital-twins-and-b4p-bench/",
-      "summary": "Article URL: https://flovv.github.io/digital-twins-and-b4p-bench/ Comments URL: https://news.ycombinator.com/item?id=51043494 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:18:00+00:00",
-      "domain": "flovv.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "AI Rocket Engine",
-      "link": "https://aedengasser.com/ai-rocket-engine",
-      "summary": "Article URL: https://aedengasser.com/ai-rocket-engine Comments URL: https://news.ycombinator.com/item?id=51043491 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:17:44+00:00",
-      "domain": "aedengasser.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "link": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "summary": "Article URL: https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf Comments URL: https://news.ycombinator.com/item?id=51043481 Points: 2 # Comments: 0",
-      "published": "2026-12-24T22:16:21+00:00",
-      "domain": "rockdesk.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Perfloop \u2013 Self-Improving Software",
-      "link": "https://perfloop.ai/",
-      "summary": "Article URL: https://perfloop.ai/ Comments URL: https://news.ycombinator.com/item?id=51043461 Points: 2 # Comments: 0",
-      "published": "2026-12-24T22:15:07+00:00",
-      "domain": "perfloop.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "link": "https://github.com/openai/codex/issues/70477",
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
       "summary": "Comments",
-      "published": "2026-12-24T20:02:13+00:00",
-      "domain": "github.com",
+      "published": "2026-12-25T02:58:54+00:00",
+      "domain": "nithinbekal.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -134,22 +152,6 @@
       "summary": "Comments",
       "published": "2026-12-24T19:48:05+00:00",
       "domain": "openwall.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "Comments",
-      "published": "2026-12-24T15:42:51+00:00",
-      "domain": "jeffgeerling.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -195,10 +197,74 @@
       }
     },
     {
-      "title": "Show HN: Callix \u2013 a polyglot code graph built in Rust",
-      "link": "https://github.com/Callix-Tools/callix",
-      "summary": "Article URL: https://github.com/Callix-Tools/callix Comments URL: https://news.ycombinator.com/item?id=51043544 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:23:04+00:00",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:43:34+00:00",
+      "domain": "archive.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Happy Holidays HN",
+      "link": "https://octetta.github.io/skred-web/holiday.html",
+      "summary": "Article URL: https://octetta.github.io/skred-web/holiday.html Comments URL: https://news.ycombinator.com/item?id=51046199 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:41:49+00:00",
+      "domain": "octetta.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A proposal for a new KDE design system",
+      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 1 # Comments: 1",
+      "published": "2026-12-25T04:38:21+00:00",
+      "domain": "thelibre.news",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
+      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
+      "summary": "Article URL: https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider Comments URL: https://news.ycombinator.com/item?id=51046163 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:34:30+00:00",
+      "domain": "euronews.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Awesome-object-storage \u2013 A curated guide to S3-compatible object storage",
+      "link": "https://github.com/mixpeek/awesome-object-storage",
+      "summary": "Article URL: https://github.com/mixpeek/awesome-object-storage Comments URL: https://news.ycombinator.com/item?id=51046139 Points: 3 # Comments: 0",
+      "published": "2026-12-25T04:29:17+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -211,75 +277,11 @@
       }
     },
     {
-      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
-      "link": "https://flovv.github.io/digital-twins-and-b4p-bench/",
-      "summary": "Article URL: https://flovv.github.io/digital-twins-and-b4p-bench/ Comments URL: https://news.ycombinator.com/item?id=51043494 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:18:00+00:00",
-      "domain": "flovv.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "AI Rocket Engine",
-      "link": "https://aedengasser.com/ai-rocket-engine",
-      "summary": "Article URL: https://aedengasser.com/ai-rocket-engine Comments URL: https://news.ycombinator.com/item?id=51043491 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:17:44+00:00",
-      "domain": "aedengasser.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "link": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "summary": "Article URL: https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf Comments URL: https://news.ycombinator.com/item?id=51043481 Points: 2 # Comments: 0",
-      "published": "2026-12-24T22:16:21+00:00",
-      "domain": "rockdesk.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Perfloop \u2013 Self-Improving Software",
-      "link": "https://perfloop.ai/",
-      "summary": "Article URL: https://perfloop.ai/ Comments URL: https://news.ycombinator.com/item?id=51043461 Points: 2 # Comments: 0",
-      "published": "2026-12-24T22:15:07+00:00",
-      "domain": "perfloop.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "link": "https://github.com/openai/codex/issues/70477",
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
       "summary": "Comments",
-      "published": "2026-12-24T20:02:13+00:00",
-      "domain": "github.com",
+      "published": "2026-12-25T02:58:54+00:00",
+      "domain": "nithinbekal.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -287,6 +289,24 @@
       },
       "keywords": {
         "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "summary": "Comments",
+      "published": "2026-12-24T21:42:31+00:00",
+      "domain": "calif.io",
+      "scores": {
+        "chaos": 34.8,
+        "anarchy": 3.0,
+        "overall": 18.9
+      },
+      "keywords": {
+        "chaos": [
+          "bug"
+        ],
         "anarchy": []
       }
     },
@@ -296,22 +316,6 @@
       "summary": "Comments",
       "published": "2026-12-24T19:48:05+00:00",
       "domain": "openwall.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "Comments",
-      "published": "2026-12-24T15:42:51+00:00",
-      "domain": "jeffgeerling.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -325,6 +329,24 @@
   ],
   "overall_ranked": [
     {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "summary": "Comments",
+      "published": "2026-12-24T21:42:31+00:00",
+      "domain": "calif.io",
+      "scores": {
+        "chaos": 34.8,
+        "anarchy": 3.0,
+        "overall": 18.9
+      },
+      "keywords": {
+        "chaos": [
+          "bug"
+        ],
+        "anarchy": []
+      }
+    },
+    {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi...",
@@ -357,10 +379,74 @@
       }
     },
     {
-      "title": "Show HN: Callix \u2013 a polyglot code graph built in Rust",
-      "link": "https://github.com/Callix-Tools/callix",
-      "summary": "Article URL: https://github.com/Callix-Tools/callix Comments URL: https://news.ycombinator.com/item?id=51043544 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:23:04+00:00",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:43:34+00:00",
+      "domain": "archive.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Happy Holidays HN",
+      "link": "https://octetta.github.io/skred-web/holiday.html",
+      "summary": "Article URL: https://octetta.github.io/skred-web/holiday.html Comments URL: https://news.ycombinator.com/item?id=51046199 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:41:49+00:00",
+      "domain": "octetta.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A proposal for a new KDE design system",
+      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 1 # Comments: 1",
+      "published": "2026-12-25T04:38:21+00:00",
+      "domain": "thelibre.news",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
+      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
+      "summary": "Article URL: https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider Comments URL: https://news.ycombinator.com/item?id=51046163 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:34:30+00:00",
+      "domain": "euronews.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Awesome-object-storage \u2013 A curated guide to S3-compatible object storage",
+      "link": "https://github.com/mixpeek/awesome-object-storage",
+      "summary": "Article URL: https://github.com/mixpeek/awesome-object-storage Comments URL: https://news.ycombinator.com/item?id=51046139 Points: 3 # Comments: 0",
+      "published": "2026-12-25T04:29:17+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -373,75 +459,11 @@
       }
     },
     {
-      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
-      "link": "https://flovv.github.io/digital-twins-and-b4p-bench/",
-      "summary": "Article URL: https://flovv.github.io/digital-twins-and-b4p-bench/ Comments URL: https://news.ycombinator.com/item?id=51043494 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:18:00+00:00",
-      "domain": "flovv.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "AI Rocket Engine",
-      "link": "https://aedengasser.com/ai-rocket-engine",
-      "summary": "Article URL: https://aedengasser.com/ai-rocket-engine Comments URL: https://news.ycombinator.com/item?id=51043491 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:17:44+00:00",
-      "domain": "aedengasser.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "link": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "summary": "Article URL: https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf Comments URL: https://news.ycombinator.com/item?id=51043481 Points: 2 # Comments: 0",
-      "published": "2026-12-24T22:16:21+00:00",
-      "domain": "rockdesk.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Perfloop \u2013 Self-Improving Software",
-      "link": "https://perfloop.ai/",
-      "summary": "Article URL: https://perfloop.ai/ Comments URL: https://news.ycombinator.com/item?id=51043461 Points: 2 # Comments: 0",
-      "published": "2026-12-24T22:15:07+00:00",
-      "domain": "perfloop.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "link": "https://github.com/openai/codex/issues/70477",
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
       "summary": "Comments",
-      "published": "2026-12-24T20:02:13+00:00",
-      "domain": "github.com",
+      "published": "2026-12-25T02:58:54+00:00",
+      "domain": "nithinbekal.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -458,22 +480,6 @@
       "summary": "Comments",
       "published": "2026-12-24T19:48:05+00:00",
       "domain": "openwall.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "Comments",
-      "published": "2026-12-24T15:42:51+00:00",
-      "domain": "jeffgeerling.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -487,10 +493,74 @@
   ],
   "all_articles": [
     {
-      "title": "Show HN: Callix \u2013 a polyglot code graph built in Rust",
-      "link": "https://github.com/Callix-Tools/callix",
-      "summary": "Article URL: https://github.com/Callix-Tools/callix Comments URL: https://news.ycombinator.com/item?id=51043544 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:23:04+00:00",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:43:34+00:00",
+      "domain": "archive.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Tell HN: Happy Holidays HN",
+      "link": "https://octetta.github.io/skred-web/holiday.html",
+      "summary": "Article URL: https://octetta.github.io/skred-web/holiday.html Comments URL: https://news.ycombinator.com/item?id=51046199 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:41:49+00:00",
+      "domain": "octetta.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A proposal for a new KDE design system",
+      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 1 # Comments: 1",
+      "published": "2026-12-25T04:38:21+00:00",
+      "domain": "thelibre.news",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
+      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
+      "summary": "Article URL: https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider Comments URL: https://news.ycombinator.com/item?id=51046163 Points: 1 # Comments: 0",
+      "published": "2026-12-25T04:34:30+00:00",
+      "domain": "euronews.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Awesome-object-storage \u2013 A curated guide to S3-compatible object storage",
+      "link": "https://github.com/mixpeek/awesome-object-storage",
+      "summary": "Article URL: https://github.com/mixpeek/awesome-object-storage Comments URL: https://news.ycombinator.com/item?id=51046139 Points: 3 # Comments: 0",
+      "published": "2026-12-25T04:29:17+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -503,75 +573,11 @@
       }
     },
     {
-      "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
-      "link": "https://flovv.github.io/digital-twins-and-b4p-bench/",
-      "summary": "Article URL: https://flovv.github.io/digital-twins-and-b4p-bench/ Comments URL: https://news.ycombinator.com/item?id=51043494 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:18:00+00:00",
-      "domain": "flovv.github.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "AI Rocket Engine",
-      "link": "https://aedengasser.com/ai-rocket-engine",
-      "summary": "Article URL: https://aedengasser.com/ai-rocket-engine Comments URL: https://news.ycombinator.com/item?id=51043491 Points: 1 # Comments: 0",
-      "published": "2026-12-24T22:17:44+00:00",
-      "domain": "aedengasser.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "link": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "summary": "Article URL: https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf Comments URL: https://news.ycombinator.com/item?id=51043481 Points: 2 # Comments: 0",
-      "published": "2026-12-24T22:16:21+00:00",
-      "domain": "rockdesk.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Perfloop \u2013 Self-Improving Software",
-      "link": "https://perfloop.ai/",
-      "summary": "Article URL: https://perfloop.ai/ Comments URL: https://news.ycombinator.com/item?id=51043461 Points: 2 # Comments: 0",
-      "published": "2026-12-24T22:15:07+00:00",
-      "domain": "perfloop.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "link": "https://github.com/openai/codex/issues/70477",
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
       "summary": "Comments",
-      "published": "2026-12-24T20:02:13+00:00",
-      "domain": "github.com",
+      "published": "2026-12-25T02:58:54+00:00",
+      "domain": "nithinbekal.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -579,6 +585,24 @@
       },
       "keywords": {
         "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "summary": "Comments",
+      "published": "2026-12-24T21:42:31+00:00",
+      "domain": "calif.io",
+      "scores": {
+        "chaos": 34.8,
+        "anarchy": 3.0,
+        "overall": 18.9
+      },
+      "keywords": {
+        "chaos": [
+          "bug"
+        ],
         "anarchy": []
       }
     },
@@ -615,22 +639,6 @@
       }
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "Comments",
-      "published": "2026-12-24T15:42:51+00:00",
-      "domain": "jeffgeerling.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
       "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
       "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p...",
@@ -647,7 +655,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-24T22:33:30.256346",
+  "last_updated": "2026-12-25T04:56:02.451758",
   "stats": {
     "total_feeds": 5,
     "successful": 4,
