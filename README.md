@@ -14,16 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### A full 0-click AirDrop chain from a TLS bug
-- **Published**: December 24, 2026
+### Object shot down by Finland "highly likely" a Russian cruise missile
+- **Published**: December 25, 2026
 - **Summary**: Comments
-- **Keywords**: bug
-- [Read more](https://calif.io/research/airdrop)
+- **Keywords**: down
+- [Read more](https://yle.fi/a/74-20264001)
 
-### PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
-- **Published**: December 24, 2026
-- **Summary**: PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print manag...
-- [Read more](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+### Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+- **Published**: December 25, 2026
+- **Summary**: Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus...
+- [Read more](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
 
 ---
 

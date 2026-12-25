@@ -1,28 +1,28 @@
 {
   "chaos_ranked": [
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "link": "https://yle.fi/a/74-20264001",
       "summary": "Comments",
-      "published": "2026-12-24T21:42:31+00:00",
-      "domain": "calif.io",
+      "published": "2026-12-25T11:44:04+00:00",
+      "domain": "yle.fi",
       "scores": {
-        "chaos": 34.8,
+        "chaos": 26.3,
         "anarchy": 3.0,
-        "overall": 18.9
+        "overall": 14.7
       },
       "keywords": {
         "chaos": [
-          "bug"
+          "down"
         ],
         "anarchy": []
       }
     },
     {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi...",
-      "published": "2026-12-24T16:02:30+00:00",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
+      "published": "2026-12-25T10:01:01+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -35,10 +35,10 @@
       }
     },
     {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p...",
-      "published": "2026-12-24T14:09:37+00:00",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,...",
+      "published": "2026-12-25T09:15:38+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -51,11 +51,27 @@
       }
     },
     {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:43:34+00:00",
-      "domain": "archive.org",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r...",
+      "published": "2026-12-25T06:53:34+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Photo to Video with AI \u2013 No Watermark \u2013 EzRemix AI",
+      "link": "https://ezremix.com/",
+      "summary": "Article URL: https://ezremix.com/ Comments URL: https://news.ycombinator.com/item?id=51049145 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:51+00:00",
+      "domain": "ezremix.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -67,11 +83,11 @@
       }
     },
     {
-      "title": "Tell HN: Happy Holidays HN",
-      "link": "https://octetta.github.io/skred-web/holiday.html",
-      "summary": "Article URL: https://octetta.github.io/skred-web/holiday.html Comments URL: https://news.ycombinator.com/item?id=51046199 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:41:49+00:00",
-      "domain": "octetta.github.io",
+      "title": "Perplexity Multiplayer Teammates",
+      "link": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/multiplayer-teammates Comments URL: https://news.ycombinator.com/item?id=51049144 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:48+00:00",
+      "domain": "perplexity.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -83,11 +99,11 @@
       }
     },
     {
-      "title": "A proposal for a new KDE design system",
-      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 1 # Comments: 1",
-      "published": "2026-12-25T04:38:21+00:00",
-      "domain": "thelibre.news",
+      "title": "Plan, don't guess: Build a Postgres connection strategy",
+      "link": "https://pgcraftsman.io/posts/postgres-connection-strategy/",
+      "summary": "Article URL: https://pgcraftsman.io/posts/postgres-connection-strategy/ Comments URL: https://news.ycombinator.com/item?id=51049139 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:18+00:00",
+      "domain": "pgcraftsman.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -99,26 +115,10 @@
       }
     },
     {
-      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
-      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
-      "summary": "Article URL: https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider Comments URL: https://news.ycombinator.com/item?id=51046163 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:34:30+00:00",
-      "domain": "euronews.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Awesome-object-storage \u2013 A curated guide to S3-compatible object storage",
-      "link": "https://github.com/mixpeek/awesome-object-storage",
-      "summary": "Article URL: https://github.com/mixpeek/awesome-object-storage Comments URL: https://news.ycombinator.com/item?id=51046139 Points: 3 # Comments: 0",
-      "published": "2026-12-25T04:29:17+00:00",
+      "title": "Calx: a spreadsheet in Rust",
+      "link": "https://github.com/Flick404/calx",
+      "summary": "Article URL: https://github.com/Flick404/calx Comments URL: https://news.ycombinator.com/item?id=51049135 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:09+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -131,11 +131,11 @@
       }
     },
     {
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary": "Comments",
-      "published": "2026-12-25T02:58:54+00:00",
-      "domain": "nithinbekal.com",
+      "title": "OAuth refresh token abuse: 13,254 files taken from Microsoft 365 without a login",
+      "link": "https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/",
+      "summary": "Article URL: https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/ Comments URL: https://news.ycombinator.com/item?id=51049127 Points: 2 # Comments: 0",
+      "published": "2026-12-25T13:05:34+00:00",
+      "domain": "guardz.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -147,11 +147,11 @@
       }
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "link": "https://pixelart.studio/",
       "summary": "Comments",
-      "published": "2026-12-24T19:48:05+00:00",
-      "domain": "openwall.com",
+      "published": "2026-12-25T11:34:31+00:00",
+      "domain": "pixelart.studio",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -165,10 +165,10 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi...",
-      "published": "2026-12-24T16:02:30+00:00",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
+      "published": "2026-12-25T10:01:01+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -181,10 +181,10 @@
       }
     },
     {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p...",
-      "published": "2026-12-24T14:09:37+00:00",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,...",
+      "published": "2026-12-25T09:15:38+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -197,11 +197,27 @@
       }
     },
     {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:43:34+00:00",
-      "domain": "archive.org",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r...",
+      "published": "2026-12-25T06:53:34+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Photo to Video with AI \u2013 No Watermark \u2013 EzRemix AI",
+      "link": "https://ezremix.com/",
+      "summary": "Article URL: https://ezremix.com/ Comments URL: https://news.ycombinator.com/item?id=51049145 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:51+00:00",
+      "domain": "ezremix.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -213,11 +229,11 @@
       }
     },
     {
-      "title": "Tell HN: Happy Holidays HN",
-      "link": "https://octetta.github.io/skred-web/holiday.html",
-      "summary": "Article URL: https://octetta.github.io/skred-web/holiday.html Comments URL: https://news.ycombinator.com/item?id=51046199 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:41:49+00:00",
-      "domain": "octetta.github.io",
+      "title": "Perplexity Multiplayer Teammates",
+      "link": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/multiplayer-teammates Comments URL: https://news.ycombinator.com/item?id=51049144 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:48+00:00",
+      "domain": "perplexity.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -229,11 +245,11 @@
       }
     },
     {
-      "title": "A proposal for a new KDE design system",
-      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 1 # Comments: 1",
-      "published": "2026-12-25T04:38:21+00:00",
-      "domain": "thelibre.news",
+      "title": "Plan, don't guess: Build a Postgres connection strategy",
+      "link": "https://pgcraftsman.io/posts/postgres-connection-strategy/",
+      "summary": "Article URL: https://pgcraftsman.io/posts/postgres-connection-strategy/ Comments URL: https://news.ycombinator.com/item?id=51049139 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:18+00:00",
+      "domain": "pgcraftsman.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -245,26 +261,10 @@
       }
     },
     {
-      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
-      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
-      "summary": "Article URL: https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider Comments URL: https://news.ycombinator.com/item?id=51046163 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:34:30+00:00",
-      "domain": "euronews.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Awesome-object-storage \u2013 A curated guide to S3-compatible object storage",
-      "link": "https://github.com/mixpeek/awesome-object-storage",
-      "summary": "Article URL: https://github.com/mixpeek/awesome-object-storage Comments URL: https://news.ycombinator.com/item?id=51046139 Points: 3 # Comments: 0",
-      "published": "2026-12-25T04:29:17+00:00",
+      "title": "Calx: a spreadsheet in Rust",
+      "link": "https://github.com/Flick404/calx",
+      "summary": "Article URL: https://github.com/Flick404/calx Comments URL: https://news.ycombinator.com/item?id=51049135 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:09+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -277,11 +277,11 @@
       }
     },
     {
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary": "Comments",
-      "published": "2026-12-25T02:58:54+00:00",
-      "domain": "nithinbekal.com",
+      "title": "OAuth refresh token abuse: 13,254 files taken from Microsoft 365 without a login",
+      "link": "https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/",
+      "summary": "Article URL: https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/ Comments URL: https://news.ycombinator.com/item?id=51049127 Points: 2 # Comments: 0",
+      "published": "2026-12-25T13:05:34+00:00",
+      "domain": "guardz.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -293,29 +293,29 @@
       }
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "link": "https://yle.fi/a/74-20264001",
       "summary": "Comments",
-      "published": "2026-12-24T21:42:31+00:00",
-      "domain": "calif.io",
+      "published": "2026-12-25T11:44:04+00:00",
+      "domain": "yle.fi",
       "scores": {
-        "chaos": 34.8,
+        "chaos": 26.3,
         "anarchy": 3.0,
-        "overall": 18.9
+        "overall": 14.7
       },
       "keywords": {
         "chaos": [
-          "bug"
+          "down"
         ],
         "anarchy": []
       }
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "link": "https://pixelart.studio/",
       "summary": "Comments",
-      "published": "2026-12-24T19:48:05+00:00",
-      "domain": "openwall.com",
+      "published": "2026-12-25T11:34:31+00:00",
+      "domain": "pixelart.studio",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -329,61 +329,77 @@
   ],
   "overall_ranked": [
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
-      "summary": "Comments",
-      "published": "2026-12-24T21:42:31+00:00",
-      "domain": "calif.io",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
+      "published": "2026-12-25T10:01:01+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 34.8,
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,...",
+      "published": "2026-12-25T09:15:38+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r...",
+      "published": "2026-12-25T06:53:34+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "link": "https://yle.fi/a/74-20264001",
+      "summary": "Comments",
+      "published": "2026-12-25T11:44:04+00:00",
+      "domain": "yle.fi",
+      "scores": {
+        "chaos": 26.3,
         "anarchy": 3.0,
-        "overall": 18.9
+        "overall": 14.7
       },
       "keywords": {
         "chaos": [
-          "bug"
+          "down"
         ],
         "anarchy": []
       }
     },
     {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi...",
-      "published": "2026-12-24T16:02:30+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p...",
-      "published": "2026-12-24T14:09:37+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:43:34+00:00",
-      "domain": "archive.org",
+      "title": "Photo to Video with AI \u2013 No Watermark \u2013 EzRemix AI",
+      "link": "https://ezremix.com/",
+      "summary": "Article URL: https://ezremix.com/ Comments URL: https://news.ycombinator.com/item?id=51049145 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:51+00:00",
+      "domain": "ezremix.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -395,11 +411,11 @@
       }
     },
     {
-      "title": "Tell HN: Happy Holidays HN",
-      "link": "https://octetta.github.io/skred-web/holiday.html",
-      "summary": "Article URL: https://octetta.github.io/skred-web/holiday.html Comments URL: https://news.ycombinator.com/item?id=51046199 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:41:49+00:00",
-      "domain": "octetta.github.io",
+      "title": "Perplexity Multiplayer Teammates",
+      "link": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/multiplayer-teammates Comments URL: https://news.ycombinator.com/item?id=51049144 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:48+00:00",
+      "domain": "perplexity.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -411,11 +427,11 @@
       }
     },
     {
-      "title": "A proposal for a new KDE design system",
-      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 1 # Comments: 1",
-      "published": "2026-12-25T04:38:21+00:00",
-      "domain": "thelibre.news",
+      "title": "Plan, don't guess: Build a Postgres connection strategy",
+      "link": "https://pgcraftsman.io/posts/postgres-connection-strategy/",
+      "summary": "Article URL: https://pgcraftsman.io/posts/postgres-connection-strategy/ Comments URL: https://news.ycombinator.com/item?id=51049139 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:18+00:00",
+      "domain": "pgcraftsman.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -427,26 +443,10 @@
       }
     },
     {
-      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
-      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
-      "summary": "Article URL: https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider Comments URL: https://news.ycombinator.com/item?id=51046163 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:34:30+00:00",
-      "domain": "euronews.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Awesome-object-storage \u2013 A curated guide to S3-compatible object storage",
-      "link": "https://github.com/mixpeek/awesome-object-storage",
-      "summary": "Article URL: https://github.com/mixpeek/awesome-object-storage Comments URL: https://news.ycombinator.com/item?id=51046139 Points: 3 # Comments: 0",
-      "published": "2026-12-25T04:29:17+00:00",
+      "title": "Calx: a spreadsheet in Rust",
+      "link": "https://github.com/Flick404/calx",
+      "summary": "Article URL: https://github.com/Flick404/calx Comments URL: https://news.ycombinator.com/item?id=51049135 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:09+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -459,11 +459,11 @@
       }
     },
     {
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary": "Comments",
-      "published": "2026-12-25T02:58:54+00:00",
-      "domain": "nithinbekal.com",
+      "title": "OAuth refresh token abuse: 13,254 files taken from Microsoft 365 without a login",
+      "link": "https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/",
+      "summary": "Article URL: https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/ Comments URL: https://news.ycombinator.com/item?id=51049127 Points: 2 # Comments: 0",
+      "published": "2026-12-25T13:05:34+00:00",
+      "domain": "guardz.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -475,11 +475,11 @@
       }
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "link": "https://pixelart.studio/",
       "summary": "Comments",
-      "published": "2026-12-24T19:48:05+00:00",
-      "domain": "openwall.com",
+      "published": "2026-12-25T11:34:31+00:00",
+      "domain": "pixelart.studio",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -493,11 +493,11 @@
   ],
   "all_articles": [
     {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "summary": "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:43:34+00:00",
-      "domain": "archive.org",
+      "title": "Photo to Video with AI \u2013 No Watermark \u2013 EzRemix AI",
+      "link": "https://ezremix.com/",
+      "summary": "Article URL: https://ezremix.com/ Comments URL: https://news.ycombinator.com/item?id=51049145 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:51+00:00",
+      "domain": "ezremix.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -509,11 +509,11 @@
       }
     },
     {
-      "title": "Tell HN: Happy Holidays HN",
-      "link": "https://octetta.github.io/skred-web/holiday.html",
-      "summary": "Article URL: https://octetta.github.io/skred-web/holiday.html Comments URL: https://news.ycombinator.com/item?id=51046199 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:41:49+00:00",
-      "domain": "octetta.github.io",
+      "title": "Perplexity Multiplayer Teammates",
+      "link": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/multiplayer-teammates Comments URL: https://news.ycombinator.com/item?id=51049144 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:48+00:00",
+      "domain": "perplexity.ai",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -525,11 +525,11 @@
       }
     },
     {
-      "title": "A proposal for a new KDE design system",
-      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 1 # Comments: 1",
-      "published": "2026-12-25T04:38:21+00:00",
-      "domain": "thelibre.news",
+      "title": "Plan, don't guess: Build a Postgres connection strategy",
+      "link": "https://pgcraftsman.io/posts/postgres-connection-strategy/",
+      "summary": "Article URL: https://pgcraftsman.io/posts/postgres-connection-strategy/ Comments URL: https://news.ycombinator.com/item?id=51049139 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:18+00:00",
+      "domain": "pgcraftsman.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -541,26 +541,10 @@
       }
     },
     {
-      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
-      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
-      "summary": "Article URL: https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider Comments URL: https://news.ycombinator.com/item?id=51046163 Points: 1 # Comments: 0",
-      "published": "2026-12-25T04:34:30+00:00",
-      "domain": "euronews.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Awesome-object-storage \u2013 A curated guide to S3-compatible object storage",
-      "link": "https://github.com/mixpeek/awesome-object-storage",
-      "summary": "Article URL: https://github.com/mixpeek/awesome-object-storage Comments URL: https://news.ycombinator.com/item?id=51046139 Points: 3 # Comments: 0",
-      "published": "2026-12-25T04:29:17+00:00",
+      "title": "Calx: a spreadsheet in Rust",
+      "link": "https://github.com/Flick404/calx",
+      "summary": "Article URL: https://github.com/Flick404/calx Comments URL: https://news.ycombinator.com/item?id=51049135 Points: 1 # Comments: 0",
+      "published": "2026-12-25T13:06:09+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -573,11 +557,11 @@
       }
     },
     {
-      "title": "What's New in Ruby 4.1",
-      "link": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary": "Comments",
-      "published": "2026-12-25T02:58:54+00:00",
-      "domain": "nithinbekal.com",
+      "title": "OAuth refresh token abuse: 13,254 files taken from Microsoft 365 without a login",
+      "link": "https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/",
+      "summary": "Article URL: https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/ Comments URL: https://news.ycombinator.com/item?id=51049127 Points: 2 # Comments: 0",
+      "published": "2026-12-25T13:05:34+00:00",
+      "domain": "guardz.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -589,29 +573,29 @@
       }
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "link": "https://yle.fi/a/74-20264001",
       "summary": "Comments",
-      "published": "2026-12-24T21:42:31+00:00",
-      "domain": "calif.io",
+      "published": "2026-12-25T11:44:04+00:00",
+      "domain": "yle.fi",
       "scores": {
-        "chaos": 34.8,
+        "chaos": 26.3,
         "anarchy": 3.0,
-        "overall": 18.9
+        "overall": 14.7
       },
       "keywords": {
         "chaos": [
-          "bug"
+          "down"
         ],
         "anarchy": []
       }
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "link": "https://pixelart.studio/",
       "summary": "Comments",
-      "published": "2026-12-24T19:48:05+00:00",
-      "domain": "openwall.com",
+      "published": "2026-12-25T11:34:31+00:00",
+      "domain": "pixelart.studio",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -623,10 +607,10 @@
       }
     },
     {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi...",
-      "published": "2026-12-24T16:02:30+00:00",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
+      "published": "2026-12-25T10:01:01+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -639,10 +623,26 @@
       }
     },
     {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p...",
-      "published": "2026-12-24T14:09:37+00:00",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,...",
+      "published": "2026-12-25T09:15:38+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r...",
+      "published": "2026-12-25T06:53:34+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -655,7 +655,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-25T04:56:02.451758",
+  "last_updated": "2026-12-25T13:12:27.094428",
   "stats": {
     "total_feeds": 5,
     "successful": 4,
