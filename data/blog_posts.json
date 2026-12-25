@@ -1,124 +1,106 @@
 {
   "chaos_ranked": [
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "link": "https://yle.fi/a/74-20264001",
+      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo...",
+      "published": "2026-12-25T18:28:52+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: Flynote \u2013 end-to-end encrypted notes for iPhone, iPad, and Mac",
+      "link": "https://flynote.io/",
+      "summary": "TestFlight link: https://testflight.apple.com/join/MQUMHZF6 Hello, I\u2019m Eugene. I\u2019ve been building Flynote, a native notes app for iPhone, iPad, and Mac with iCloud syncing, and today I\u2019m opening it up...",
+      "published": "2026-12-25T22:20:18+00:00",
+      "domain": "flynote.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: Headbop Maker \u2013 Animate any drawing or photo into a beat-synced video",
+      "link": "https://headbop-maker.net/",
+      "summary": "Article URL: https://headbop-maker.net/ Comments URL: https://news.ycombinator.com/item?id=51054556 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:20:07+00:00",
+      "domain": "headbop-maker.net",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Safe Superintelligence is laying the groundwork for a commercial launch",
+      "link": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+      "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/j6x196lwk Comments URL: https://news.ycombinator.com/item?id=51054555 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:19:52+00:00",
+      "domain": "calcalistech.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: ShipQuest \u2013 Find problems people are willing to pay to solve",
+      "link": "https://shipquest.app/",
+      "summary": "Article URL: https://shipquest.app/ Comments URL: https://news.ycombinator.com/item?id=51054552 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:19:20+00:00",
+      "domain": "shipquest.app",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk\u2013your holiday gadgets don't have to",
+      "link": "https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581",
+      "summary": "Article URL: https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581 Comments URL: https://news.ycombinator.com/item?id=51054535 Points: 2 # C...",
+      "published": "2026-12-25T22:16:22+00:00",
+      "domain": "theconversation.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
       "summary": "Comments",
-      "published": "2026-12-25T11:44:04+00:00",
-      "domain": "yle.fi",
-      "scores": {
-        "chaos": 26.3,
-        "anarchy": 3.0,
-        "overall": 14.7
-      },
-      "keywords": {
-        "chaos": [
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
-      "published": "2026-12-25T10:01:01+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,...",
-      "published": "2026-12-25T09:15:38+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r...",
-      "published": "2026-12-25T06:53:34+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Photo to Video with AI \u2013 No Watermark \u2013 EzRemix AI",
-      "link": "https://ezremix.com/",
-      "summary": "Article URL: https://ezremix.com/ Comments URL: https://news.ycombinator.com/item?id=51049145 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:51+00:00",
-      "domain": "ezremix.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Perplexity Multiplayer Teammates",
-      "link": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
-      "summary": "Article URL: https://www.perplexity.ai/hub/blog/multiplayer-teammates Comments URL: https://news.ycombinator.com/item?id=51049144 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:48+00:00",
-      "domain": "perplexity.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Plan, don't guess: Build a Postgres connection strategy",
-      "link": "https://pgcraftsman.io/posts/postgres-connection-strategy/",
-      "summary": "Article URL: https://pgcraftsman.io/posts/postgres-connection-strategy/ Comments URL: https://news.ycombinator.com/item?id=51049139 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:18+00:00",
-      "domain": "pgcraftsman.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Calx: a spreadsheet in Rust",
-      "link": "https://github.com/Flick404/calx",
-      "summary": "Article URL: https://github.com/Flick404/calx Comments URL: https://news.ycombinator.com/item?id=51049135 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:09+00:00",
+      "published": "2026-12-25T20:26:59+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -131,11 +113,11 @@
       }
     },
     {
-      "title": "OAuth refresh token abuse: 13,254 files taken from Microsoft 365 without a login",
-      "link": "https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/",
-      "summary": "Article URL: https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/ Comments URL: https://news.ycombinator.com/item?id=51049127 Points: 2 # Comments: 0",
-      "published": "2026-12-25T13:05:34+00:00",
-      "domain": "guardz.com",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "Comments",
+      "published": "2026-12-25T20:05:39+00:00",
+      "domain": "mpov.timmorgan.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -147,11 +129,27 @@
       }
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "summary": "Comments",
-      "published": "2026-12-25T11:34:31+00:00",
-      "domain": "pixelart.studio",
+      "published": "2026-12-25T18:32:19+00:00",
+      "domain": "washingtonpost.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Comments",
+      "published": "2026-12-25T18:01:56+00:00",
+      "domain": "freenet.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -165,10 +163,10 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
-      "published": "2026-12-25T10:01:01+00:00",
+      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo...",
+      "published": "2026-12-25T18:28:52+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -181,43 +179,11 @@
       }
     },
     {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,...",
-      "published": "2026-12-25T09:15:38+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r...",
-      "published": "2026-12-25T06:53:34+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Photo to Video with AI \u2013 No Watermark \u2013 EzRemix AI",
-      "link": "https://ezremix.com/",
-      "summary": "Article URL: https://ezremix.com/ Comments URL: https://news.ycombinator.com/item?id=51049145 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:51+00:00",
-      "domain": "ezremix.com",
+      "title": "Show HN: Flynote \u2013 end-to-end encrypted notes for iPhone, iPad, and Mac",
+      "link": "https://flynote.io/",
+      "summary": "TestFlight link: https://testflight.apple.com/join/MQUMHZF6 Hello, I\u2019m Eugene. I\u2019ve been building Flynote, a native notes app for iPhone, iPad, and Mac with iCloud syncing, and today I\u2019m opening it up...",
+      "published": "2026-12-25T22:20:18+00:00",
+      "domain": "flynote.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -229,11 +195,11 @@
       }
     },
     {
-      "title": "Perplexity Multiplayer Teammates",
-      "link": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
-      "summary": "Article URL: https://www.perplexity.ai/hub/blog/multiplayer-teammates Comments URL: https://news.ycombinator.com/item?id=51049144 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:48+00:00",
-      "domain": "perplexity.ai",
+      "title": "Show HN: Headbop Maker \u2013 Animate any drawing or photo into a beat-synced video",
+      "link": "https://headbop-maker.net/",
+      "summary": "Article URL: https://headbop-maker.net/ Comments URL: https://news.ycombinator.com/item?id=51054556 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:20:07+00:00",
+      "domain": "headbop-maker.net",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -245,11 +211,11 @@
       }
     },
     {
-      "title": "Plan, don't guess: Build a Postgres connection strategy",
-      "link": "https://pgcraftsman.io/posts/postgres-connection-strategy/",
-      "summary": "Article URL: https://pgcraftsman.io/posts/postgres-connection-strategy/ Comments URL: https://news.ycombinator.com/item?id=51049139 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:18+00:00",
-      "domain": "pgcraftsman.io",
+      "title": "Safe Superintelligence is laying the groundwork for a commercial launch",
+      "link": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+      "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/j6x196lwk Comments URL: https://news.ycombinator.com/item?id=51054555 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:19:52+00:00",
+      "domain": "calcalistech.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -261,10 +227,42 @@
       }
     },
     {
-      "title": "Calx: a spreadsheet in Rust",
-      "link": "https://github.com/Flick404/calx",
-      "summary": "Article URL: https://github.com/Flick404/calx Comments URL: https://news.ycombinator.com/item?id=51049135 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:09+00:00",
+      "title": "Show HN: ShipQuest \u2013 Find problems people are willing to pay to solve",
+      "link": "https://shipquest.app/",
+      "summary": "Article URL: https://shipquest.app/ Comments URL: https://news.ycombinator.com/item?id=51054552 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:19:20+00:00",
+      "domain": "shipquest.app",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk\u2013your holiday gadgets don't have to",
+      "link": "https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581",
+      "summary": "Article URL: https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581 Comments URL: https://news.ycombinator.com/item?id=51054535 Points: 2 # C...",
+      "published": "2026-12-25T22:16:22+00:00",
+      "domain": "theconversation.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "summary": "Comments",
+      "published": "2026-12-25T20:26:59+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -277,11 +275,11 @@
       }
     },
     {
-      "title": "OAuth refresh token abuse: 13,254 files taken from Microsoft 365 without a login",
-      "link": "https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/",
-      "summary": "Article URL: https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/ Comments URL: https://news.ycombinator.com/item?id=51049127 Points: 2 # Comments: 0",
-      "published": "2026-12-25T13:05:34+00:00",
-      "domain": "guardz.com",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "Comments",
+      "published": "2026-12-25T20:05:39+00:00",
+      "domain": "mpov.timmorgan.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -293,29 +291,27 @@
       }
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "link": "https://yle.fi/a/74-20264001",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "summary": "Comments",
-      "published": "2026-12-25T11:44:04+00:00",
-      "domain": "yle.fi",
+      "published": "2026-12-25T18:32:19+00:00",
+      "domain": "washingtonpost.com",
       "scores": {
-        "chaos": 26.3,
+        "chaos": 3.0,
         "anarchy": 3.0,
-        "overall": 14.7
+        "overall": 3.0
       },
       "keywords": {
-        "chaos": [
-          "down"
-        ],
+        "chaos": [],
         "anarchy": []
       }
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
       "summary": "Comments",
-      "published": "2026-12-25T11:34:31+00:00",
-      "domain": "pixelart.studio",
+      "published": "2026-12-25T18:01:56+00:00",
+      "domain": "freenet.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -329,10 +325,10 @@
   ],
   "overall_ranked": [
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
-      "published": "2026-12-25T10:01:01+00:00",
+      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo...",
+      "published": "2026-12-25T18:28:52+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -345,15 +341,15 @@
       }
     },
     {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,...",
-      "published": "2026-12-25T09:15:38+00:00",
-      "domain": "thehackernews.com",
+      "title": "Show HN: Flynote \u2013 end-to-end encrypted notes for iPhone, iPad, and Mac",
+      "link": "https://flynote.io/",
+      "summary": "TestFlight link: https://testflight.apple.com/join/MQUMHZF6 Hello, I\u2019m Eugene. I\u2019ve been building Flynote, a native notes app for iPhone, iPad, and Mac with iCloud syncing, and today I\u2019m opening it up...",
+      "published": "2026-12-25T22:20:18+00:00",
+      "domain": "flynote.io",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -361,15 +357,15 @@
       }
     },
     {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r...",
-      "published": "2026-12-25T06:53:34+00:00",
-      "domain": "thehackernews.com",
+      "title": "Show HN: Headbop Maker \u2013 Animate any drawing or photo into a beat-synced video",
+      "link": "https://headbop-maker.net/",
+      "summary": "Article URL: https://headbop-maker.net/ Comments URL: https://news.ycombinator.com/item?id=51054556 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:20:07+00:00",
+      "domain": "headbop-maker.net",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -377,76 +373,58 @@
       }
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "link": "https://yle.fi/a/74-20264001",
+      "title": "Safe Superintelligence is laying the groundwork for a commercial launch",
+      "link": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+      "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/j6x196lwk Comments URL: https://news.ycombinator.com/item?id=51054555 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:19:52+00:00",
+      "domain": "calcalistech.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: ShipQuest \u2013 Find problems people are willing to pay to solve",
+      "link": "https://shipquest.app/",
+      "summary": "Article URL: https://shipquest.app/ Comments URL: https://news.ycombinator.com/item?id=51054552 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:19:20+00:00",
+      "domain": "shipquest.app",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk\u2013your holiday gadgets don't have to",
+      "link": "https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581",
+      "summary": "Article URL: https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581 Comments URL: https://news.ycombinator.com/item?id=51054535 Points: 2 # C...",
+      "published": "2026-12-25T22:16:22+00:00",
+      "domain": "theconversation.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
       "summary": "Comments",
-      "published": "2026-12-25T11:44:04+00:00",
-      "domain": "yle.fi",
-      "scores": {
-        "chaos": 26.3,
-        "anarchy": 3.0,
-        "overall": 14.7
-      },
-      "keywords": {
-        "chaos": [
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Photo to Video with AI \u2013 No Watermark \u2013 EzRemix AI",
-      "link": "https://ezremix.com/",
-      "summary": "Article URL: https://ezremix.com/ Comments URL: https://news.ycombinator.com/item?id=51049145 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:51+00:00",
-      "domain": "ezremix.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Perplexity Multiplayer Teammates",
-      "link": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
-      "summary": "Article URL: https://www.perplexity.ai/hub/blog/multiplayer-teammates Comments URL: https://news.ycombinator.com/item?id=51049144 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:48+00:00",
-      "domain": "perplexity.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Plan, don't guess: Build a Postgres connection strategy",
-      "link": "https://pgcraftsman.io/posts/postgres-connection-strategy/",
-      "summary": "Article URL: https://pgcraftsman.io/posts/postgres-connection-strategy/ Comments URL: https://news.ycombinator.com/item?id=51049139 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:18+00:00",
-      "domain": "pgcraftsman.io",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Calx: a spreadsheet in Rust",
-      "link": "https://github.com/Flick404/calx",
-      "summary": "Article URL: https://github.com/Flick404/calx Comments URL: https://news.ycombinator.com/item?id=51049135 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:09+00:00",
+      "published": "2026-12-25T20:26:59+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -459,11 +437,11 @@
       }
     },
     {
-      "title": "OAuth refresh token abuse: 13,254 files taken from Microsoft 365 without a login",
-      "link": "https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/",
-      "summary": "Article URL: https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/ Comments URL: https://news.ycombinator.com/item?id=51049127 Points: 2 # Comments: 0",
-      "published": "2026-12-25T13:05:34+00:00",
-      "domain": "guardz.com",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "Comments",
+      "published": "2026-12-25T20:05:39+00:00",
+      "domain": "mpov.timmorgan.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -475,11 +453,27 @@
       }
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "summary": "Comments",
-      "published": "2026-12-25T11:34:31+00:00",
-      "domain": "pixelart.studio",
+      "published": "2026-12-25T18:32:19+00:00",
+      "domain": "washingtonpost.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Comments",
+      "published": "2026-12-25T18:01:56+00:00",
+      "domain": "freenet.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -493,11 +487,11 @@
   ],
   "all_articles": [
     {
-      "title": "Photo to Video with AI \u2013 No Watermark \u2013 EzRemix AI",
-      "link": "https://ezremix.com/",
-      "summary": "Article URL: https://ezremix.com/ Comments URL: https://news.ycombinator.com/item?id=51049145 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:51+00:00",
-      "domain": "ezremix.com",
+      "title": "Show HN: Flynote \u2013 end-to-end encrypted notes for iPhone, iPad, and Mac",
+      "link": "https://flynote.io/",
+      "summary": "TestFlight link: https://testflight.apple.com/join/MQUMHZF6 Hello, I\u2019m Eugene. I\u2019ve been building Flynote, a native notes app for iPhone, iPad, and Mac with iCloud syncing, and today I\u2019m opening it up...",
+      "published": "2026-12-25T22:20:18+00:00",
+      "domain": "flynote.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -509,11 +503,11 @@
       }
     },
     {
-      "title": "Perplexity Multiplayer Teammates",
-      "link": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
-      "summary": "Article URL: https://www.perplexity.ai/hub/blog/multiplayer-teammates Comments URL: https://news.ycombinator.com/item?id=51049144 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:48+00:00",
-      "domain": "perplexity.ai",
+      "title": "Show HN: Headbop Maker \u2013 Animate any drawing or photo into a beat-synced video",
+      "link": "https://headbop-maker.net/",
+      "summary": "Article URL: https://headbop-maker.net/ Comments URL: https://news.ycombinator.com/item?id=51054556 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:20:07+00:00",
+      "domain": "headbop-maker.net",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -525,11 +519,11 @@
       }
     },
     {
-      "title": "Plan, don't guess: Build a Postgres connection strategy",
-      "link": "https://pgcraftsman.io/posts/postgres-connection-strategy/",
-      "summary": "Article URL: https://pgcraftsman.io/posts/postgres-connection-strategy/ Comments URL: https://news.ycombinator.com/item?id=51049139 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:18+00:00",
-      "domain": "pgcraftsman.io",
+      "title": "Safe Superintelligence is laying the groundwork for a commercial launch",
+      "link": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+      "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/j6x196lwk Comments URL: https://news.ycombinator.com/item?id=51054555 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:19:52+00:00",
+      "domain": "calcalistech.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -541,10 +535,42 @@
       }
     },
     {
-      "title": "Calx: a spreadsheet in Rust",
-      "link": "https://github.com/Flick404/calx",
-      "summary": "Article URL: https://github.com/Flick404/calx Comments URL: https://news.ycombinator.com/item?id=51049135 Points: 1 # Comments: 0",
-      "published": "2026-12-25T13:06:09+00:00",
+      "title": "Show HN: ShipQuest \u2013 Find problems people are willing to pay to solve",
+      "link": "https://shipquest.app/",
+      "summary": "Article URL: https://shipquest.app/ Comments URL: https://news.ycombinator.com/item?id=51054552 Points: 1 # Comments: 0",
+      "published": "2026-12-25T22:19:20+00:00",
+      "domain": "shipquest.app",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk\u2013your holiday gadgets don't have to",
+      "link": "https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581",
+      "summary": "Article URL: https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581 Comments URL: https://news.ycombinator.com/item?id=51054535 Points: 2 # C...",
+      "published": "2026-12-25T22:16:22+00:00",
+      "domain": "theconversation.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "summary": "Comments",
+      "published": "2026-12-25T20:26:59+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -557,11 +583,11 @@
       }
     },
     {
-      "title": "OAuth refresh token abuse: 13,254 files taken from Microsoft 365 without a login",
-      "link": "https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/",
-      "summary": "Article URL: https://guardz.com/blog/the-day-nobody-logged-in-and-a-trusted-app-emptied-a-tax-office/ Comments URL: https://news.ycombinator.com/item?id=51049127 Points: 2 # Comments: 0",
-      "published": "2026-12-25T13:05:34+00:00",
-      "domain": "guardz.com",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "Comments",
+      "published": "2026-12-25T20:05:39+00:00",
+      "domain": "mpov.timmorgan.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -573,29 +599,11 @@
       }
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "link": "https://yle.fi/a/74-20264001",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "summary": "Comments",
-      "published": "2026-12-25T11:44:04+00:00",
-      "domain": "yle.fi",
-      "scores": {
-        "chaos": 26.3,
-        "anarchy": 3.0,
-        "overall": 14.7
-      },
-      "keywords": {
-        "chaos": [
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
-      "summary": "Comments",
-      "published": "2026-12-25T11:34:31+00:00",
-      "domain": "pixelart.studio",
+      "published": "2026-12-25T18:32:19+00:00",
+      "domain": "washingtonpost.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -607,10 +615,10 @@
       }
     },
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
-      "published": "2026-12-25T10:01:01+00:00",
+      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo...",
+      "published": "2026-12-25T18:28:52+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -623,31 +631,15 @@
       }
     },
     {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,...",
-      "published": "2026-12-25T09:15:38+00:00",
-      "domain": "thehackernews.com",
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Comments",
+      "published": "2026-12-25T18:01:56+00:00",
+      "domain": "freenet.org",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r...",
-      "published": "2026-12-25T06:53:34+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -655,7 +647,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-25T13:12:27.094428",
+  "last_updated": "2026-12-25T22:32:01.610118",
   "stats": {
     "total_feeds": 5,
     "successful": 4,

@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Object shot down by Finland "highly likely" a Russian cruise missile
+### Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
 - **Published**: December 25, 2026
-- **Summary**: Comments
-- **Keywords**: down
-- [Read more](https://yle.fi/a/74-20264001)
+- **Summary**: Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian universi...
+- [Read more](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
 
-### Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+### Show HN: Flynote – end-to-end encrypted notes for iPhone, iPad, and Mac
 - **Published**: December 25, 2026
-- **Summary**: Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus...
-- [Read more](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
+- **Summary**: TestFlight link: https://testflight.apple.com/join/MQUMHZF6 Hello, I’m Eugene. I’ve been building Flynote, a native notes app for iPhone, iPad, and Ma...
+- [Read more](https://flynote.io/)
 
 ---
 
