@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
+### INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
+- **Published**: December 25, 2026
+- **Summary**: A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing...
+- [Read more](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
+
 ### Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
 - **Published**: December 25, 2026
 - **Summary**: Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian universi...
 - [Read more](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
-
-### Show HN: Flynote – end-to-end encrypted notes for iPhone, iPad, and Mac
-- **Published**: December 25, 2026
-- **Summary**: TestFlight link: https://testflight.apple.com/join/MQUMHZF6 Hello, I’m Eugene. I’ve been building Flynote, a native notes app for iPhone, iPad, and Ma...
-- [Read more](https://flynote.io/)
 
 ---
 
