@@ -19,10 +19,10 @@
 - **Summary**: Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment tra...
 - [Read more](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 
-### WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+### Tell HN: Everyone is building something and no one is using anything
 - **Published**: December 26, 2026
-- **Summary**: Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as...
-- [Read more](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
+- **Summary**: Comments
+- [Read more](https://news.ycombinator.com/item?id=51061881)
 
 ---
 
