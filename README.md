@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
-- **Published**: December 25, 2026
-- **Summary**: A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing...
-- [Read more](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
+### Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
+- **Published**: December 26, 2026
+- **Summary**: Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment tra...
+- [Read more](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 
-### Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
-- **Published**: December 25, 2026
-- **Summary**: Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian universi...
-- [Read more](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
+### WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+- **Published**: December 26, 2026
+- **Summary**: Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as...
+- [Read more](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html)
 
 ---
 
