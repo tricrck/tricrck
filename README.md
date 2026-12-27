@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Ask HN: How would we know if AI agents are posting on HN disguised as humans?
+### Ranking S A B C is the new AI slop?
 - **Published**: December 27, 2026
-- **Summary**: Comments URL: https://news.ycombinator.com/item?id=51070265 Points: 3 # Comments: 2
-- [Read more](https://news.ycombinator.com/item?id=51070265)
+- **Summary**: Comments URL: https://news.ycombinator.com/item?id=51073202 Points: 1 # Comments: 0
+- [Read more](https://news.ycombinator.com/item?id=51073202)
 
-### Tell HN: Everyone is building something and no one is using anything
-- **Published**: December 26, 2026
-- **Summary**: Comments
-- [Read more](https://news.ycombinator.com/item?id=51061881)
+### Akin – First Item Similarity Comparison Game
+- **Published**: December 27, 2026
+- **Summary**: Article URL: https://akin-puzzle.akindev.workers.dev/ Comments URL: https://news.ycombinator.com/item?id=51073208 Points: 1 # Comments: 0
+- [Read more](https://akin-puzzle.akindev.workers.dev/)
 
 ---
 
