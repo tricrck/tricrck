@@ -14,15 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### Ranking S A B C is the new AI slop?
+### Pulling Up the Ladder, Locking Down the Future
 - **Published**: December 27, 2026
-- **Summary**: Comments URL: https://news.ycombinator.com/item?id=51073202 Points: 1 # Comments: 0
-- [Read more](https://news.ycombinator.com/item?id=51073202)
+- **Summary**: Comments
+- **Keywords**: down
+- [Read more](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 
-### Akin – First Item Similarity Comparison Game
-- **Published**: December 27, 2026
-- **Summary**: Article URL: https://akin-puzzle.akindev.workers.dev/ Comments URL: https://news.ycombinator.com/item?id=51073208 Points: 1 # Comments: 0
-- [Read more](https://akin-puzzle.akindev.workers.dev/)
+### Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
+- **Published**: December 26, 2026
+- **Summary**: Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment tra...
+- [Read more](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 
 ---
 
