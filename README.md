@@ -14,10 +14,10 @@
 
 ## 🚨 Tech Stories
 
-### Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
-- **Published**: December 26, 2026
-- **Summary**: Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment tra...
-- [Read more](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+### Ask HN: How would we know if AI agents are posting on HN disguised as humans?
+- **Published**: December 27, 2026
+- **Summary**: Comments URL: https://news.ycombinator.com/item?id=51070265 Points: 3 # Comments: 2
+- [Read more](https://news.ycombinator.com/item?id=51070265)
 
 ### Tell HN: Everyone is building something and no one is using anything
 - **Published**: December 26, 2026
