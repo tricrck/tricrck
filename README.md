@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Pulling Up the Ladder, Locking Down the Future
-- **Published**: December 27, 2026
-- **Summary**: Comments
-- **Keywords**: down
-- [Read more](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+### Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
+- **Published**: December 28, 2026
+- **Summary**: An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an em...
+- [Read more](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
 
-### Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
-- **Published**: December 26, 2026
-- **Summary**: Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment tra...
-- [Read more](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
+### Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+- **Published**: December 28, 2026
+- **Summary**: A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a We...
+- [Read more](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
 
 ---
 

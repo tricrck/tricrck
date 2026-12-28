@@ -1,28 +1,10 @@
 {
   "chaos_ranked": [
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "summary": "Comments",
-      "published": "2026-12-27T15:02:38+00:00",
-      "domain": "joshstrange.com",
-      "scores": {
-        "chaos": 34.1,
-        "anarchy": 3.0,
-        "overall": 18.6
-      },
-      "keywords": {
-        "chaos": [
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers...",
-      "published": "2026-12-26T08:47:44+00:00",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud w...",
+      "published": "2026-12-28T04:34:56+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -35,15 +17,15 @@
       }
     },
     {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/ Comments URL: https://news.ycombinator.com/item?id=51078491 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:40:47+00:00",
-      "domain": "techcrunch.com",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed...",
+      "published": "2026-12-28T04:16:20+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 9.0,
-        "anarchy": 6.0,
-        "overall": 7.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -51,15 +33,15 @@
       }
     },
     {
-      "title": "Lessons Learned: Building Open Chips in a Closed Fab [video]",
-      "link": "https://media.ccc.de/v/40c3-2870-lessons-learned-building-open-chips-in-a-closed-fab",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-2870-lessons-learned-building-open-chips-in-a-closed-fab Comments URL: https://news.ycombinator.com/item?id=51078508 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:42:41+00:00",
-      "domain": "media.ccc.de",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and...",
+      "published": "2026-12-28T03:49:24+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -67,15 +49,15 @@
       }
     },
     {
-      "title": "Opning: Free Calendar Scheduling on AT Protocol",
-      "link": "https://opn.ing",
-      "summary": "Article URL: https://opn.ing Comments URL: https://news.ycombinator.com/item?id=51078492 Points: 1 # Comments: 1",
-      "published": "2026-12-27T21:40:54+00:00",
-      "domain": "opn.ing",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The e...",
+      "published": "2026-12-28T03:04:29+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -83,27 +65,11 @@
       }
     },
     {
-      "title": "Do Scots wear nothing under their kilts?",
-      "link": "https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts",
-      "summary": "Article URL: https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts Comments URL: https://news.ycombinator.com/item?id=51078479 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:39:21+00:00",
-      "domain": "bbc.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Everything Wrong With Anubis('s default configuration)",
-      "link": "https://hackerdude.tech/vault/Anubis/",
-      "summary": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 3 # Comments: 0",
-      "published": "2026-12-27T21:31:43+00:00",
-      "domain": "hackerdude.tech",
+      "title": "Tokyo is preparing for the day Mount Fuji erupts again",
+      "link": "https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/",
+      "summary": "Article URL: https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/ Comments URL: https://news.ycombinator.com/item?id=51082090 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:56:05+00:00",
+      "domain": "reuters.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -115,43 +81,75 @@
       }
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "Do we need a cloud for small software?",
+      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
+      "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software Comments URL: https://news.ycombinator.com/item?id=51082059 Points: 1 # Comments: 1",
+      "published": "2026-12-28T04:52:40+00:00",
+      "domain": "ycombinator.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Building Distributed Systems with Stateright",
+      "link": "https://www.stateright.rs/2021-03-30/#/title",
+      "summary": "Article URL: https://www.stateright.rs/2021-03-30/#/title Comments URL: https://news.ycombinator.com/item?id=51082021 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:47:42+00:00",
+      "domain": "stateright.rs",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Life is not a Simulation but a Thought Experiment",
+      "link": "https://chfritz.github.io/writing/life-is-a-thought-experiment/",
+      "summary": "Article URL: https://chfritz.github.io/writing/life-is-a-thought-experiment/ Comments URL: https://news.ycombinator.com/item?id=51082008 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:46:21+00:00",
+      "domain": "chfritz.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: Netglobe \u2013 a top for where your sockets go, drawn on a globe",
+      "link": "https://github.com/sourabh-khot65/netglobe",
+      "summary": "Article URL: https://github.com/sourabh-khot65/netglobe Comments URL: https://news.ycombinator.com/item?id=51081976 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:43:52+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "summary": "Comments",
-      "published": "2026-12-27T16:51:00+00:00",
-      "domain": "chunkofcoal.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "Comments",
-      "published": "2026-12-27T13:29:24+00:00",
-      "domain": "epoch.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "summary": "Comments",
-      "published": "2026-12-27T11:10:56+00:00",
-      "domain": "eprint.iacr.org",
+      "published": "2026-12-28T02:59:06+00:00",
+      "domain": "historians.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -165,10 +163,10 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers...",
-      "published": "2026-12-26T08:47:44+00:00",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud w...",
+      "published": "2026-12-28T04:34:56+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -181,15 +179,15 @@
       }
     },
     {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/ Comments URL: https://news.ycombinator.com/item?id=51078491 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:40:47+00:00",
-      "domain": "techcrunch.com",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed...",
+      "published": "2026-12-28T04:16:20+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 9.0,
-        "anarchy": 6.0,
-        "overall": 7.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -197,15 +195,15 @@
       }
     },
     {
-      "title": "Lessons Learned: Building Open Chips in a Closed Fab [video]",
-      "link": "https://media.ccc.de/v/40c3-2870-lessons-learned-building-open-chips-in-a-closed-fab",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-2870-lessons-learned-building-open-chips-in-a-closed-fab Comments URL: https://news.ycombinator.com/item?id=51078508 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:42:41+00:00",
-      "domain": "media.ccc.de",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and...",
+      "published": "2026-12-28T03:49:24+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -213,15 +211,15 @@
       }
     },
     {
-      "title": "Opning: Free Calendar Scheduling on AT Protocol",
-      "link": "https://opn.ing",
-      "summary": "Article URL: https://opn.ing Comments URL: https://news.ycombinator.com/item?id=51078492 Points: 1 # Comments: 1",
-      "published": "2026-12-27T21:40:54+00:00",
-      "domain": "opn.ing",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The e...",
+      "published": "2026-12-28T03:04:29+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -229,27 +227,11 @@
       }
     },
     {
-      "title": "Do Scots wear nothing under their kilts?",
-      "link": "https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts",
-      "summary": "Article URL: https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts Comments URL: https://news.ycombinator.com/item?id=51078479 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:39:21+00:00",
-      "domain": "bbc.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Everything Wrong With Anubis('s default configuration)",
-      "link": "https://hackerdude.tech/vault/Anubis/",
-      "summary": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 3 # Comments: 0",
-      "published": "2026-12-27T21:31:43+00:00",
-      "domain": "hackerdude.tech",
+      "title": "Tokyo is preparing for the day Mount Fuji erupts again",
+      "link": "https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/",
+      "summary": "Article URL: https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/ Comments URL: https://news.ycombinator.com/item?id=51082090 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:56:05+00:00",
+      "domain": "reuters.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -261,61 +243,75 @@
       }
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "Do we need a cloud for small software?",
+      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
+      "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software Comments URL: https://news.ycombinator.com/item?id=51082059 Points: 1 # Comments: 1",
+      "published": "2026-12-28T04:52:40+00:00",
+      "domain": "ycombinator.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Building Distributed Systems with Stateright",
+      "link": "https://www.stateright.rs/2021-03-30/#/title",
+      "summary": "Article URL: https://www.stateright.rs/2021-03-30/#/title Comments URL: https://news.ycombinator.com/item?id=51082021 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:47:42+00:00",
+      "domain": "stateright.rs",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Life is not a Simulation but a Thought Experiment",
+      "link": "https://chfritz.github.io/writing/life-is-a-thought-experiment/",
+      "summary": "Article URL: https://chfritz.github.io/writing/life-is-a-thought-experiment/ Comments URL: https://news.ycombinator.com/item?id=51082008 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:46:21+00:00",
+      "domain": "chfritz.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: Netglobe \u2013 a top for where your sockets go, drawn on a globe",
+      "link": "https://github.com/sourabh-khot65/netglobe",
+      "summary": "Article URL: https://github.com/sourabh-khot65/netglobe Comments URL: https://news.ycombinator.com/item?id=51081976 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:43:52+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "summary": "Comments",
-      "published": "2026-12-27T16:51:00+00:00",
-      "domain": "chunkofcoal.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "summary": "Comments",
-      "published": "2026-12-27T15:02:38+00:00",
-      "domain": "joshstrange.com",
-      "scores": {
-        "chaos": 34.1,
-        "anarchy": 3.0,
-        "overall": 18.6
-      },
-      "keywords": {
-        "chaos": [
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "Comments",
-      "published": "2026-12-27T13:29:24+00:00",
-      "domain": "epoch.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "summary": "Comments",
-      "published": "2026-12-27T11:10:56+00:00",
-      "domain": "eprint.iacr.org",
+      "published": "2026-12-28T02:59:06+00:00",
+      "domain": "historians.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -329,28 +325,10 @@
   ],
   "overall_ranked": [
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "summary": "Comments",
-      "published": "2026-12-27T15:02:38+00:00",
-      "domain": "joshstrange.com",
-      "scores": {
-        "chaos": 34.1,
-        "anarchy": 3.0,
-        "overall": 18.6
-      },
-      "keywords": {
-        "chaos": [
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers...",
-      "published": "2026-12-26T08:47:44+00:00",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud w...",
+      "published": "2026-12-28T04:34:56+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -363,15 +341,15 @@
       }
     },
     {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/ Comments URL: https://news.ycombinator.com/item?id=51078491 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:40:47+00:00",
-      "domain": "techcrunch.com",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed...",
+      "published": "2026-12-28T04:16:20+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 9.0,
-        "anarchy": 6.0,
-        "overall": 7.5
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -379,15 +357,15 @@
       }
     },
     {
-      "title": "Lessons Learned: Building Open Chips in a Closed Fab [video]",
-      "link": "https://media.ccc.de/v/40c3-2870-lessons-learned-building-open-chips-in-a-closed-fab",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-2870-lessons-learned-building-open-chips-in-a-closed-fab Comments URL: https://news.ycombinator.com/item?id=51078508 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:42:41+00:00",
-      "domain": "media.ccc.de",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and...",
+      "published": "2026-12-28T03:49:24+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -395,15 +373,15 @@
       }
     },
     {
-      "title": "Opning: Free Calendar Scheduling on AT Protocol",
-      "link": "https://opn.ing",
-      "summary": "Article URL: https://opn.ing Comments URL: https://news.ycombinator.com/item?id=51078492 Points: 1 # Comments: 1",
-      "published": "2026-12-27T21:40:54+00:00",
-      "domain": "opn.ing",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The e...",
+      "published": "2026-12-28T03:04:29+00:00",
+      "domain": "thehackernews.com",
       "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
       },
       "keywords": {
         "chaos": [],
@@ -411,27 +389,11 @@
       }
     },
     {
-      "title": "Do Scots wear nothing under their kilts?",
-      "link": "https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts",
-      "summary": "Article URL: https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts Comments URL: https://news.ycombinator.com/item?id=51078479 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:39:21+00:00",
-      "domain": "bbc.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Everything Wrong With Anubis('s default configuration)",
-      "link": "https://hackerdude.tech/vault/Anubis/",
-      "summary": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 3 # Comments: 0",
-      "published": "2026-12-27T21:31:43+00:00",
-      "domain": "hackerdude.tech",
+      "title": "Tokyo is preparing for the day Mount Fuji erupts again",
+      "link": "https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/",
+      "summary": "Article URL: https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/ Comments URL: https://news.ycombinator.com/item?id=51082090 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:56:05+00:00",
+      "domain": "reuters.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -443,43 +405,75 @@
       }
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "Do we need a cloud for small software?",
+      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
+      "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software Comments URL: https://news.ycombinator.com/item?id=51082059 Points: 1 # Comments: 1",
+      "published": "2026-12-28T04:52:40+00:00",
+      "domain": "ycombinator.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Building Distributed Systems with Stateright",
+      "link": "https://www.stateright.rs/2021-03-30/#/title",
+      "summary": "Article URL: https://www.stateright.rs/2021-03-30/#/title Comments URL: https://news.ycombinator.com/item?id=51082021 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:47:42+00:00",
+      "domain": "stateright.rs",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Life is not a Simulation but a Thought Experiment",
+      "link": "https://chfritz.github.io/writing/life-is-a-thought-experiment/",
+      "summary": "Article URL: https://chfritz.github.io/writing/life-is-a-thought-experiment/ Comments URL: https://news.ycombinator.com/item?id=51082008 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:46:21+00:00",
+      "domain": "chfritz.github.io",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Show HN: Netglobe \u2013 a top for where your sockets go, drawn on a globe",
+      "link": "https://github.com/sourabh-khot65/netglobe",
+      "summary": "Article URL: https://github.com/sourabh-khot65/netglobe Comments URL: https://news.ycombinator.com/item?id=51081976 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:43:52+00:00",
+      "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
       "summary": "Comments",
-      "published": "2026-12-27T16:51:00+00:00",
-      "domain": "chunkofcoal.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "Comments",
-      "published": "2026-12-27T13:29:24+00:00",
-      "domain": "epoch.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "summary": "Comments",
-      "published": "2026-12-27T11:10:56+00:00",
-      "domain": "eprint.iacr.org",
+      "published": "2026-12-28T02:59:06+00:00",
+      "domain": "historians.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -493,11 +487,11 @@
   ],
   "all_articles": [
     {
-      "title": "Lessons Learned: Building Open Chips in a Closed Fab [video]",
-      "link": "https://media.ccc.de/v/40c3-2870-lessons-learned-building-open-chips-in-a-closed-fab",
-      "summary": "Article URL: https://media.ccc.de/v/40c3-2870-lessons-learned-building-open-chips-in-a-closed-fab Comments URL: https://news.ycombinator.com/item?id=51078508 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:42:41+00:00",
-      "domain": "media.ccc.de",
+      "title": "Tokyo is preparing for the day Mount Fuji erupts again",
+      "link": "https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/",
+      "summary": "Article URL: https://www.reuters.com/graphics/JAPAN-FUJI/klvyylgalvg/ Comments URL: https://news.ycombinator.com/item?id=51082090 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:56:05+00:00",
+      "domain": "reuters.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -509,11 +503,11 @@
       }
     },
     {
-      "title": "Opning: Free Calendar Scheduling on AT Protocol",
-      "link": "https://opn.ing",
-      "summary": "Article URL: https://opn.ing Comments URL: https://news.ycombinator.com/item?id=51078492 Points: 1 # Comments: 1",
-      "published": "2026-12-27T21:40:54+00:00",
-      "domain": "opn.ing",
+      "title": "Do we need a cloud for small software?",
+      "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
+      "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software Comments URL: https://news.ycombinator.com/item?id=51082059 Points: 1 # Comments: 1",
+      "published": "2026-12-28T04:52:40+00:00",
+      "domain": "ycombinator.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -525,27 +519,11 @@
       }
     },
     {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/ Comments URL: https://news.ycombinator.com/item?id=51078491 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:40:47+00:00",
-      "domain": "techcrunch.com",
-      "scores": {
-        "chaos": 9.0,
-        "anarchy": 6.0,
-        "overall": 7.5
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Do Scots wear nothing under their kilts?",
-      "link": "https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts",
-      "summary": "Article URL: https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts Comments URL: https://news.ycombinator.com/item?id=51078479 Points: 1 # Comments: 0",
-      "published": "2026-12-27T21:39:21+00:00",
-      "domain": "bbc.com",
+      "title": "Building Distributed Systems with Stateright",
+      "link": "https://www.stateright.rs/2021-03-30/#/title",
+      "summary": "Article URL: https://www.stateright.rs/2021-03-30/#/title Comments URL: https://news.ycombinator.com/item?id=51082021 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:47:42+00:00",
+      "domain": "stateright.rs",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -557,11 +535,11 @@
       }
     },
     {
-      "title": "Everything Wrong With Anubis('s default configuration)",
-      "link": "https://hackerdude.tech/vault/Anubis/",
-      "summary": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 3 # Comments: 0",
-      "published": "2026-12-27T21:31:43+00:00",
-      "domain": "hackerdude.tech",
+      "title": "Life is not a Simulation but a Thought Experiment",
+      "link": "https://chfritz.github.io/writing/life-is-a-thought-experiment/",
+      "summary": "Article URL: https://chfritz.github.io/writing/life-is-a-thought-experiment/ Comments URL: https://news.ycombinator.com/item?id=51082008 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:46:21+00:00",
+      "domain": "chfritz.github.io",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -573,11 +551,11 @@
       }
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
-      "summary": "Comments",
-      "published": "2026-12-27T16:51:00+00:00",
-      "domain": "chunkofcoal.com",
+      "title": "Show HN: Netglobe \u2013 a top for where your sockets go, drawn on a globe",
+      "link": "https://github.com/sourabh-khot65/netglobe",
+      "summary": "Article URL: https://github.com/sourabh-khot65/netglobe Comments URL: https://news.ycombinator.com/item?id=51081976 Points: 1 # Comments: 0",
+      "published": "2026-12-28T04:43:52+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -589,60 +567,10 @@
       }
     },
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "summary": "Comments",
-      "published": "2026-12-27T15:02:38+00:00",
-      "domain": "joshstrange.com",
-      "scores": {
-        "chaos": 34.1,
-        "anarchy": 3.0,
-        "overall": 18.6
-      },
-      "keywords": {
-        "chaos": [
-          "down"
-        ],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "Comments",
-      "published": "2026-12-27T13:29:24+00:00",
-      "domain": "epoch.ai",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "summary": "Comments",
-      "published": "2026-12-27T11:10:56+00:00",
-      "domain": "eprint.iacr.org",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers...",
-      "published": "2026-12-26T08:47:44+00:00",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud w...",
+      "published": "2026-12-28T04:34:56+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -653,9 +581,73 @@
         "chaos": [],
         "anarchy": []
       }
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed...",
+      "published": "2026-12-28T04:16:20+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and...",
+      "published": "2026-12-28T03:49:24+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The e...",
+      "published": "2026-12-28T03:04:29+00:00",
+      "domain": "thehackernews.com",
+      "scores": {
+        "chaos": 18.0,
+        "anarchy": 12.0,
+        "overall": 15.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "summary": "Comments",
+      "published": "2026-12-28T02:59:06+00:00",
+      "domain": "historians.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
     }
   ],
-  "last_updated": "2026-12-27T21:55:52.766204",
+  "last_updated": "2026-12-28T05:05:54.088823",
   "stats": {
     "total_feeds": 5,
     "successful": 4,
