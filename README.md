@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
+### Show HN: Doom Scroller for Hacker News
 - **Published**: December 28, 2026
-- **Summary**: An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an em...
-- [Read more](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)
+- **Summary**: Tired of doom scrolling Twitter? Looking for an actually good HN mobile app? Same here, so my friend astra made me a TikTok-style interface for HN and...
+- [Read more](https://news.ycombinator.com/item?id=51089309)
 
-### Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+### I'm Exhausted
 - **Published**: December 28, 2026
-- **Summary**: A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a We...
-- [Read more](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)
+- **Summary**: Comments
+- [Read more](https://news.ycombinator.com/item?id=51083345)
 
 ---
 
