@@ -1,10 +1,28 @@
 {
   "chaos_ranked": [
     {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated...",
-      "published": "2026-12-29T12:46:39+00:00",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "Comments",
+      "published": "2026-12-29T20:01:30+00:00",
+      "domain": "wakefield.co",
+      "scores": {
+        "chaos": 28.0,
+        "anarchy": 3.0,
+        "overall": 15.5
+      },
+      "keywords": {
+        "chaos": [
+          "bug"
+        ],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...",
+      "published": "2026-12-29T16:11:48+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -17,42 +35,10 @@
       }
     },
     {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does no...",
-      "published": "2026-12-29T12:31:15+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sca...",
-      "published": "2026-12-29T12:15:11+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
-      "link": "https://news.ycombinator.com/item?id=51104172",
-      "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 10...",
-      "published": "2026-12-29T14:28:09+00:00",
+      "title": "Danchofast",
+      "link": "https://news.ycombinator.com/item?id=51111532",
+      "summary": "Dancho Fast \u2013 316 local browser tools free & Webcontner Alpine Linux IDE with zero server uploads 2 Comments URL: https://news.ycombinator.com/item?id=51111532 Points: 1 # Comments: 1",
+      "published": "2026-12-29T23:00:08+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -65,15 +51,15 @@
       }
     },
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
       "summary": "Comments",
-      "published": "2026-12-29T14:16:35+00:00",
-      "domain": "blog.google",
+      "published": "2026-12-29T20:50:58+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -81,26 +67,10 @@
       }
     },
     {
-      "title": "CSG Cable and ISP Billing Provider Hack Updates",
-      "link": "https://www.csgi.com/csg-service-update",
-      "summary": "Article URL: https://www.csgi.com/csg-service-update Comments URL: https://news.ycombinator.com/item?id=51104180 Points: 1 # Comments: 0",
-      "published": "2026-12-29T14:29:07+00:00",
-      "domain": "csgi.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "link": "https://github.com/dndx/phantun",
-      "summary": "Article URL: https://github.com/dndx/phantun Comments URL: https://news.ycombinator.com/item?id=51104151 Points: 1 # Comments: 1",
-      "published": "2026-12-29T14:27:01+00:00",
+      "title": "FMail (Flaremail) is now Open Source",
+      "link": "https://github.com/get-flaremail/fmail",
+      "summary": "Article URL: https://github.com/get-flaremail/fmail Comments URL: https://news.ycombinator.com/item?id=51111559 Points: 1 # Comments: 0",
+      "published": "2026-12-29T23:02:01+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -113,11 +83,11 @@
       }
     },
     {
-      "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps",
-      "link": "https://github.com/MorganDavid/describe-browser",
-      "summary": "Malleable software - A malleable piece of software is able to be moulded around a user\u2019s specific preferences rather than being built for mass appeal. Think about something like Windows Notepad. it ha...",
-      "published": "2026-12-29T14:26:54+00:00",
-      "domain": "github.com",
+      "title": "Flying blind: Inside the decline of the EPA's chemical-detection plane",
+      "link": "https://floodlightnews.org/aspect-plane-epa-chemical-emergencies/",
+      "summary": "Article URL: https://floodlightnews.org/aspect-plane-epa-chemical-emergencies/ Comments URL: https://news.ycombinator.com/item?id=51111527 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:59:45+00:00",
+      "domain": "floodlightnews.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -129,11 +99,11 @@
       }
     },
     {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 1 # Comments: 0",
-      "published": "2026-12-29T14:26:54+00:00",
-      "domain": "twitter.com",
+      "title": "100% Upcycling of PlayStation 4: A Feasibility Study",
+      "link": "https://arxiv.org/abs/2612.39348",
+      "summary": "Article URL: https://arxiv.org/abs/2612.39348 Comments URL: https://news.ycombinator.com/item?id=51111516 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:58:25+00:00",
+      "domain": "arxiv.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -145,11 +115,43 @@
       }
     },
     {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "link": "https://github.com/constantterm/gln/tree/main",
+      "title": "How did 11 authors of a study become 11 different people?",
+      "link": "https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/",
+      "summary": "Article URL: https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/ Comments URL: https://news.ycombinator.com/item?id=51111511 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:57:55+00:00",
+      "domain": "retractionwatch.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
       "summary": "Comments",
-      "published": "2026-12-29T13:22:29+00:00",
-      "domain": "github.com",
+      "published": "2026-12-29T17:06:32+00:00",
+      "domain": "mainichi.jp",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/",
+      "summary": "Comments",
+      "published": "2026-12-29T16:56:17+00:00",
+      "domain": "380kv.eu",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -163,10 +165,10 @@
   ],
   "anarchy_ranked": [
     {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated...",
-      "published": "2026-12-29T12:46:39+00:00",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...",
+      "published": "2026-12-29T16:11:48+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -179,42 +181,10 @@
       }
     },
     {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does no...",
-      "published": "2026-12-29T12:31:15+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sca...",
-      "published": "2026-12-29T12:15:11+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
-      "link": "https://news.ycombinator.com/item?id=51104172",
-      "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 10...",
-      "published": "2026-12-29T14:28:09+00:00",
+      "title": "Danchofast",
+      "link": "https://news.ycombinator.com/item?id=51111532",
+      "summary": "Dancho Fast \u2013 316 local browser tools free & Webcontner Alpine Linux IDE with zero server uploads 2 Comments URL: https://news.ycombinator.com/item?id=51111532 Points: 1 # Comments: 1",
+      "published": "2026-12-29T23:00:08+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -227,79 +197,15 @@
       }
     },
     {
-      "title": "CSG Cable and ISP Billing Provider Hack Updates",
-      "link": "https://www.csgi.com/csg-service-update",
-      "summary": "Article URL: https://www.csgi.com/csg-service-update Comments URL: https://news.ycombinator.com/item?id=51104180 Points: 1 # Comments: 0",
-      "published": "2026-12-29T14:29:07+00:00",
-      "domain": "csgi.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "link": "https://github.com/dndx/phantun",
-      "summary": "Article URL: https://github.com/dndx/phantun Comments URL: https://news.ycombinator.com/item?id=51104151 Points: 1 # Comments: 1",
-      "published": "2026-12-29T14:27:01+00:00",
-      "domain": "github.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps",
-      "link": "https://github.com/MorganDavid/describe-browser",
-      "summary": "Malleable software - A malleable piece of software is able to be moulded around a user\u2019s specific preferences rather than being built for mass appeal. Think about something like Windows Notepad. it ha...",
-      "published": "2026-12-29T14:26:54+00:00",
-      "domain": "github.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 1 # Comments: 0",
-      "published": "2026-12-29T14:26:54+00:00",
-      "domain": "twitter.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
       "summary": "Comments",
-      "published": "2026-12-29T14:16:35+00:00",
-      "domain": "blog.google",
+      "published": "2026-12-29T20:50:58+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -307,11 +213,109 @@
       }
     },
     {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "link": "https://github.com/constantterm/gln/tree/main",
-      "summary": "Comments",
-      "published": "2026-12-29T13:22:29+00:00",
+      "title": "FMail (Flaremail) is now Open Source",
+      "link": "https://github.com/get-flaremail/fmail",
+      "summary": "Article URL: https://github.com/get-flaremail/fmail Comments URL: https://news.ycombinator.com/item?id=51111559 Points: 1 # Comments: 0",
+      "published": "2026-12-29T23:02:01+00:00",
       "domain": "github.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Flying blind: Inside the decline of the EPA's chemical-detection plane",
+      "link": "https://floodlightnews.org/aspect-plane-epa-chemical-emergencies/",
+      "summary": "Article URL: https://floodlightnews.org/aspect-plane-epa-chemical-emergencies/ Comments URL: https://news.ycombinator.com/item?id=51111527 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:59:45+00:00",
+      "domain": "floodlightnews.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "100% Upcycling of PlayStation 4: A Feasibility Study",
+      "link": "https://arxiv.org/abs/2612.39348",
+      "summary": "Article URL: https://arxiv.org/abs/2612.39348 Comments URL: https://news.ycombinator.com/item?id=51111516 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:58:25+00:00",
+      "domain": "arxiv.org",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "How did 11 authors of a study become 11 different people?",
+      "link": "https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/",
+      "summary": "Article URL: https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/ Comments URL: https://news.ycombinator.com/item?id=51111511 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:57:55+00:00",
+      "domain": "retractionwatch.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "Comments",
+      "published": "2026-12-29T20:01:30+00:00",
+      "domain": "wakefield.co",
+      "scores": {
+        "chaos": 28.0,
+        "anarchy": 3.0,
+        "overall": 15.5
+      },
+      "keywords": {
+        "chaos": [
+          "bug"
+        ],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "summary": "Comments",
+      "published": "2026-12-29T17:06:32+00:00",
+      "domain": "mainichi.jp",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/",
+      "summary": "Comments",
+      "published": "2026-12-29T16:56:17+00:00",
+      "domain": "380kv.eu",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -325,10 +329,28 @@
   ],
   "overall_ranked": [
     {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated...",
-      "published": "2026-12-29T12:46:39+00:00",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "Comments",
+      "published": "2026-12-29T20:01:30+00:00",
+      "domain": "wakefield.co",
+      "scores": {
+        "chaos": 28.0,
+        "anarchy": 3.0,
+        "overall": 15.5
+      },
+      "keywords": {
+        "chaos": [
+          "bug"
+        ],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...",
+      "published": "2026-12-29T16:11:48+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -341,42 +363,10 @@
       }
     },
     {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does no...",
-      "published": "2026-12-29T12:31:15+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sca...",
-      "published": "2026-12-29T12:15:11+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
-      "link": "https://news.ycombinator.com/item?id=51104172",
-      "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 10...",
-      "published": "2026-12-29T14:28:09+00:00",
+      "title": "Danchofast",
+      "link": "https://news.ycombinator.com/item?id=51111532",
+      "summary": "Dancho Fast \u2013 316 local browser tools free & Webcontner Alpine Linux IDE with zero server uploads 2 Comments URL: https://news.ycombinator.com/item?id=51111532 Points: 1 # Comments: 1",
+      "published": "2026-12-29T23:00:08+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -389,15 +379,15 @@
       }
     },
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
       "summary": "Comments",
-      "published": "2026-12-29T14:16:35+00:00",
-      "domain": "blog.google",
+      "published": "2026-12-29T20:50:58+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -405,26 +395,10 @@
       }
     },
     {
-      "title": "CSG Cable and ISP Billing Provider Hack Updates",
-      "link": "https://www.csgi.com/csg-service-update",
-      "summary": "Article URL: https://www.csgi.com/csg-service-update Comments URL: https://news.ycombinator.com/item?id=51104180 Points: 1 # Comments: 0",
-      "published": "2026-12-29T14:29:07+00:00",
-      "domain": "csgi.com",
-      "scores": {
-        "chaos": 3.0,
-        "anarchy": 3.0,
-        "overall": 3.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "link": "https://github.com/dndx/phantun",
-      "summary": "Article URL: https://github.com/dndx/phantun Comments URL: https://news.ycombinator.com/item?id=51104151 Points: 1 # Comments: 1",
-      "published": "2026-12-29T14:27:01+00:00",
+      "title": "FMail (Flaremail) is now Open Source",
+      "link": "https://github.com/get-flaremail/fmail",
+      "summary": "Article URL: https://github.com/get-flaremail/fmail Comments URL: https://news.ycombinator.com/item?id=51111559 Points: 1 # Comments: 0",
+      "published": "2026-12-29T23:02:01+00:00",
       "domain": "github.com",
       "scores": {
         "chaos": 3.0,
@@ -437,11 +411,11 @@
       }
     },
     {
-      "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps",
-      "link": "https://github.com/MorganDavid/describe-browser",
-      "summary": "Malleable software - A malleable piece of software is able to be moulded around a user\u2019s specific preferences rather than being built for mass appeal. Think about something like Windows Notepad. it ha...",
-      "published": "2026-12-29T14:26:54+00:00",
-      "domain": "github.com",
+      "title": "Flying blind: Inside the decline of the EPA's chemical-detection plane",
+      "link": "https://floodlightnews.org/aspect-plane-epa-chemical-emergencies/",
+      "summary": "Article URL: https://floodlightnews.org/aspect-plane-epa-chemical-emergencies/ Comments URL: https://news.ycombinator.com/item?id=51111527 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:59:45+00:00",
+      "domain": "floodlightnews.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -453,11 +427,11 @@
       }
     },
     {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 1 # Comments: 0",
-      "published": "2026-12-29T14:26:54+00:00",
-      "domain": "twitter.com",
+      "title": "100% Upcycling of PlayStation 4: A Feasibility Study",
+      "link": "https://arxiv.org/abs/2612.39348",
+      "summary": "Article URL: https://arxiv.org/abs/2612.39348 Comments URL: https://news.ycombinator.com/item?id=51111516 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:58:25+00:00",
+      "domain": "arxiv.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -469,11 +443,43 @@
       }
     },
     {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "link": "https://github.com/constantterm/gln/tree/main",
+      "title": "How did 11 authors of a study become 11 different people?",
+      "link": "https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/",
+      "summary": "Article URL: https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/ Comments URL: https://news.ycombinator.com/item?id=51111511 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:57:55+00:00",
+      "domain": "retractionwatch.com",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
       "summary": "Comments",
-      "published": "2026-12-29T13:22:29+00:00",
-      "domain": "github.com",
+      "published": "2026-12-29T17:06:32+00:00",
+      "domain": "mainichi.jp",
+      "scores": {
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
+      },
+      "keywords": {
+        "chaos": [],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/",
+      "summary": "Comments",
+      "published": "2026-12-29T16:56:17+00:00",
+      "domain": "380kv.eu",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -487,11 +493,11 @@
   ],
   "all_articles": [
     {
-      "title": "CSG Cable and ISP Billing Provider Hack Updates",
-      "link": "https://www.csgi.com/csg-service-update",
-      "summary": "Article URL: https://www.csgi.com/csg-service-update Comments URL: https://news.ycombinator.com/item?id=51104180 Points: 1 # Comments: 0",
-      "published": "2026-12-29T14:29:07+00:00",
-      "domain": "csgi.com",
+      "title": "FMail (Flaremail) is now Open Source",
+      "link": "https://github.com/get-flaremail/fmail",
+      "summary": "Article URL: https://github.com/get-flaremail/fmail Comments URL: https://news.ycombinator.com/item?id=51111559 Points: 1 # Comments: 0",
+      "published": "2026-12-29T23:02:01+00:00",
+      "domain": "github.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -503,10 +509,10 @@
       }
     },
     {
-      "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
-      "link": "https://news.ycombinator.com/item?id=51104172",
-      "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 10...",
-      "published": "2026-12-29T14:28:09+00:00",
+      "title": "Danchofast",
+      "link": "https://news.ycombinator.com/item?id=51111532",
+      "summary": "Dancho Fast \u2013 316 local browser tools free & Webcontner Alpine Linux IDE with zero server uploads 2 Comments URL: https://news.ycombinator.com/item?id=51111532 Points: 1 # Comments: 1",
+      "published": "2026-12-29T23:00:08+00:00",
       "domain": "news.ycombinator.com",
       "scores": {
         "chaos": 12.0,
@@ -519,11 +525,11 @@
       }
     },
     {
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "link": "https://github.com/dndx/phantun",
-      "summary": "Article URL: https://github.com/dndx/phantun Comments URL: https://news.ycombinator.com/item?id=51104151 Points: 1 # Comments: 1",
-      "published": "2026-12-29T14:27:01+00:00",
-      "domain": "github.com",
+      "title": "Flying blind: Inside the decline of the EPA's chemical-detection plane",
+      "link": "https://floodlightnews.org/aspect-plane-epa-chemical-emergencies/",
+      "summary": "Article URL: https://floodlightnews.org/aspect-plane-epa-chemical-emergencies/ Comments URL: https://news.ycombinator.com/item?id=51111527 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:59:45+00:00",
+      "domain": "floodlightnews.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -535,11 +541,11 @@
       }
     },
     {
-      "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps",
-      "link": "https://github.com/MorganDavid/describe-browser",
-      "summary": "Malleable software - A malleable piece of software is able to be moulded around a user\u2019s specific preferences rather than being built for mass appeal. Think about something like Windows Notepad. it ha...",
-      "published": "2026-12-29T14:26:54+00:00",
-      "domain": "github.com",
+      "title": "100% Upcycling of PlayStation 4: A Feasibility Study",
+      "link": "https://arxiv.org/abs/2612.39348",
+      "summary": "Article URL: https://arxiv.org/abs/2612.39348 Comments URL: https://news.ycombinator.com/item?id=51111516 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:58:25+00:00",
+      "domain": "arxiv.org",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -551,11 +557,11 @@
       }
     },
     {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 1 # Comments: 0",
-      "published": "2026-12-29T14:26:54+00:00",
-      "domain": "twitter.com",
+      "title": "How did 11 authors of a study become 11 different people?",
+      "link": "https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/",
+      "summary": "Article URL: https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/ Comments URL: https://news.ycombinator.com/item?id=51111511 Points: 1 # Comments: 0",
+      "published": "2026-12-29T22:57:55+00:00",
+      "domain": "retractionwatch.com",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -567,15 +573,15 @@
       }
     },
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
       "summary": "Comments",
-      "published": "2026-12-29T14:16:35+00:00",
-      "domain": "blog.google",
+      "published": "2026-12-29T20:50:58+00:00",
+      "domain": "news.ycombinator.com",
       "scores": {
-        "chaos": 6.0,
-        "anarchy": 3.0,
-        "overall": 4.5
+        "chaos": 12.0,
+        "anarchy": 9.0,
+        "overall": 10.5
       },
       "keywords": {
         "chaos": [],
@@ -583,11 +589,29 @@
       }
     },
     {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "link": "https://github.com/constantterm/gln/tree/main",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "summary": "Comments",
-      "published": "2026-12-29T13:22:29+00:00",
-      "domain": "github.com",
+      "published": "2026-12-29T20:01:30+00:00",
+      "domain": "wakefield.co",
+      "scores": {
+        "chaos": 28.0,
+        "anarchy": 3.0,
+        "overall": 15.5
+      },
+      "keywords": {
+        "chaos": [
+          "bug"
+        ],
+        "anarchy": []
+      }
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "summary": "Comments",
+      "published": "2026-12-29T17:06:32+00:00",
+      "domain": "mainichi.jp",
       "scores": {
         "chaos": 3.0,
         "anarchy": 3.0,
@@ -599,15 +623,15 @@
       }
     },
     {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated...",
-      "published": "2026-12-29T12:46:39+00:00",
-      "domain": "thehackernews.com",
+      "title": "Europe's Electricity, Live",
+      "link": "https://380kv.eu/",
+      "summary": "Comments",
+      "published": "2026-12-29T16:56:17+00:00",
+      "domain": "380kv.eu",
       "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
+        "chaos": 3.0,
+        "anarchy": 3.0,
+        "overall": 3.0
       },
       "keywords": {
         "chaos": [],
@@ -615,26 +639,10 @@
       }
     },
     {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does no...",
-      "published": "2026-12-29T12:31:15+00:00",
-      "domain": "thehackernews.com",
-      "scores": {
-        "chaos": 18.0,
-        "anarchy": 12.0,
-        "overall": 15.0
-      },
-      "keywords": {
-        "chaos": [],
-        "anarchy": []
-      }
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sca...",
-      "published": "2026-12-29T12:15:11+00:00",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...",
+      "published": "2026-12-29T16:11:48+00:00",
       "domain": "thehackernews.com",
       "scores": {
         "chaos": 18.0,
@@ -647,7 +655,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-29T14:39:46.569020",
+  "last_updated": "2026-12-29T23:11:16.522854",
   "stats": {
     "total_feeds": 5,
     "successful": 4,

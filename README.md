@@ -14,15 +14,16 @@
 
 ## 🚨 Tech Stories
 
-### New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules
+### A 26-year-old glibc bug that gives you root without a password
 - **Published**: December 29, 2026
-- **Summary**: A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ik...
-- [Read more](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
+- **Summary**: Comments
+- **Keywords**: bug
+- [Read more](https://wakefield.co/research/glibc-local-privilege-escalation)
 
-### Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
+### Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
 - **Published**: December 29, 2026
-- **Summary**: Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remot...
-- [Read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
+- **Summary**: Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copie...
+- [Read more](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
 
 ---
 
