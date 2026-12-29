@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Show HN: Doom Scroller for Hacker News
-- **Published**: December 28, 2026
-- **Summary**: Tired of doom scrolling Twitter? Looking for an actually good HN mobile app? Same here, so my friend astra made me a TikTok-style interface for HN and...
-- [Read more](https://news.ycombinator.com/item?id=51089309)
+### In the Bunker with Larry David
+- **Published**: December 29, 2026
+- **Summary**: Article URL: https://new.life.com/stories-details/larry-david-golf Comments URL: https://news.ycombinator.com/item?id=51097493 Points: 1 # Comments: 0
+- [Read more](https://new.life.com/stories-details/larry-david-golf)
 
-### I'm Exhausted
-- **Published**: December 28, 2026
-- **Summary**: Comments
-- [Read more](https://news.ycombinator.com/item?id=51083345)
+### Free OCPP message validator (1.6, 2.0.1, 2.1)
+- **Published**: December 29, 2026
+- **Summary**: Article URL: https://chargistics.com/tools/ocpp-validator Comments URL: https://news.ycombinator.com/item?id=51097488 Points: 1 # Comments: 0
+- [Read more](https://chargistics.com/tools/ocpp-validator)
 
 ---
 
