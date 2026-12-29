@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### In the Bunker with Larry David
+### New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules
 - **Published**: December 29, 2026
-- **Summary**: Article URL: https://new.life.com/stories-details/larry-david-golf Comments URL: https://news.ycombinator.com/item?id=51097493 Points: 1 # Comments: 0
-- [Read more](https://new.life.com/stories-details/larry-david-golf)
+- **Summary**: A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ik...
+- [Read more](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)
 
-### Free OCPP message validator (1.6, 2.0.1, 2.1)
+### Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
 - **Published**: December 29, 2026
-- **Summary**: Article URL: https://chargistics.com/tools/ocpp-validator Comments URL: https://news.ycombinator.com/item?id=51097488 Points: 1 # Comments: 0
-- [Read more](https://chargistics.com/tools/ocpp-validator)
+- **Summary**: Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remot...
+- [Read more](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)
 
 ---
 
