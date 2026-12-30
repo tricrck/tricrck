@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions
+### Ravel – Browser for Linux Based on Ladybird Engine
 - **Published**: December 30, 2026
-- **Summary**: Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest...
-- [Read more](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
+- **Summary**: Article URL: https://github.com/TheAirick/ravel Comments URL: https://news.ycombinator.com/item?id=51125984 Points: 1 # Comments: 0
+- [Read more](https://github.com/TheAirick/ravel)
 
-### Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos
+### Chinese AI Companion App Barred by Apple Scores $1B Value
 - **Published**: December 30, 2026
-- **Summary**: An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that ha...
-- [Read more](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
+- **Summary**: Article URL: https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value Comments URL: https://...
+- [Read more](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value)
 
 ---
 
