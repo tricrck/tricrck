@@ -20,10 +20,10 @@
 - **Keywords**: bug
 - [Read more](https://wakefield.co/research/glibc-local-privilege-escalation)
 
-### Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
-- **Published**: December 29, 2026
-- **Summary**: Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copie...
-- [Read more](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
+### Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials
+- **Published**: December 30, 2026
+- **Summary**: An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said...
+- [Read more](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 
 ---
 
