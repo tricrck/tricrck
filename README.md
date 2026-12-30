@@ -14,16 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### A 26-year-old glibc bug that gives you root without a password
-- **Published**: December 29, 2026
-- **Summary**: Comments
-- **Keywords**: bug
-- [Read more](https://wakefield.co/research/glibc-local-privilege-escalation)
-
-### Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials
+### New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions
 - **Published**: December 30, 2026
-- **Summary**: An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said...
-- [Read more](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+- **Summary**: Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest...
+- [Read more](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
+
+### Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos
+- **Published**: December 30, 2026
+- **Summary**: An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that ha...
+- [Read more](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
 
 ---
 
