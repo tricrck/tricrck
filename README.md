@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
+### Tell HN: 2027
 - **Published**: December 31, 2026
-- **Summary**: GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise...
-- [Read more](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
+- **Summary**: Welcome to 2027 Comments URL: https://news.ycombinator.com/item?id=51139919 Points: 2 # Comments: 0
+- [Read more](https://news.ycombinator.com/item?id=51139919)
 
-### Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
+### Velvet MP3
 - **Published**: December 31, 2026
-- **Summary**: Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this wee...
-- [Read more](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
+- **Summary**: Article URL: https://github.com/marcoarment/velvet-mp3 Comments URL: https://news.ycombinator.com/item?id=51139963 Points: 1 # Comments: 0
+- [Read more](https://github.com/marcoarment/velvet-mp3)
 
 ---
 
