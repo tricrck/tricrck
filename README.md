@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries
+### GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
 - **Published**: December 31, 2026
-- **Summary**: The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and w...
-- [Read more](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
+- **Summary**: GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise...
+- [Read more](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
 
-### Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts
+### Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
 - **Published**: December 31, 2026
-- **Summary**: Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the syst...
-- [Read more](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
+- **Summary**: Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this wee...
+- [Read more](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
 
 ---
 
