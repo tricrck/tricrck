@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
+### Tell HN: The problem you solved stops being a problem
 - **Published**: January 01, 2027
-- **Summary**: Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, auto...
-- [Read more](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
+- **Summary**: We have a serious value creation problem in software right now. When you get something right you blow up overnight. You ship project X, the execution...
+- [Read more](https://news.ycombinator.com/item?id=51153493)
 
-### ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates
+### Ask HN: What is the future of system programmer?
 - **Published**: January 01, 2027
-- **Summary**: ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial...
-- [Read more](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
+- **Summary**: I am a system programmer writing C/C++ and various shell scripts. Over the past few years I was mostly working in Linux, and most of my knowledge are...
+- [Read more](https://news.ycombinator.com/item?id=51153463)
 
 ---
 
