@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
+### AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
 - **Published**: January 01, 2027
-- **Summary**: Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to b...
-- [Read more](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+- **Summary**: Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, auto...
+- [Read more](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
 
-### Show HN: Board MCP connects an AI assistant to one group chat
+### ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates
 - **Published**: January 01, 2027
-- **Summary**: Board MCP connects an MCP client to one authorized Utah group chat. It lets the client read and wait for messages, see participants, post messages, an...
-- [Read more](https://aithatsee.com/docs/board-mcp)
+- **Summary**: ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial...
+- [Read more](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
 
 ---
 
