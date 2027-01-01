@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Tell HN: 2027
-- **Published**: December 31, 2026
-- **Summary**: Welcome to 2027 Comments URL: https://news.ycombinator.com/item?id=51139919 Points: 2 # Comments: 0
-- [Read more](https://news.ycombinator.com/item?id=51139919)
+### ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
+- **Published**: January 01, 2027
+- **Summary**: Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to b...
+- [Read more](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 
-### Velvet MP3
-- **Published**: December 31, 2026
-- **Summary**: Article URL: https://github.com/marcoarment/velvet-mp3 Comments URL: https://news.ycombinator.com/item?id=51139963 Points: 1 # Comments: 0
-- [Read more](https://github.com/marcoarment/velvet-mp3)
+### Show HN: Board MCP connects an AI assistant to one group chat
+- **Published**: January 01, 2027
+- **Summary**: Board MCP connects an MCP client to one authorized Utah group chat. It lets the client read and wait for messages, see participants, post messages, an...
+- [Read more](https://aithatsee.com/docs/board-mcp)
 
 ---
 
