@@ -14,15 +14,15 @@
 
 ## 🚨 Tech Stories
 
-### Tell HN: The problem you solved stops being a problem
-- **Published**: January 01, 2027
-- **Summary**: We have a serious value creation problem in software right now. When you get something right you blow up overnight. You ship project X, the execution...
-- [Read more](https://news.ycombinator.com/item?id=51153493)
+### New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction
+- **Published**: January 02, 2027
+- **Summary**: The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, a...
+- [Read more](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
 
-### Ask HN: What is the future of system programmer?
-- **Published**: January 01, 2027
-- **Summary**: I am a system programmer writing C/C++ and various shell scripts. Over the past few years I was mostly working in Linux, and most of my knowledge are...
-- [Read more](https://news.ycombinator.com/item?id=51153463)
+### Show HN: Nytimes.dog – The NYT homepage with every picture replaced by a dog
+- **Published**: January 02, 2027
+- **Summary**: Over a decade ago I made nytimes.cat, a copy of the NYT homepage with all the images and videos replaced by cat gifs (archived version: https://web.ar...
+- [Read more](https://nytimes.dog)
 
 ---
 
