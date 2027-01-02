@@ -14,15 +14,17 @@
 
 ## 🚨 Tech Stories
 
-### New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction
+### Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down
 - **Published**: January 02, 2027
-- **Summary**: The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, a...
-- [Read more](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
+- **Summary**: Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and "funds have been drained"...
+- **Keywords**: broken, down
+- [Read more](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html)
 
-### Show HN: Nytimes.dog – The NYT homepage with every picture replaced by a dog
+### Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software
 - **Published**: January 02, 2027
-- **Summary**: Over a decade ago I made nytimes.cat, a copy of the NYT homepage with all the images and videos replaced by cat gifs (archived version: https://web.ar...
-- [Read more](https://nytimes.dog)
+- **Summary**: AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiti...
+- **Keywords**: bug
+- [Read more](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html)
 
 ---
 
